@@ -1,0 +1,91 @@
+{
+  "cell_id": "ordinary_nom4000_real4000",
+  "mode": "ordinary",
+  "nominal": 4000,
+  "realized": 4000,
+  "n_common_E2_encodable": 15259,
+  "n_S0": 15259,
+  "S0_excluded_nonfinite": 0,
+  "metrics": {
+    "role_b": {
+      "rho_base_letters": 0.2779252773859583,
+      "rho_marked_letters": 0.19302640506413168,
+      "Delta_T_letters": -0.08489887232182661,
+      "rho_base_all": 0.22347085879522233,
+      "rho_marked_all": 0.08997056920655855,
+      "Delta_T_all": -0.13350028958866378,
+      "rho_base_raw": 0.40180800198155286,
+      "rho_marked_raw": 0.40163669721243267,
+      "Delta_T_raw": -0.0001713047691201952,
+      "partial_Delta_T_letters_Zlen": -0.08761900604300704,
+      "partial_Delta_T_letters_Zlength_piececount": -0.026439210043433692,
+      "partial_Delta_T_all_Zlen": -0.13841702006404433,
+      "partial_Delta_T_all_Zlength_piececount": -0.0366683615063878,
+      "partial_Delta_T_raw_Zlen": 0.010898870190218846,
+      "partial_Delta_T_raw_Zlength_piececount": -0.007374327325187807
+    },
+    "role_u": {
+      "rho_base_letters": 0.2779252773859583,
+      "rho_marked_letters": 0.24566747246666235,
+      "Delta_T_letters": -0.032257804919295946,
+      "rho_base_all": 0.22347085879522233,
+      "rho_marked_all": 0.09468665181654545,
+      "Delta_T_all": -0.12878420697867687,
+      "rho_base_raw": 0.40180800198155286,
+      "rho_marked_raw": 0.4450033380465521,
+      "Delta_T_raw": 0.04319533606499926,
+      "partial_Delta_T_letters_Zlen": -0.05443648444939958,
+      "partial_Delta_T_letters_Zlength_piececount": -0.0065957610755177365,
+      "partial_Delta_T_all_Zlen": -0.16441523010804834,
+      "partial_Delta_T_all_Zlength_piececount": -0.020404391719146042,
+      "partial_Delta_T_raw_Zlen": 0.04086050845869871,
+      "partial_Delta_T_raw_Zlength_piececount": 0.018464398946634347
+    },
+    "D": {
+      "letters": 0.05264106740253066,
+      "all": 0.004716082609986905,
+      "raw": 0.04336664083411945
+    },
+    "partial_D": {
+      "Zlen": 0.029961638268479862,
+      "Zlength_piececount": 0.025838726271822154
+    }
+  },
+  "E1_sensitivity": {
+    "n": 26673,
+    "D_letters": 0.05834847618265265,
+    "D_all": -0.0015464079445420276,
+    "D_raw": 0.04767761778244306,
+    "Delta_b_letters": -0.10485658311260293,
+    "Delta_u_letters": -0.04650810692995028,
+    "rho_base_letters": 0.30278391483412165,
+    "rho_marked_b_bpe_letters": 0.19792733172151872,
+    "rho_marked_u_unigram_letters": 0.25627580790417137
+  },
+  "E3_sensitivity": {
+    "n": 11111,
+    "D_letters": 0.04721998202953853,
+    "D_all": 0.015663957608625156,
+    "D_raw": 0.025754907913466463,
+    "Delta_b_letters": -0.06790342408393973,
+    "Delta_u_letters": -0.020683442054401202,
+    "rho_base_letters": 0.2488852772772702,
+    "rho_marked_b_bpe_letters": 0.18098185319333046,
+    "rho_marked_u_unigram_letters": 0.228201835222869
+  },
+  "base_stream_len": 9047236,
+  "base_timing": {
+    "label": "base_ordinary",
+    "order": 4,
+    "discount": 0.75,
+    "train_stream_len": 9047236,
+    "kn_build_seconds": 0.273,
+    "kn_derive_seconds": 0.004,
+    "score_seconds": 0.076,
+    "total_seconds": 0.354,
+    "positions": 254431,
+    "zero_prob_positions": 0,
+    "n_valid": 26673,
+    "n_invalid": 0
+  }
+}

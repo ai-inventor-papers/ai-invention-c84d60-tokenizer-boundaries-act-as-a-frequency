@@ -1,0 +1,34 @@
+{
+  "workspace_label": "full_run",
+  "run_start_epoch": 1798191751.0,
+  "run_end_epoch": 1798197024.314,
+  "wall_seconds_recorded": 5273.314,
+  "phase_times_seconds": {
+    "P1_data": 8.097,
+    "P9_order_slice": 16.521,
+    "P2_tokenizers": 38.3,
+    "P3_layouts": 14.2,
+    "P4_base_scores": 0.694,
+    "P5_P6_true_metrics": 1978.9,
+    "P7_interventions": 1571.1,
+    "P8_bootstrap": 10.099
+  },
+  "max_observed_rss_mb": 1027.3,
+  "rss_samples": [
+    {
+      "label": "max_observed_full_run_p7_p8_rss",
+      "rss_mb": 1027.3
+    }
+  ],
+  "cgroup_limits": {
+    "memory.max": "17179869184",
+    "cpu.max": "200000 100000",
+    "note": "host nproc/free values intentionally not used for sizing"
+  },
+  "cpu_env": {
+    "OMP_NUM_THREADS": "1",
+    "TOKENIZERS_PARALLELISM": null
+  },
+  "python_version": "3.12.14",
+  "psutil_version": "7.2.2"
+}

@@ -1,0 +1,351 @@
+{
+  "tokenizer_api_check": {
+    "tokenizers_version": "0.23.1",
+    "whitespace_hello_world": [
+      [
+        "Hello",
+        [
+          0,
+          5
+        ]
+      ],
+      [
+        ",",
+        [
+          5,
+          6
+        ]
+      ],
+      [
+        "world",
+        [
+          7,
+          12
+        ]
+      ]
+    ],
+    "whitespace_dont": [
+      [
+        "don",
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        "'",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "t",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "it",
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        "'",
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        "s",
+        [
+          9,
+          10
+        ]
+      ]
+    ],
+    "whitespace_it_s": [
+      [
+        "it",
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        "'",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "s",
+        [
+          3,
+          4
+        ]
+      ]
+    ],
+    "whitespace_dont_texts": [
+      "don",
+      "'",
+      "t",
+      "it",
+      "'",
+      "s"
+    ],
+    "whitespace_it_s_texts": [
+      "it",
+      "'",
+      "s"
+    ],
+    "apostrophe_separate_pretoken": true,
+    "no_prefix_marker": true
+  },
+  "sample_encode_check": {
+    "samples": [
+      "abandoned",
+      "don't",
+      "it's",
+      "a"
+    ],
+    "requested": 4000,
+    "bpe": {
+      "realized": 20,
+      "words": {
+        "abandoned": {
+          "tokens": [
+            "abandoned"
+          ],
+          "ids": [
+            19
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        },
+        "don't": {
+          "tokens": [
+            "don",
+            "'",
+            "t"
+          ],
+          "ids": [
+            12,
+            1,
+            10
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        },
+        "it's": {
+          "tokens": [
+            "it",
+            "'",
+            "s"
+          ],
+          "ids": [
+            16,
+            1,
+            9
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        },
+        "a": {
+          "tokens": [
+            "a"
+          ],
+          "ids": [
+            2
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        }
+      },
+      "pass": true
+    },
+    "unigram": {
+      "realized": 12,
+      "words": {
+        "abandoned": {
+          "tokens": [
+            "a",
+            "b",
+            "a",
+            "n",
+            "don",
+            "e",
+            "d"
+          ],
+          "ids": [
+            1,
+            11,
+            1,
+            6,
+            4,
+            8,
+            5
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        },
+        "don't": {
+          "tokens": [
+            "don",
+            "'",
+            "t"
+          ],
+          "ids": [
+            4,
+            2,
+            3
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        },
+        "it's": {
+          "tokens": [
+            "i",
+            "t",
+            "'",
+            "s"
+          ],
+          "ids": [
+            9,
+            3,
+            2,
+            7
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        },
+        "a": {
+          "tokens": [
+            "a"
+          ],
+          "ids": [
+            1
+          ],
+          "concat_ok": true,
+          "length_sum_ok": true,
+          "no_unk": true
+        }
+      },
+      "pass": true
+    },
+    "all_pass": true
+  },
+  "tokenizers_version": "0.23.1",
+  "tokenizers_version_limit": "0.23.1",
+  "tokenizers_version_pass": true,
+  "toy_stream_len": 1780,
+  "toy_symbol_min": 0,
+  "toy_symbol_max": 29,
+  "kn_tests": [
+    {
+      "order": 3,
+      "dense_vs_slow_raw_count_mismatches": 0,
+      "dense_vs_slow_max_count_mismatch": 0,
+      "slow_max_abs_diff": 0.0,
+      "slow_n_queries": 5337,
+      "slow_tolerance": 1e-12,
+      "slow_pass": true,
+      "normalization_max_abs_dev": 2.220446049250313e-16,
+      "normalization_n_contexts": 41,
+      "normalization_tolerance": 1e-09,
+      "normalization_pass": true,
+      "nltk_max_abs_diff": 0.0,
+      "nltk_n_queries": 5337,
+      "nltk_tolerance": 1e-06,
+      "nltk_pass": true,
+      "nltk_version": "3.10.4",
+      "nltk_worst": null,
+      "toy_stream_len": 1780,
+      "all_pass": true
+    },
+    {
+      "order": 4,
+      "dense_vs_slow_raw_count_mismatches": 0,
+      "dense_vs_slow_max_count_mismatch": 0,
+      "slow_max_abs_diff": 0.0,
+      "slow_n_queries": 7114,
+      "slow_tolerance": 1e-12,
+      "slow_pass": true,
+      "normalization_max_abs_dev": 2.220446049250313e-16,
+      "normalization_n_contexts": 78,
+      "normalization_tolerance": 1e-09,
+      "normalization_pass": true,
+      "nltk_max_abs_diff": 0.0,
+      "nltk_n_queries": 7114,
+      "nltk_tolerance": 1e-06,
+      "nltk_pass": true,
+      "nltk_version": "3.10.4",
+      "nltk_worst": null,
+      "toy_stream_len": 1780,
+      "all_pass": true
+    },
+    {
+      "order": 5,
+      "dense_vs_slow_raw_count_mismatches": 0,
+      "dense_vs_slow_max_count_mismatch": 0,
+      "slow_max_abs_diff": 0.0,
+      "slow_n_queries": 8890,
+      "slow_tolerance": 1e-12,
+      "slow_pass": true,
+      "normalization_max_abs_dev": 2.220446049250313e-16,
+      "normalization_n_contexts": 122,
+      "normalization_tolerance": 1e-09,
+      "normalization_pass": true,
+      "nltk_max_abs_diff": 0.0,
+      "nltk_n_queries": 8890,
+      "nltk_tolerance": 1e-06,
+      "nltk_pass": true,
+      "nltk_version": "3.10.4",
+      "nltk_worst": null,
+      "toy_stream_len": 1780,
+      "all_pass": true
+    }
+  ],
+  "scoring_hand_test": {
+    "order": 4,
+    "sequence": [
+      27,
+      0,
+      29,
+      1,
+      28
+    ],
+    "layout": [
+      1,
+      1
+    ],
+    "word": "ab",
+    "S_letters": -0.6650330821655196,
+    "S_all": -0.9045257609824287,
+    "S_raw": -4.522628804912143,
+    "expected_letters": -0.6650330821655196,
+    "expected_all": -0.9045257609824289,
+    "expected_raw": -4.522628804912144,
+    "query_probs": [
+      0.4,
+      0.994375
+    ],
+    "pass": true,
+    "none_layout_nan": true,
+    "pipe_context_used": true
+  },
+  "all_pass": true,
+  "elapsed_seconds": 2.527
+}
