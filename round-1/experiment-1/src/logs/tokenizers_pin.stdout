@@ -1,0 +1,13 @@
+Resolved 16 packages in 173ms
+Downloading tokenizers (3.2MiB)
+ Downloaded tokenizers
+Prepared 5 packages in 123ms
+Uninstalled 2 packages in 4ms
+Installed 5 packages in 11ms
+ + certifi==2026.11.20
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ - huggingface-hub==2.8.0
+ + huggingface-hub==1.33.0
+ - tokenizers==1.0.1
+ + tokenizers==0.23.1

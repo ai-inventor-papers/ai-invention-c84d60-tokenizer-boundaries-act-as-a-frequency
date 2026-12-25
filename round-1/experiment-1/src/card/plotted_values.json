@@ -1,0 +1,17 @@
+{
+  "note": "Exact full-precision rows drawn in card/figure; labels show rounded values.",
+  "rows": [
+    {
+      "category": "Pair-join cuts",
+      "value": -0.08489887232182661
+    },
+    {
+      "category": "Learned-list cuts",
+      "value": -0.032257804919295946
+    },
+    {
+      "category": "Learned-list drop minus pair-join drop",
+      "value": 0.05264106740253066
+    }
+  ]
+}

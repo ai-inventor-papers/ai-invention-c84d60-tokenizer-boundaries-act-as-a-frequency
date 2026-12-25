@@ -1,0 +1,60 @@
+{
+  "note": "Exact plotted numeric values, indexed by plotted row; decimals are full precision.",
+  "fig1_D_letters_by_cell": {
+    "x": [
+      "Ordinary 4000 (primary)",
+      "Ordinary 8000",
+      "Stripped 4000",
+      "Stripped 8000"
+    ],
+    "values": [
+      0.05264106740253066,
+      0.06746123853614142,
+      0.006823854338647108,
+      0.007891019966269827
+    ]
+  },
+  "fig2_primary_interventions": {
+    "x": [
+      "True boundaries",
+      "cf transplant",
+      "cf content",
+      "null",
+      "shared"
+    ],
+    "values": [
+      0.05264106740253066,
+      0.017299813725057622,
+      0.018099505760213908,
+      0.007239724825684857,
+      0.0
+    ]
+  },
+  "fig3_D_letters_ci_endpoints": "dumbbell: each row plots lower and upper endpoint; joined span length is upper-lower computed by renderer",
+  "fig3_rows": [
+    {
+      "category": "Ordinary 4000 (primary)",
+      "ci_low": 0.0504598636089992,
+      "ci_high": 0.055876092695807816,
+      "ci_width": 0.005416229086808617
+    },
+    {
+      "category": "Ordinary 8000",
+      "ci_low": 0.06563034259234847,
+      "ci_high": 0.07324101803696073,
+      "ci_width": 0.007610675444612261
+    },
+    {
+      "category": "Stripped 4000",
+      "ci_low": 0.0010810459439712678,
+      "ci_high": 0.011799449903533488,
+      "ci_width": 0.01071840395956222
+    },
+    {
+      "category": "Stripped 8000",
+      "ci_low": 0.001184719030088622,
+      "ci_high": 0.012158471341098437,
+      "ci_width": 0.010973752311009815
+    }
+  ]
+}

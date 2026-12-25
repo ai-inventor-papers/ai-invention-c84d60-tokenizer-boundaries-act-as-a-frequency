@@ -1,0 +1,27 @@
+{
+  "type": "bar",
+  "title": "Primary cell D_letters under boundary interventions",
+  "xlabel": "Intervention",
+  "ylabel": "D_letters (mean log2 probability gap)",
+  "categories": [
+    "True boundaries",
+    "cf transplant",
+    "cf content",
+    "null",
+    "shared"
+  ],
+  "series": [
+    {
+      "label": "D_letters point estimate",
+      "values": [
+        0.05264106740253066,
+        0.017299813725057622,
+        0.018099505760213908,
+        0.007239724825684857,
+        0.0
+      ]
+    }
+  ],
+  "annotate": true,
+  "fmt": ".4f"
+}

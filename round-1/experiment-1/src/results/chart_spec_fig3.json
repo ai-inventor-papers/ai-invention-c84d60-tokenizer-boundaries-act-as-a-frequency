@@ -1,0 +1,33 @@
+{
+  "type": "dumbbell",
+  "title": "Bootstrap 95% CI endpoints for D_letters by cell",
+  "xlabel": "D_letters",
+  "categories": [
+    "Ordinary 4000 (primary)",
+    "Ordinary 8000",
+    "Stripped 4000",
+    "Stripped 8000"
+  ],
+  "series": [
+    {
+      "label": "95% CI lower",
+      "values": [
+        0.0504598636089992,
+        0.06563034259234847,
+        0.0010810459439712678,
+        0.001184719030088622
+      ]
+    },
+    {
+      "label": "95% CI upper",
+      "values": [
+        0.055876092695807816,
+        0.07324101803696073,
+        0.011799449903533488,
+        0.012158471341098437
+      ]
+    }
+  ],
+  "annotate": true,
+  "fmt": "+.4f"
+}

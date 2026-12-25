@@ -1,0 +1,90 @@
+{
+  "cell_id": "ordinary_nom8000_real8000",
+  "mode": "ordinary",
+  "nominal": 8000,
+  "realized": 8000,
+  "coverage": {
+    "bpe": {
+      "E1_encodable": 26673,
+      "E2_encodable": 15259,
+      "E3_encodable": 11111,
+      "E1_total": 26673,
+      "E2_total": 15259,
+      "E3_total": 11111,
+      "E2_coverage": 1.0
+    },
+    "unigram": {
+      "E1_encodable": 26673,
+      "E2_encodable": 15259,
+      "E3_encodable": 11111,
+      "E1_total": 26673,
+      "E2_total": 15259,
+      "E3_total": 11111,
+      "E2_coverage": 1.0
+    },
+    "common": {
+      "n_E2": 15259,
+      "n_common": 15259,
+      "E2_excluded": 0,
+      "E2_common_coverage": 1.0,
+      "E2_common_fraction": 1.0
+    },
+    "coverage_rescue_triggered": false
+  },
+  "train_encode_diagnostics": {
+    "bpe": {
+      "unk_count": 0,
+      "join_mismatch": 0,
+      "len_mismatch": 0,
+      "empty_piece": 0,
+      "n_words": 54013,
+      "n_encodable": 54013,
+      "unk_unique_types": 0
+    },
+    "unigram": {
+      "unk_count": 0,
+      "join_mismatch": 0,
+      "len_mismatch": 0,
+      "empty_piece": 0,
+      "n_words": 54013,
+      "n_encodable": 54013,
+      "unk_unique_types": 0
+    }
+  },
+  "test_encode_diagnostics": {
+    "bpe": {
+      "unk_count": 0,
+      "join_mismatch": 0,
+      "len_mismatch": 0,
+      "empty_piece": 0,
+      "n_words": 26673,
+      "n_encodable": 26673
+    },
+    "unigram": {
+      "unk_count": 0,
+      "join_mismatch": 0,
+      "len_mismatch": 0,
+      "empty_piece": 0,
+      "n_words": 26673,
+      "n_encodable": 26673
+    }
+  },
+  "train_layout_missing_types": {
+    "bpe": 0,
+    "unigram": 0
+  },
+  "n_common_e2": 15259,
+  "n_types": 26673,
+  "tokenizer_paths": {
+    "bpe": "artifacts/tokenizers/ordinary/bpe_req8000.json",
+    "unigram": "artifacts/tokenizers/ordinary/unigram_req8000.json"
+  },
+  "vocabulary_hashes": {
+    "bpe": "9df47bc307137ff74dab2217cedac4dfb71f99cd0189fd6e7bb5752e1537f26e",
+    "unigram": "061a23f24c2f37be0c8804946517a473b757ac1d3d990db8b0c612e35f525f7b"
+  },
+  "tokenizer_requested": {
+    "bpe": 8000,
+    "unigram": 8000
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "root_name": "gen_art_experiment_1",
+  "target": "full",
+  "B_requested": 2000,
+  "B_used": 5,
+  "resume_driver": "src/aiiexp/resume_full.py",
+  "elapsed_seconds": 5273.39,
+  "unit_all_pass": true,
+  "primary_cell_id": "ordinary_nom4000_real4000",
+  "n_cells": 4,
+  "order_slice_B": 500,
+  "artifacts_dir": "artifacts",
+  "results_dir": "results",
+  "checkpoints_dir": "checkpoints",
+  "timing_memory_path": "artifacts/timing_memory.json",
+  "verdict_path": "verdict_table.json"
+}

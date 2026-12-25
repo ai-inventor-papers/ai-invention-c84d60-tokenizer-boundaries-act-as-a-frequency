@@ -1,0 +1,25 @@
+{
+  "type": "bar",
+  "title": "Tokenizer-boundary gap D_letters by matched cell",
+  "xlabel": "Matched cell",
+  "ylabel": "D_letters (mean log2 probability gap)",
+  "categories": [
+    "Ordinary 4000 (primary)",
+    "Ordinary 8000",
+    "Stripped 4000",
+    "Stripped 8000"
+  ],
+  "series": [
+    {
+      "label": "D_letters point estimate",
+      "values": [
+        0.05264106740253066,
+        0.06746123853614142,
+        0.006823854338647108,
+        0.007891019966269827
+      ]
+    }
+  ],
+  "annotate": true,
+  "fmt": ".3f"
+}

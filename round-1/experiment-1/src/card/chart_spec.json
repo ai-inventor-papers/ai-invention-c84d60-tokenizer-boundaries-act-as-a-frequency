@@ -1,0 +1,26 @@
+{
+  "type": "bar",
+  "show_title": true,
+  "title": "Learned-list cuts hurt agreement less than pair-join cuts",
+  "xlabel": "Result type",
+  "ylabel": "Agreement change (correlation points)",
+  "categories": [
+    "Pair-join cuts",
+    "Learned-list cuts",
+    "Learned-list drop minus pair-join drop"
+  ],
+  "series": [
+    {
+      "label": "Change in agreement",
+      "values": [
+        -0.08489887232182661,
+        -0.032257804919295946,
+        0.05264106740253066
+      ]
+    }
+  ],
+  "annotate": true,
+  "fmt": "+.4f",
+  "width_in": 6.5,
+  "font_pt": 14
+}

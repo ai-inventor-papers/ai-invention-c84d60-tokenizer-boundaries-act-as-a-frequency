@@ -1,0 +1,29 @@
+{
+  "card_question": "Does marking where a letter model splits words change how well its ranking matches how often words occur, and which split method hurts less?",
+  "card_explanation": "Agreement is how closely the model's ranking of words by score matched how often each word occurred in held-out text, measured as a correlation. Adding cuts at word splits lowered agreement by 0.0849 correlation points for the pair-join method and by 0.0323 correlation points for the learned-list method. The learned-list drop minus the pair-join drop was 0.0526 correlation points, so learned-list cuts lowered agreement less.",
+  "card_caption": "Agreement change is shown in correlation points for pair-join cuts, learned-list cuts, and the learned-list drop minus the pair-join drop. Three blue bars show their values, with both cuts lowering agreement and the difference positive.",
+  "card_setup": "The experiment used WikiText-2 (Wikipedia text), whose training lines were split 80/20 in a fixed way. It matched two word-splitting methods to 4,000 pieces, with one repeatedly joining frequent letter pairs into pieces and the other picking pieces from a learned list. Both methods placed cuts at word splits, and the pair-join and learned-list cuts were added to a Kneser-Ney letter model. The experiment compared how closely the model's ranking matched how often each word occurred in the held-out 20% of lines, before and after adding the cuts.",
+  "card_review": [
+    [
+      "Pass 1, cold neighbouring-field read of the setup: 'byte-pair encoding' and 'unigram splitting' are unrecognised method names, and the bracketed glosses '(merging frequent letter pairs into pieces)' and '(choosing pieces from a learned list)' define them in brackets, so those sentences fail PLAIN WORDS. Fixed by rebuilding around what each method did: one repeatedly joined frequent letter pairs into pieces, and the other picked pieces from a learned list. The method names are gone; their marks are called pair-join cuts and learned-list cuts throughout.",
+      "'character Kneser-Ney probability model (a letter-sequence model)' also glosses a term in brackets after a non-name phrase, so the bracket and 'character Kneser-Ney probability model' were replaced by 'Kneser-Ney letter model', matching 'letter model' in card_question. The only remaining bracket is '(Wikipedia text)' after WikiText-2, a proper dataset name, which is allowed.",
+      "Checked every number and unit: 0.0849 and 0.0323 correlation points for the agreement lowering, 0.0526 correlation points for the learned-list drop minus the pair-join drop, 4,000 pieces, the 80/20 split, the held-out 20%, and WikiText-2 are unchanged. Each result value keeps its unit correlation points.",
+      "Checked concept names and duplication. Agreement is defined once as how closely the model's ranking of words by score matched how often each word occurred in held-out text, measured as a correlation, and the same name is used in explanation, caption, title and y-label. 'Score ordering' and 'ordering of words by score' were replaced by ranking, the term in card_question. Cuts is the single word for the marks; pair-join cuts, learned-list cuts and learned-list drop minus pair-join drop appear verbatim in explanation, caption and categories.",
+      "Checked lengths: setup 88 words in four sentences (16, 26, 20, 26), explanation 65 words in three sentences (24, 24, 17), caption 35 words, question 24 words. No sentence exceeds 30 words, and each field is inside its limit. The caption says both cuts lowering agreement and the difference positive instead of the telegraphic both marks negative."
+    ],
+    [
+      "Pass 2, fresh re-read of the revised fields and figure labels as a neighbouring-field researcher: no byte-pair, unigram, boundary, letter-sequence, probability model or bracketed definition remains in the card fields or labels. Only WikiText-2 (Wikipedia text) is bracketed, after a proper dataset name, and Kneser-Ney is a proper model name with no gloss.",
+      "Figure label audit: title 'Learned-list cuts hurt agreement less than pair-join cuts' uses the same learned-list cuts, pair-join cuts and agreement names, and hurt matches card_question's hurts less. Categories 'Pair-join cuts' (14 characters), 'Learned-list cuts' (17) and 'Learned-list drop minus pair-join drop' (38) are all within 40 characters. xlabel 'Result type' is plain; ylabel 'Agreement change (correlation points)' keeps the agreement name and is 37 characters, within 80. The title is 57 characters, within 120, and fits the 6.5-inch width at 14 pt.",
+      "Re-checked concept duplication and sentence length: pair-join and learned-list are ordinary descriptors of the actions (joining pairs or picking from a learned list), with one name per method's cuts in setup, explanation, caption and categories. Agreement replaces score ordering everywhere, measured as a correlation supplies the context for correlation points, and drop is the single term for the third bar's learned-list drop minus pair-join drop. The longest sentence is 26 words, so none exceeds 30; explanation 65, caption 35, setup 88 and question 24 words.",
+      "Checked the numbers once more: the chart labels -0.0849, -0.0323 and +0.0526 match the unchanged result numbers; 0.0849, 0.0323 and 0.0526 each carry correlation points in the text; 4,000 pieces, 80/20 and the held-out 20% are unchanged. Re-reading found no listed term in the final fields, no bracket definition, and no duplicate concept name."
+    ]
+  ],
+  "figure_title": "Learned-list cuts hurt agreement less than pair-join cuts",
+  "figure_xlabel": "Result type",
+  "figure_ylabel": "Agreement change (correlation points)",
+  "figure_categories": [
+    "Pair-join cuts",
+    "Learned-list cuts",
+    "Learned-list drop minus pair-join drop"
+  ]
+}

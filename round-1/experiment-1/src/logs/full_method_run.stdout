@@ -1,0 +1,63 @@
+2026-12-25 09:42:37.199 +00:00 | INFO     | aiiexp.checks:run_unit_checks:154 - unit tests all_pass=True elapsed=2.527s
+unit checks all_pass=True elapsed=2.527s
+09:42:37 | INFO    | START full_run root=gen_art_experiment_1 smoke=False B=None
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 385742.14 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 586429.87 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 446809.36 examples/s]
+09:43:05 | INFO    | P1 data: lines=36718 chars=10929708 W_train=1290417 W_held=337974 E1/E2/E3=26673/15259/11111 seen_E2=0.84363 strip_occ=142956 vocab_ord=54013 vocab_strip=41140 (12.7s)
+09:43:06 | INFO    | P1 complete: {'mode_label': 'full_run', 'n_lines': 36718, 'n_train_lines': 29374, 'n_chars': 10929708, 'n_types': 26673, 'n_occ_train': 1290417, 'n_occ_held': 337974, 'n_types_E1_E2_E3': [26673, 15259, 11111], 'strip_occurrences': 142956, 'vocab_ordinary': 54013, 'vocab_stripped': 41140, 'data_signature': 'c8210f8ff4f4ead6452c907603aef54dd3ad40b03dad8f6905d80429df6b89a9', 'cache_file_sha256': '57947bc7b58df4b19662c0609cc30651bc84328dab5fd588860b752072911789', 'load_seconds': 28.527} (29.7s)
+09:43:06 | INFO    | P2 API check: version=0.23.1 apostrophe=True prefix_marker_ok=True
+09:43:06 | INFO    | P2 tokenizer cache hit ordinary/bpe/req4000 realized=4000
+09:43:07 | INFO    | P2 tokenizer cache hit ordinary/unigram/req4000 realized=4000
+09:43:07 | INFO    | P2 cell attempt ordinary/nom4000: route=primary_f2_search matched=True realized=4000 bpe=4000 unigram=4000
+09:43:07 | INFO    | P2 tokenizer cache hit ordinary/bpe/req8000 realized=8000
+09:43:07 | INFO    | P2 tokenizer cache hit ordinary/unigram/req8000 realized=8000
+09:43:07 | INFO    | P2 cell attempt ordinary/nom8000: route=primary_f2_search matched=True realized=8000 bpe=8000 unigram=8000
+09:43:07 | INFO    | P2 tokenizer cache hit stripped/bpe/req4000 realized=4000
+09:43:07 | INFO    | P2 tokenizer cache hit stripped/unigram/req4000 realized=4000
+09:43:07 | INFO    | P2 cell attempt stripped/nom4000: route=primary_f2_search matched=True realized=4000 bpe=4000 unigram=4000
+09:43:07 | INFO    | P2 tokenizer cache hit stripped/bpe/req8000 realized=8000
+09:43:07 | INFO    | P2 tokenizer cache hit stripped/unigram/req8000 realized=8000
+09:43:07 | INFO    | P2 cell attempt stripped/nom8000: route=primary_f2_search matched=True realized=8000 bpe=8000 unigram=8000
+09:43:07 | INFO    | P2 tokenizer cache hit ordinary/bpe/req4000 realized=4000
+09:43:09 | INFO    | P2 fit ordinary/bpe/req4000: realized=4000 seconds=2.06 hash=71ebaa4c790f
+09:43:09 | INFO    | P2 tokenizer cache hit ordinary/unigram/req4000 realized=4000
+09:43:19 | INFO    | P2 fit ordinary/unigram/req4000: realized=4000 seconds=9.50 hash=545797c0285d
+09:43:19 | INFO    | P2 determinism ordinary/nom4000 all_equal=True
+09:43:19 | INFO    | P2 tokenizer cache hit ordinary/bpe/req8000 realized=8000
+09:43:22 | INFO    | P2 fit ordinary/bpe/req8000: realized=8000 seconds=2.65 hash=9df47bc30713
+09:43:22 | INFO    | P2 tokenizer cache hit ordinary/unigram/req8000 realized=8000
+09:43:30 | INFO    | P2 fit ordinary/unigram/req8000: realized=8000 seconds=7.69 hash=061a23f24c2f
+09:43:30 | INFO    | P2 determinism ordinary/nom8000 all_equal=True
+09:43:30 | INFO    | P2 tokenizer cache hit stripped/bpe/req4000 realized=4000
+09:43:31 | INFO    | P2 fit stripped/bpe/req4000: realized=4000 seconds=0.94 hash=f0e16697b93d
+09:43:31 | INFO    | P2 tokenizer cache hit stripped/unigram/req4000 realized=4000
+09:43:38 | INFO    | P2 fit stripped/unigram/req4000: realized=4000 seconds=5.94 hash=88e1986cf799
+09:43:38 | INFO    | P2 determinism stripped/nom4000 all_equal=True
+09:43:38 | INFO    | P2 tokenizer cache hit stripped/bpe/req8000 realized=8000
+09:43:39 | INFO    | P2 fit stripped/bpe/req8000: realized=8000 seconds=1.02 hash=2f2da752fb9f
+09:43:39 | INFO    | P2 tokenizer cache hit stripped/unigram/req8000 realized=8000
+09:43:44 | INFO    | P2 fit stripped/unigram/req8000: realized=8000 seconds=4.94 hash=460200f3814e
+09:43:44 | INFO    | P2 determinism stripped/nom8000 all_equal=True
+09:43:45 | INFO    | P2 complete: matched=4/4 elapsed=38.3s
+09:43:59 | INFO    | P3 complete: cells=[('ordinary_nom4000_real4000', 1.0), ('ordinary_nom8000_real8000', 1.0), ('stripped_nom4000_real4000', 1.0), ('stripped_nom8000_real8000', 1.0)] elapsed=14.2s
+09:44:02 | INFO    | P4 base scores ordinary: stream=9047236 zero_prob=0 elapsed=0.354s
+09:44:02 | INFO    | P4 base scores stripped: stream=1320678 zero_prob=0 elapsed=0.135s
+09:44:05 | INFO    | P5 true scores ordinary_nom4000_real4000/bpe: stream=9550711 build=0.303s score=0.11s zero_prob=0
+09:44:07 | INFO    | P5 true scores ordinary_nom4000_real4000/unigram: stream=9708914 build=0.329s score=0.107s zero_prob=0
+09:50:28 | INFO    | P5/P6 ordinary_nom4000_real4000 S0=15259 true D_letters=0.052641 Delta_b_l=-0.084899 Delta_u_l=-0.032258 B_extra_b=0.277571 B_extra_u=0.314650
+09:50:31 | INFO    | P5 true scores ordinary_nom8000_real8000/bpe: stream=9330175 build=0.268s score=0.083s zero_prob=0
+09:50:33 | INFO    | P5 true scores ordinary_nom8000_real8000/unigram: stream=9551788 build=0.292s score=0.092s zero_prob=0
+09:58:21 | INFO    | P5/P6 ordinary_nom8000_real8000 S0=15259 true D_letters=0.067461 Delta_b_l=-0.093806 Delta_u_l=-0.026345 B_extra_b=0.361350 B_extra_u=0.257569
+09:58:22 | INFO    | P5 true scores stripped_nom4000_real4000/bpe: stream=1499582 build=0.081s score=0.135s zero_prob=0
+09:58:24 | INFO    | P5 true scores stripped_nom4000_real4000/unigram: stream=1526146 build=0.083s score=0.157s zero_prob=0
+10:07:33 | INFO    | P5/P6 stripped_nom4000_real4000 S0=15259 true D_letters=0.006824 Delta_b_l=-0.042770 Delta_u_l=-0.035946 B_extra_b=0.035766 B_extra_u=0.035260
+10:07:34 | INFO    | P5 true scores stripped_nom8000_real8000/bpe: stream=1443886 build=0.068s score=0.122s zero_prob=0
+10:07:36 | INFO    | P5 true scores stripped_nom8000_real8000/unigram: stream=1478300 build=0.081s score=0.152s zero_prob=0
+10:17:01 | INFO    | P5/P6 stripped_nom8000_real8000 S0=15259 true D_letters=0.007891 Delta_b_l=-0.044075 Delta_u_l=-0.036184 B_extra_b=0.045435 B_extra_u=0.045188
+10:17:01 | INFO    | P5/P6 complete elapsed=1978.9s
+10:25:06 | INFO    | P7 ordinary_nom4000_real4000 cf_donors_assigned_test=15258 cf_train_untransplanted=1 cf_test_marg_b_chi2=0 cf_train_marg_b_chi2=0 cfc_test_untrans_fraction=0.0001 cfc_D_letters=0.018100 shared_zero=True
+10:32:56 | INFO    | P7 ordinary_nom8000_real8000 cf_donors_assigned_test=15258 cf_train_untransplanted=1 cf_test_marg_b_chi2=0 cf_train_marg_b_chi2=0 cfc_test_untrans_fraction=0.0001 cfc_D_letters=0.027556 shared_zero=True
+10:38:07 | INFO    | P7 stripped_nom4000_real4000 cf_donors_assigned_test=15258 cf_train_untransplanted=1 cf_test_marg_b_chi2=0 cf_train_marg_b_chi2=0 cfc_test_untrans_fraction=0.0001 cfc_D_letters=0.012240 shared_zero=True
+10:43:12 | INFO    | P7 stripped_nom8000_real8000 cf_donors_assigned_test=15258 cf_train_untransplanted=1 cf_test_marg_b_chi2=0 cf_train_marg_b_chi2=0 cfc_test_untrans_fraction=0.0001 cfc_D_letters=0.019707 shared_zero=True
+10:43:12 | INFO    | P7 complete elapsed=1571.1s

@@ -1,0 +1,16 @@
+entries:
+  - path: .venv/
+    delete: regenerable
+    source: "uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python requirements.txt"
+  - path: scratch/
+    delete: regenerable
+    source: "./.venv/bin/python method.py . full"
+  - path: checkpoints/
+    delete: regenerable
+    source: "./.venv/bin/python method.py . full"
+  - path: src/aiiexp/__pycache__/
+    delete: regenerable
+    source: "./.venv/bin/python method.py . full"
+  - path: smoke_run/checkpoints/
+    delete: regenerable
+    source: "./.venv/bin/python method.py smoke_run smoke 10"

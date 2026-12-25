@@ -1,0 +1,16 @@
+11:09:51 | INFO    | P1 data: lines=36718 chars=10929708 W_train=1290417 W_held=337974 E1/E2/E3=26673/15259/11111 seen_E2=0.84363 strip_occ=142956 vocab_ord=54013 vocab_strip=41140 (5.9s)
+11:09:52 | INFO    | P1 complete: {'mode_label': 'full_run', 'n_lines': 36718, 'n_train_lines': 29374, 'n_chars': 10929708, 'n_types': 26673, 'n_occ_train': 1290417, 'n_occ_held': 337974, 'n_types_E1_E2_E3': [26673, 15259, 11111], 'strip_occurrences': 142956, 'vocab_ordinary': 54013, 'vocab_stripped': 41140, 'data_signature': 'c8210f8ff4f4ead6452c907603aef54dd3ad40b03dad8f6905d80429df6b89a9', 'cache_file_sha256': '57947bc7b58df4b19662c0609cc30651bc84328dab5fd588860b752072911789', 'load_seconds': 7.244} (8.1s)
+BOOT ordinary_nom4000_real4000 B=5 elapsed=2.312s
+BOOT ordinary_nom8000_real8000 B=5 elapsed=1.963s
+BOOT stripped_nom4000_real4000 B=5 elapsed=2.9s
+BOOT stripped_nom8000_real8000 B=5 elapsed=2.924s
+bootstrap total elapsed=15.414s
+11:10:24 | INFO    | P9 order slice completed orders=3 elapsed=16.5s
+audit rc=0 elapsed=19.971s
+{
+  "path": "full_method_out.json",
+  "bytes": 32472681,
+  "n_examples": 15259,
+  "metadata_checks": 45
+}
+RESUME finish elapsed=100.189s B=5

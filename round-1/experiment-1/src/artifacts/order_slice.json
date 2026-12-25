@@ -1,0 +1,243 @@
+{
+  "slice_lines": 1923,
+  "slice_chars": 601055,
+  "split_idx": 1538,
+  "n_train_lines": 1538,
+  "n_held_lines": 385,
+  "n_words_train": 70463,
+  "n_words_held": 19042,
+  "n_types": 4095,
+  "n_types_E2": 1871,
+  "vocab_ordinary_size": 10099,
+  "order_slice_matching": {
+    "matched": true,
+    "realized": 4000,
+    "realized_bpe": 4000,
+    "realized_unigram": 4000,
+    "history": [
+      {
+        "step": 0,
+        "requested_bpe": 4000,
+        "realized_bpe": 4000,
+        "requested_unigram": 4000,
+        "realized_unigram": 4000
+      }
+    ],
+    "tokenizer_bpe_vocab_size": 4000,
+    "tokenizer_unigram_vocab_size": 4000,
+    "viterbi": {
+      "attempted": true,
+      "available": false,
+      "reason": "tokenizers.Tokenizer Python object exposes encode/encode_batch/tokenize; no public enumerator of all Viterbi segmentations with ordered scores was used; deferred per F8",
+      "attrs_checked": [
+        "model",
+        "models",
+        "backend_model",
+        "get_model"
+      ]
+    }
+  },
+  "orders": [
+    {
+      "order": 3,
+      "base_seconds": 0.042,
+      "n_common": 1871,
+      "Delta_T_letters": {
+        "bpe": -0.05241432877176956,
+        "unigram": -0.03702280279756534
+      },
+      "Delta_T_all": {
+        "bpe": -0.05015730808395666,
+        "unigram": -0.04429844175517923
+      },
+      "Delta_T_raw": {
+        "bpe": 0.03947766613996556,
+        "unigram": 0.00724376963143103
+      },
+      "D_letters": {
+        "point": 0.01539152597420422,
+        "ci_low": -0.014121657938898297,
+        "ci_high": 0.044588793256869735,
+        "half_width": 0.029355225597884015,
+        "ci_excludes_zero": false
+      },
+      "D_all": {
+        "point": 0.005858866328777426,
+        "ci_low": -0.018327165843544182,
+        "ci_high": 0.03116852762351911,
+        "half_width": 0.024747846733531646,
+        "ci_excludes_zero": false
+      },
+      "D_raw": {
+        "point": -0.03223389650853453,
+        "ci_low": -0.04625238387753988,
+        "ci_high": -0.019537447649427057,
+        "half_width": 0.013357468114056413,
+        "ci_excludes_zero": true
+      },
+      "D_point": {
+        "letters": 0.01539152597420422,
+        "all": 0.005858866328777426,
+        "raw": -0.03223389650853453
+      },
+      "marked_timings": {
+        "bpe": {
+          "stream_len": 515495,
+          "skipped": 0,
+          "kn_build_seconds": 0.013,
+          "total_seconds": 0.064,
+          "zero_prob_positions": 0
+        },
+        "unigram": {
+          "stream_len": 529995,
+          "skipped": 0,
+          "kn_build_seconds": 0.015,
+          "total_seconds": 0.072,
+          "zero_prob_positions": 0
+        }
+      },
+      "n_zero_prob_positions": {
+        "base": 0,
+        "bpe": 0,
+        "unigram": 0
+      },
+      "bootstrap_B": 500,
+      "bootstrap_seed": 0
+    },
+    {
+      "order": 4,
+      "base_seconds": 0.089,
+      "n_common": 1871,
+      "Delta_T_letters": {
+        "bpe": -0.04499596232498794,
+        "unigram": -0.015758501888311446
+      },
+      "Delta_T_all": {
+        "bpe": -0.05577951473758724,
+        "unigram": -0.03141278175221307
+      },
+      "Delta_T_raw": {
+        "bpe": 0.017625850293921497,
+        "unigram": -0.0033321742683621314
+      },
+      "D_letters": {
+        "point": 0.029237460436676493,
+        "ci_low": 0.006289939324206033,
+        "ci_high": 0.051660582333480434,
+        "half_width": 0.0226853215046372,
+        "ci_excludes_zero": true
+      },
+      "D_all": {
+        "point": 0.024366732985374166,
+        "ci_low": 0.0003697241689968055,
+        "ci_high": 0.04670989709143676,
+        "half_width": 0.02317008646121998,
+        "ci_excludes_zero": true
+      },
+      "D_raw": {
+        "point": -0.020958024562283628,
+        "ci_low": -0.03315502856562091,
+        "ci_high": -0.006440647115296164,
+        "half_width": 0.013357190725162373,
+        "ci_excludes_zero": true
+      },
+      "D_point": {
+        "letters": 0.029237460436676493,
+        "all": 0.024366732985374166,
+        "raw": -0.020958024562283628
+      },
+      "marked_timings": {
+        "bpe": {
+          "stream_len": 515495,
+          "skipped": 0,
+          "kn_build_seconds": 0.044,
+          "total_seconds": 0.121,
+          "zero_prob_positions": 0
+        },
+        "unigram": {
+          "stream_len": 529995,
+          "skipped": 0,
+          "kn_build_seconds": 0.043,
+          "total_seconds": 0.137,
+          "zero_prob_positions": 0
+        }
+      },
+      "n_zero_prob_positions": {
+        "base": 0,
+        "bpe": 0,
+        "unigram": 0
+      },
+      "bootstrap_B": 500,
+      "bootstrap_seed": 0
+    },
+    {
+      "order": 5,
+      "base_seconds": 5.159,
+      "n_common": 1871,
+      "Delta_T_letters": {
+        "bpe": -0.06283161996038843,
+        "unigram": -0.03195163922565413
+      },
+      "Delta_T_all": {
+        "bpe": -0.07564628017259355,
+        "unigram": -0.04219883038765948
+      },
+      "Delta_T_raw": {
+        "bpe": -0.0028052437174730938,
+        "unigram": -0.01549091133082059
+      },
+      "D_letters": {
+        "point": 0.030879980734734296,
+        "ci_low": 0.009240708118942632,
+        "ci_high": 0.05103625333403615,
+        "half_width": 0.020897772607546758,
+        "ci_excludes_zero": true
+      },
+      "D_all": {
+        "point": 0.033447449784934066,
+        "ci_low": 0.016062375334925875,
+        "ci_high": 0.050660589566020514,
+        "half_width": 0.01729910711554732,
+        "ci_excludes_zero": true
+      },
+      "D_raw": {
+        "point": -0.012685667613347495,
+        "ci_low": -0.028212093036039238,
+        "ci_high": 0.001981751724091246,
+        "half_width": 0.015096922380065242,
+        "ci_excludes_zero": false
+      },
+      "D_point": {
+        "letters": 0.030879980734734296,
+        "all": 0.033447449784934066,
+        "raw": -0.012685667613347495
+      },
+      "marked_timings": {
+        "bpe": {
+          "stream_len": 515495,
+          "skipped": 0,
+          "kn_build_seconds": 0.858,
+          "total_seconds": 1.275,
+          "zero_prob_positions": 0
+        },
+        "unigram": {
+          "stream_len": 529995,
+          "skipped": 0,
+          "kn_build_seconds": 0.591,
+          "total_seconds": 1.011,
+          "zero_prob_positions": 0
+        }
+      },
+      "n_zero_prob_positions": {
+        "base": 0,
+        "bpe": 0,
+        "unigram": 0
+      },
+      "bootstrap_B": 500,
+      "bootstrap_seed": 0
+    }
+  ],
+  "seed": 0,
+  "B_slice": 500,
+  "elapsed_seconds": 16.521
+}

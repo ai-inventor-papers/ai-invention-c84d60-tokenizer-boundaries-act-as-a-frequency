@@ -1,0 +1,7 @@
+{
+  "script": "results/headline_audit.py",
+  "returncode": 0,
+  "elapsed_seconds": 19.971,
+  "stdout_tail": "audit written results/headline_audit.json: independent_pass=True placebo_fail=True det=True max_ci_diff=6.288372600415926e-18 elapsed=19.393s\n",
+  "stderr_tail": ""
+}

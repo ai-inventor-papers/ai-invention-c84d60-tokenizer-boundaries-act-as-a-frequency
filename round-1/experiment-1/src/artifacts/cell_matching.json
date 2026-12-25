@@ -1,0 +1,142 @@
+[
+  {
+    "mode": "ordinary",
+    "nominal": 4000,
+    "route": "primary_f2_search",
+    "matched": true,
+    "realized": 4000,
+    "realized_bpe": 4000,
+    "realized_unigram": 4000,
+    "requested_final_bpe": 4000,
+    "requested_final_unigram": 4000,
+    "rescue": false,
+    "vocabulary_hashes": {
+      "bpe": "71ebaa4c790f886637fd9c86a13c03122123fec8efc36123af3886c1e01d5ddb",
+      "unigram": "545797c0285d48524e0bfd16e550514eaa3d4d4a5b1e07627f5289a6ecb5f839"
+    },
+    "tokenizer_paths": {
+      "bpe": "artifacts/tokenizers/ordinary/bpe_req4000.json",
+      "unigram": "artifacts/tokenizers/ordinary/unigram_req4000.json"
+    },
+    "train_seconds": {
+      "bpe": 2.646,
+      "unigram": 9.527
+    },
+    "history": [
+      {
+        "step": 0,
+        "requested_bpe": 4000,
+        "realized_bpe": 4000,
+        "requested_unigram": 4000,
+        "realized_unigram": 4000
+      }
+    ],
+    "f2_attempts": [],
+    "words_mode_count": 1290417
+  },
+  {
+    "mode": "ordinary",
+    "nominal": 8000,
+    "route": "primary_f2_search",
+    "matched": true,
+    "realized": 8000,
+    "realized_bpe": 8000,
+    "realized_unigram": 8000,
+    "requested_final_bpe": 8000,
+    "requested_final_unigram": 8000,
+    "rescue": false,
+    "vocabulary_hashes": {
+      "bpe": "9df47bc307137ff74dab2217cedac4dfb71f99cd0189fd6e7bb5752e1537f26e",
+      "unigram": "061a23f24c2f37be0c8804946517a473b757ac1d3d990db8b0c612e35f525f7b"
+    },
+    "tokenizer_paths": {
+      "bpe": "artifacts/tokenizers/ordinary/bpe_req8000.json",
+      "unigram": "artifacts/tokenizers/ordinary/unigram_req8000.json"
+    },
+    "train_seconds": {
+      "bpe": 2.546,
+      "unigram": 7.796
+    },
+    "history": [
+      {
+        "step": 0,
+        "requested_bpe": 8000,
+        "realized_bpe": 8000,
+        "requested_unigram": 8000,
+        "realized_unigram": 8000
+      }
+    ],
+    "f2_attempts": [],
+    "words_mode_count": 1290417
+  },
+  {
+    "mode": "stripped",
+    "nominal": 4000,
+    "route": "primary_f2_search",
+    "matched": true,
+    "realized": 4000,
+    "realized_bpe": 4000,
+    "realized_unigram": 4000,
+    "requested_final_bpe": 4000,
+    "requested_final_unigram": 4000,
+    "rescue": false,
+    "vocabulary_hashes": {
+      "bpe": "f0e16697b93dc08857ff22337baec76b9f0ea955c824b9da2ebe8d2563aef12b",
+      "unigram": "88e1986cf7997be91bd07506eb51e4151b277d643809a7163bf2b2e6a1a6a4d3"
+    },
+    "tokenizer_paths": {
+      "bpe": "artifacts/tokenizers/stripped/bpe_req4000.json",
+      "unigram": "artifacts/tokenizers/stripped/unigram_req4000.json"
+    },
+    "train_seconds": {
+      "bpe": 0.972,
+      "unigram": 6.257
+    },
+    "history": [
+      {
+        "step": 0,
+        "requested_bpe": 4000,
+        "realized_bpe": 4000,
+        "requested_unigram": 4000,
+        "realized_unigram": 4000
+      }
+    ],
+    "f2_attempts": [],
+    "words_mode_count": 142956
+  },
+  {
+    "mode": "stripped",
+    "nominal": 8000,
+    "route": "primary_f2_search",
+    "matched": true,
+    "realized": 8000,
+    "realized_bpe": 8000,
+    "realized_unigram": 8000,
+    "requested_final_bpe": 8000,
+    "requested_final_unigram": 8000,
+    "rescue": false,
+    "vocabulary_hashes": {
+      "bpe": "2f2da752fb9f37367b3ef344a9c1d3b2a591fcde450c6cc99b4ed2fc7ae1f6ee",
+      "unigram": "460200f3814e07b154f1c84dc0523c0af61f03bc37a028001cd51bbc122503db"
+    },
+    "tokenizer_paths": {
+      "bpe": "artifacts/tokenizers/stripped/bpe_req8000.json",
+      "unigram": "artifacts/tokenizers/stripped/unigram_req8000.json"
+    },
+    "train_seconds": {
+      "bpe": 0.899,
+      "unigram": 4.918
+    },
+    "history": [
+      {
+        "step": 0,
+        "requested_bpe": 8000,
+        "realized_bpe": 8000,
+        "requested_unigram": 8000,
+        "realized_unigram": 8000
+      }
+    ],
+    "f2_attempts": [],
+    "words_mode_count": 142956
+  }
+]
