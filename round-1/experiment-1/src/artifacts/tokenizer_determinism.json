@@ -1,0 +1,78 @@
+[
+  {
+    "mode": "ordinary",
+    "nominal": 4000,
+    "bpe": {
+      "hash_first": "71ebaa4c790f886637fd9c86a13c03122123fec8efc36123af3886c1e01d5ddb",
+      "hash_second": "71ebaa4c790f886637fd9c86a13c03122123fec8efc36123af3886c1e01d5ddb",
+      "realized_first": 4000,
+      "realized_second": 4000,
+      "equal": true
+    },
+    "unigram": {
+      "hash_first": "545797c0285d48524e0bfd16e550514eaa3d4d4a5b1e07627f5289a6ecb5f839",
+      "hash_second": "545797c0285d48524e0bfd16e550514eaa3d4d4a5b1e07627f5289a6ecb5f839",
+      "realized_first": 4000,
+      "realized_second": 4000,
+      "equal": true
+    },
+    "all_equal": true
+  },
+  {
+    "mode": "ordinary",
+    "nominal": 8000,
+    "bpe": {
+      "hash_first": "9df47bc307137ff74dab2217cedac4dfb71f99cd0189fd6e7bb5752e1537f26e",
+      "hash_second": "9df47bc307137ff74dab2217cedac4dfb71f99cd0189fd6e7bb5752e1537f26e",
+      "realized_first": 8000,
+      "realized_second": 8000,
+      "equal": true
+    },
+    "unigram": {
+      "hash_first": "061a23f24c2f37be0c8804946517a473b757ac1d3d990db8b0c612e35f525f7b",
+      "hash_second": "061a23f24c2f37be0c8804946517a473b757ac1d3d990db8b0c612e35f525f7b",
+      "realized_first": 8000,
+      "realized_second": 8000,
+      "equal": true
+    },
+    "all_equal": true
+  },
+  {
+    "mode": "stripped",
+    "nominal": 4000,
+    "bpe": {
+      "hash_first": "f0e16697b93dc08857ff22337baec76b9f0ea955c824b9da2ebe8d2563aef12b",
+      "hash_second": "f0e16697b93dc08857ff22337baec76b9f0ea955c824b9da2ebe8d2563aef12b",
+      "realized_first": 4000,
+      "realized_second": 4000,
+      "equal": true
+    },
+    "unigram": {
+      "hash_first": "88e1986cf7997be91bd07506eb51e4151b277d643809a7163bf2b2e6a1a6a4d3",
+      "hash_second": "88e1986cf7997be91bd07506eb51e4151b277d643809a7163bf2b2e6a1a6a4d3",
+      "realized_first": 4000,
+      "realized_second": 4000,
+      "equal": true
+    },
+    "all_equal": true
+  },
+  {
+    "mode": "stripped",
+    "nominal": 8000,
+    "bpe": {
+      "hash_first": "2f2da752fb9f37367b3ef344a9c1d3b2a591fcde450c6cc99b4ed2fc7ae1f6ee",
+      "hash_second": "2f2da752fb9f37367b3ef344a9c1d3b2a591fcde450c6cc99b4ed2fc7ae1f6ee",
+      "realized_first": 8000,
+      "realized_second": 8000,
+      "equal": true
+    },
+    "unigram": {
+      "hash_first": "460200f3814e07b154f1c84dc0523c0af61f03bc37a028001cd51bbc122503db",
+      "hash_second": "460200f3814e07b154f1c84dc0523c0af61f03bc37a028001cd51bbc122503db",
+      "realized_first": 8000,
+      "realized_second": 8000,
+      "equal": true
+    },
+    "all_equal": true
+  }
+]
