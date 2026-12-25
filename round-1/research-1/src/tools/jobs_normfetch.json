@@ -1,0 +1,17 @@
+[
+  {"id": "dror_pdf", "url": "https://aclanthology.org/P18-1128.pdf", "max_chars": 12000},
+  {"id": "koehn_pdf", "url": "https://aclanthology.org/W04-3250.pdf", "max_chars": 12000},
+  {"id": "bergk_pdf", "url": "https://aclanthology.org/D12-1091.pdf", "max_chars": 12000},
+  {"id": "fieldwelsh_pdf", "url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf", "max_chars": 12000},
+  {"id": "hierboot_pmc", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7906290/", "max_chars": 12000},
+  {"id": "nosek_pmc", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/", "max_chars": 12000},
+  {"id": "munafo_nature", "url": "https://www.nature.com/articles/s41562-016-0021", "max_chars": 12000},
+  {"id": "chengoodman99_pdf", "url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf", "max_chars": 12000},
+  {"id": "chengoodman96_pdf", "url": "https://aclanthology.org/P96-1041.pdf", "max_chars": 12000},
+  {"id": "jurafsky3_pdf", "url": "https://web.stanford.edu/~jurafsky/slp3/3.pdf", "max_chars": 12000},
+  {"id": "jurafskyC_pdf", "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf", "max_chars": 12000},
+  {"id": "nltk_models", "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py", "max_chars": 16000},
+  {"id": "nltk_api", "url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html", "max_chars": 8000},
+  {"id": "srilm_man", "url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html", "max_chars": 12000},
+  {"id": "lmeresampler_abs", "url": "https://arxiv.org/abs/2106.06568", "max_chars": 4000}
+]

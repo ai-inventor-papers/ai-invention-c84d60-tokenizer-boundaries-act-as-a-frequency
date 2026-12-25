@@ -1,0 +1,12 @@
+[
+  {"id": "yavuz_broad", "url": "https://aclanthology.org/2026.emnlp-main.2307.pdf",
+   "pattern": "word frequency|token frequency|frequency structure|boundar|n-gram|character-level|Spearman|correlat|bits-per-byte|bits per byte|intrinsic|vocabulary composition|compression", "max_matches": 30, "context_chars": 320},
+  {"id": "lopardo_broad", "url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+   "pattern": "word frequency|token frequency|frequency|boundar|n-gram|character|Spearman|correlat|intrinsic|predict|vocab|compression|bits", "max_matches": 30, "context_chars": 320},
+  {"id": "toksuite_broad", "url": "https://proceedings.mlr.press/v306/altintas26a/altintas26a.pdf",
+   "pattern": "word frequency|token frequency|frequency|boundar|n-gram|character|correlat|vocab|compression|bits per byte|intrinsic", "max_matches": 30, "context_chars": 320},
+  {"id": "du_broad", "url": "https://arxiv.org/pdf/2609.35869",
+   "pattern": "word frequency|token frequency|frequency|boundar|n-gram|character|correlat|bits per byte|bits-per-byte|vocab|compression|prediction|licen", "max_matches": 30, "context_chars": 320},
+  {"id": "schmidt_broad", "url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+   "pattern": "word frequency|token frequency|frequency|boundar|n-gram|character|correlat|compression|pre-tokenization|pre-tokenisation|downstream|vocabulary construction", "max_matches": 30, "context_chars": 320}
+]

@@ -1,0 +1,1678 @@
+{
+ "generated_date": "2026-12-24",
+ "scope": "desk research: web search, page/PDF fetches, full-text keyword greps; no experiment code or dataset downloads",
+ "search_summary": {
+  "queries_total": 74,
+  "locate_queries": 16,
+  "norm_queries": 18,
+  "saturation_queries": 40,
+  "hit_count_total": 639,
+  "hits_screened_total": 639,
+  "screened_rule": "all returned hits per query were screened (each query returned at most 10 hits; screened_top_k = hit_count)",
+  "engines_used": [
+   "ddgs",
+   "exa",
+   "serper",
+   "crossref",
+   "openalex"
+  ],
+  "engine_counts": {
+   "ddgs": 29,
+   "exa": 15,
+   "crossref": 14,
+   "openalex": 8,
+   "serper": 8
+  },
+  "by_query_group_hits": {
+   "locate": 134,
+   "norm": 149,
+   "saturation": 356
+  }
+ },
+ "url_status": [
+  {
+   "source_id": "ffe51d",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/README.md",
+   "canonical_url": "https://github.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/run_ffe.txt"
+   ],
+   "evidence_chars": [
+    1464
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "ffe51d_exp6",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/round-2/experiment-6/src/README.md",
+   "canonical_url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/round-2/experiment-6/src/README.md",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/ffe_exp6.txt"
+   ],
+   "evidence_chars": [
+    5749
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "d356b7",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-d356b7-tokenizer-choice-and-word-frequency/main/round-2/experiment-5/src/report.md",
+   "canonical_url": "https://github.com/ai-inventor-papers/ai-invention-d356b7-tokenizer-choice-and-word-frequency",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/run_d356.txt"
+   ],
+   "evidence_chars": [
+    2821
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "19da68",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-19da68-tokenizer-effect-confined-to-context/main/round-1/experiment-3/src/README.md",
+   "canonical_url": "https://github.com/ai-inventor-papers/ai-invention-19da68-tokenizer-effect-confined-to-context",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/run_19da.txt"
+   ],
+   "evidence_chars": [
+    2584
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "nguyen_arehalli",
+   "url": "https://aclanthology.org/2026.conll-main.3/",
+   "canonical_url": "https://aclanthology.org/2026.conll-main.3/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/nguyen_acl.txt"
+   ],
+   "evidence_chars": [
+    6000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "bostrom_durrett",
+   "url": "https://aclanthology.org/2020.findings-emnlp.414/",
+   "canonical_url": "https://aclanthology.org/2020.findings-emnlp.414/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/bostrom_acl.txt"
+   ],
+   "evidence_chars": [
+    6000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "wolleb_eamt",
+   "url": "https://arxiv.org/abs/2306.01393",
+   "canonical_url": "https://aclanthology.org/2023.eamt-1.14/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/wolleb_abs.txt"
+   ],
+   "evidence_chars": [
+    5000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "hayase",
+   "url": "https://arxiv.org/abs/2407.16607",
+   "canonical_url": "https://arxiv.org/abs/2407.16607",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/hayase_abs.txt"
+   ],
+   "evidence_chars": [
+    5000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "tong",
+   "url": "https://www.usenix.org/system/files/usenixsecurity26-tong.pdf",
+   "canonical_url": "https://www.usenix.org/conference/usenixsecurity26/presentation/tong",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/tong_premise.txt"
+   ],
+   "evidence_chars": [
+    5657
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "land_meister",
+   "url": "https://arxiv.org/abs/2608.08847",
+   "canonical_url": "https://arxiv.org/abs/2608.08847",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/land_abs.txt"
+   ],
+   "evidence_chars": [
+    5000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "pimentel",
+   "url": "https://arxiv.org/abs/2312.03897",
+   "canonical_url": "https://arxiv.org/abs/2312.03897",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/pimentel_abs.txt"
+   ],
+   "evidence_chars": [
+    5000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "lexground",
+   "url": "https://arxiv.org/html/2406.13560v2",
+   "canonical_url": "https://aclanthology.org/2024.emnlp-main.421/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/lexground_html.txt"
+   ],
+   "evidence_chars": [
+    653
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "yavuz",
+   "url": "https://aclanthology.org/2026.emnlp-main.2307/",
+   "canonical_url": "https://aclanthology.org/2026.emnlp-main.2307/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/yavuz_acl.txt",
+    "scratch/fetched/grep/yavuz_broad.txt",
+    "scratch/fetched/grep/yavuz_freq.txt"
+   ],
+   "evidence_chars": [
+    6000,
+    12353,
+    6123
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "lopardo",
+   "url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+   "canonical_url": "https://aclanthology.org/2026.findings-emnlp.96/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/lopardo_broad.txt",
+    "scratch/fetched/pages/lopardo_acl.txt"
+   ],
+   "evidence_chars": [
+    6320,
+    6000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "toksuite",
+   "url": "https://proceedings.mlr.press/v306/altintas26a.html",
+   "canonical_url": "https://proceedings.mlr.press/v306/altintas26a.html",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/toksuite_pmlr.txt",
+    "scratch/fetched/grep/toksuite_freq.txt"
+   ],
+   "evidence_chars": [
+    5822,
+    10607
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "du_chen",
+   "url": "https://arxiv.org/pdf/2609.35869",
+   "canonical_url": "https://arxiv.org/abs/2609.35869v1",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/du_freq.txt",
+    "scratch/fetched/grep/du_cutcontrol.txt"
+   ],
+   "evidence_chars": [
+    7950,
+    11776
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "schmidt",
+   "url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+   "canonical_url": "https://aclanthology.org/2024.emnlp-main.40/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/schmidt_broad.txt",
+    "scratch/fetched/pages/schmidt_acl.txt"
+   ],
+   "evidence_chars": [
+    9835,
+    6000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "dror",
+   "url": "https://aclanthology.org/P18-1128.pdf",
+   "canonical_url": "https://aclanthology.org/P18-1128.pdf",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/dror_boot.txt"
+   ],
+   "evidence_chars": [
+    8163
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "koehn",
+   "url": "https://aclanthology.org/W04-3250.pdf",
+   "canonical_url": "https://aclanthology.org/W04-3250/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/koehn_boot2.txt"
+   ],
+   "evidence_chars": [
+    11864
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "bergkirkpatrick",
+   "url": "https://aclanthology.org/D12-1091.pdf",
+   "canonical_url": "https://aclanthology.org/D12-1091/",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/bergk_boot.txt"
+   ],
+   "evidence_chars": [
+    7306
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "field_welsh",
+   "url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+   "canonical_url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/fieldwelsh_boot.txt"
+   ],
+   "evidence_chars": [
+    5356
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "saravanan",
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+   "canonical_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/saravanan_europepmc.txt"
+   ],
+   "evidence_chars": [
+    50000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "nosek",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+   "canonical_url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/nosek_pnas.txt"
+   ],
+   "evidence_chars": [
+    50000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "munafo",
+   "url": "https://www.nature.com/articles/s41562-016-0021",
+   "canonical_url": "https://www.nature.com/articles/s41562-016-0021",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/munafo_prereg.txt"
+   ],
+   "evidence_chars": [
+    11782
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "chen_goodman",
+   "url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+   "canonical_url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/cg99_kn2.txt",
+    "scratch/fetched/grep/cg99_kn.txt"
+   ],
+   "evidence_chars": [
+    14271,
+    10872
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "canonical_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/grep/jurC_kn.txt",
+    "scratch/fetched/pages/jurafskyC_pdf.txt"
+   ],
+   "evidence_chars": [
+    4006,
+    8161
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "srilm",
+   "url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+   "canonical_url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/srilm_man.txt"
+   ],
+   "evidence_chars": [
+    12000
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "nltk_api",
+   "url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+   "canonical_url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/nltk_api.txt"
+   ],
+   "evidence_chars": [
+    3827
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "nltk_models",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py",
+   "canonical_url": "https://github.com/nltk/nltk/blob/develop/nltk/lm/models.py",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/nltk_models.txt"
+   ],
+   "evidence_chars": [
+    4272
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "nltk_smoothing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+   "canonical_url": "https://github.com/nltk/nltk/blob/develop/nltk/lm/smoothing.py",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/nltk_smoothing.txt"
+   ],
+   "evidence_chars": [
+    4815
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "nltk_preprocessing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+   "canonical_url": "https://github.com/nltk/nltk/blob/develop/nltk/lm/preprocessing.py",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/nltk_preprocessing.txt"
+   ],
+   "evidence_chars": [
+    1492
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "lesci",
+   "url": "https://arxiv.org/abs/2506.03149",
+   "canonical_url": "https://arxiv.org/abs/2506.03149",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2506_03149.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "chung",
+   "url": "https://arxiv.org/abs/2508.15390",
+   "canonical_url": "https://arxiv.org/abs/2508.15390",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2508_15390.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "oh_granularity",
+   "url": "https://arxiv.org/abs/2412.11940",
+   "canonical_url": "https://arxiv.org/abs/2412.11940",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2412_11940.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "kalcher",
+   "url": "https://arxiv.org/abs/2602.22958",
+   "canonical_url": "https://arxiv.org/abs/2602.22958",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2602_22958.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "raj",
+   "url": "https://arxiv.org/abs/2412.06926",
+   "canonical_url": "https://arxiv.org/abs/2412.06926",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2412_06926.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "roberts",
+   "url": "https://arxiv.org/abs/2601.11518",
+   "canonical_url": "https://arxiv.org/abs/2601.11518",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2601_11518.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "arnett",
+   "url": "https://arxiv.org/abs/2507.06378",
+   "canonical_url": "https://arxiv.org/abs/2507.06378",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2507_06378.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "vemula",
+   "url": "https://arxiv.org/abs/2508.08424",
+   "canonical_url": "https://arxiv.org/abs/2508.08424",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2508_08424.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "oh_whitespace",
+   "url": "https://arxiv.org/abs/2406.10851",
+   "canonical_url": "https://arxiv.org/abs/2406.10851",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2406_10851.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "tokeval",
+   "url": "https://arxiv.org/abs/2608.18062",
+   "canonical_url": "https://arxiv.org/abs/2608.18062",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2608_18062.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "schaeffer",
+   "url": "https://arxiv.org/abs/2611.04215",
+   "canonical_url": "https://arxiv.org/abs/2611.04215",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2611_04215.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "yang_lib",
+   "url": "https://arxiv.org/abs/2403.00417",
+   "canonical_url": "https://arxiv.org/abs/2403.00417",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2403_00417.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  },
+  {
+   "source_id": "ayoobi",
+   "url": "https://arxiv.org/abs/2601.14658",
+   "canonical_url": "https://arxiv.org/abs/2601.14658",
+   "fetch_status": "ok",
+   "evidence_files": [
+    "scratch/fetched/pages/lead_2601_14658.txt"
+   ],
+   "evidence_chars": [
+    3500
+   ],
+   "method_note": "saved via fast_web_fetch page batch, grep batch, or one direct fetch/grep after the restart; see reproducibility.md"
+  }
+ ],
+ "quote_checks": [
+  {
+   "source_id": "ffe51d",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/README.md",
+   "quote": "In the fully cross-fitted Experiment 6 (eight cells), the unigram-minus-BPE difference is positive in all eight cells, from +0.002 to +0.006 Spearman. Other leak-free designs reverse the sign by 0.01 to 0.02, so the effect is small and its direction depends on the design.",
+   "locator": "README.md, TL;DR paragraph",
+   "match": true,
+   "matched_snippet": "...fe51d-tokenizer-choice-and-word-frequency@main/workflow.svg)** — every card links to its artifact folder. > **tl;dr** — in the fully cross-fitted experiment 6 (eight cells), the unigram-minus-bpe difference is positive in all eight cells, from +0.002 to +0.006 spearman. other leak-free designs reverse the sign by 0.01 to 0.02, so the effect is small and its direction depends on the design. full hypothesis at matched vocabulary size, a unigram-lm tokenizer and a bpe tokenizer differ in how much their boundary features improve a character 5-gram kneser-ney model's spe...",
+   "evidence_file": "scratch/fetched/grep/run_ffe.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "ffe51d_exp6",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/round-2/experiment-6/src/README.md",
+   "quote": "This experiment asks whether switching the tokenizer from Byte-Pair Encoding (BPE) to unigram language model tokenization changes how well a character-level 5-gram Kneser-Ney model, combined with tokenizer boundary features, predicts log word frequency across all word types in WikiText-103.",
+   "locator": "README.md, Summary section",
+   "match": true,
+   "matched_snippet": "# does tokenizer choice change how well character-level features predict word frequency? ## summary this experiment asks whether switching the tokenizer from byte-pair encoding (bpe) to unigram language model tokenization changes how well a character-level 5-gram kneser-ney model, combined with tokenizer boundary features, predicts log word frequency across all word types in wikitext-103. the population is 218,224 lowercase ascii letter runs of length at least 2 with corpus count at least 3, split into 1,000 common types (rank 1 to 1000) and 217,224 rare types. eva...",
+   "evidence_file": "scratch/fetched/pages/ffe_exp6.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "ffe51d_exp6",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/round-2/experiment-6/src/README.md",
+   "quote": "The random-cut control contrast D_randomcut is within about 0.001 of zero in every cell, so boundary identity adds little beyond piece count in these models.",
+   "locator": "README.md, Summary section",
+   "match": true,
+   "matched_snippet": "...-count baseline) has no consistent sign across cells, so the difference appears only after controlling for piece count. the random-cut control contrast d_randomcut is within about 0.001 of zero in every cell, so boundary identity adds little beyond piece count in these models. placebo spearman on the rare band is near zero (about -0.06 to +0.02 depending on the cell). common-band placebo intervals all include zero. common-band intervals (1,000 types) ar...",
+   "evidence_file": "scratch/fetched/pages/ffe_exp6.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "d356b7",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-d356b7-tokenizer-choice-and-word-frequency/main/round-2/experiment-5/src/report.md",
+   "quote": "The metric is the Spearman rank correlation between the total log-probability score and the log held-out tail count across word types.",
+   "locator": "report.md, opening definition of metric",
+   "match": true,
+   "matched_snippet": "...ted as its tokenizer pieces joined by pipe symbols, then scored by an interpolated kn model over that character string. the metric is the spearman rank correlation between the total log-probability score and the log held-out tail count across word types. the difference d = rho(bpe) minus rho(unigram) is negative when unigram correlates better. the tokenizer does change the correlation. at vocabulary size 16,000, unigram correlates...",
+   "evidence_file": "scratch/fetched/grep/run_d356.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "d356b7",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-d356b7-tokenizer-choice-and-word-frequency/main/round-2/experiment-5/src/report.md",
+   "quote": "At vocabulary size 16,000, unigram correlates better than BPE by about 0.022 on average across three draws",
+   "locator": "report.md, main findings",
+   "match": true,
+   "matched_snippet": "... d = rho(bpe) minus rho(unigram) is negative when unigram correlates better. the tokenizer does change the correlation. at vocabulary size 16,000, unigram correlates better than bpe by about 0.022 on average across three draws, and all three draws replicate the pre-registered gap. at vocabulary size 8,000, unigram also correlates better, but the mean gap is about 0.009, below the pre-registered 0.02 thr...",
+   "evidence_file": "scratch/fetched/grep/run_d356.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "19da68",
+   "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-19da68-tokenizer-effect-confined-to-context/main/round-1/experiment-3/src/README.md",
+   "quote": "At matched model size (number of stored n-grams) the unigram tokenizer is better by about 0.16-0.18 bits per word at order 2 and 50,000 stored n-grams, BPE is better by 0.03 bits at order 3 and 200,000 on WikiText, and the two are undecided at order 2 and 20,000 on both corpora.",
+   "locator": "README.md, Summary paragraph",
+   "match": true,
+   "matched_snippet": "...m tokenizers (sentencepiece) are compared through count-based n-gram word models on wikitext-103 and project gutenberg. at matched model size (number of stored n-grams) the unigram tokenizer is better by about 0.16-0.18 bits per word at order 2 and 50,000 stored n-grams, bpe is better by 0.03 bits at order 3 and 200,000 on wikitext, and the two are undecided at order 2 and 20,000 on both corpora. a decomposition that crosses vocabularies with a common segmentation rule shows that at order 2 the vocabulary term and the segmentation-rule term have opposite signs, so neither ...",
+   "evidence_file": "scratch/fetched/grep/run_19da.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nguyen_arehalli",
+   "url": "https://aclanthology.org/2026.conll-main.3/",
+   "quote": "these differences primarily affect words that are split by the tokenizer",
+   "locator": "Abstract, ACL Anthology landing page",
+   "match": true,
+   "matched_snippet": "...n surprisal estimates and reading time predictions from 5-gram, lstm, and gpt-2 language models. moreover, we find that these differences primarily affect words that are split by the tokenizer, suggesting that psycholinguists should take care to design stimuli meant for computational modeling with subword tokenization in mind. anthology id: 2026.conll-main.3 volume: [pr...",
+   "evidence_file": "scratch/fetched/pages/nguyen_acl.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "bostrom_durrett",
+   "url": "https://aclanthology.org/2020.findings-emnlp.414/",
+   "quote": "Across downstream tasks and two languages (English and Japanese), we find that the unigram LM tokenization method matches or outperforms BPE.",
+   "locator": "Abstract, ACL Anthology landing page",
+   "match": true,
+   "matched_snippet": "...re the fine-tuned task performance of identical transformer masked language models pretrained with these tokenizations. across downstream tasks and two languages (english and japanese), we find that the unigram lm tokenization method matches or outperforms bpe. we hope that developers of future pretrained lms will consider adopting the unigram lm method over the more prevalent bpe. anthology id: 2020.findings-emnlp.414 volume: [findings ...",
+   "evidence_file": "scratch/fetched/pages/bostrom_acl.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "wolleb_eamt",
+   "url": "https://arxiv.org/abs/2306.01393",
+   "quote": "Experiments with CS-DE, EN-FR and EN-DE NMT show that frequency alone accounts for 90%-95% of the scores reached by BPE, hence compositionality has less importance than previously thought.",
+   "locator": "Abstract, arXiv:2306.01393",
+   "match": true,
+   "matched_snippet": "...itionality. the approach uses huffman coding to tokenize words, by order of frequency, using a fixed amount of symbols. experiments with cs-de, en-fr and en-de nmt show that frequency alone accounts for 90%-95% of the scores reached by bpe, hence compositionality has less importance than previously thought. comments: | accepted at eamt 2023 ---|--- subjects: | computation and language (cs.cl) cite as: | [arxiv:2306.01393](https://arxiv.org/abs/2306.01393) [cs.cl] | (or [arxiv:2306.01...",
+   "evidence_file": "scratch/fetched/pages/wolleb_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "wolleb_eamt",
+   "url": "https://arxiv.org/abs/2306.01393",
+   "quote": "The approach uses Huffman coding to tokenize words, by order of frequency, using a fixed amount of symbols.",
+   "locator": "Abstract, arXiv:2306.01393",
+   "match": true,
+   "matched_snippet": "..., we propose a tokenization approach that enables us to separate frequency (the first advantage) from compositionality. the approach uses huffman coding to tokenize words, by order of frequency, using a fixed amount of symbols. experiments with cs-de, en-fr and en-de nmt show that frequency alone accounts for 90%-95% of the scores reached by bpe, hence compositionality has less importance than previously...",
+   "evidence_file": "scratch/fetched/pages/wolleb_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "hayase",
+   "url": "https://arxiv.org/abs/2407.16607",
+   "quote": "Our key insight is that the ordered list of merge rules learned by a BPE tokenizer naturally reveals information about the token frequencies in its training data.",
+   "locator": "Abstract, arXiv:2407.16607",
+   "match": true,
+   "matched_snippet": "...looked source of information: byte-pair encoding (bpe) tokenizers, used by the vast majority of modern language models. our key insight is that the ordered list of merge rules learned by a bpe tokenizer naturally reveals information about the token frequencies in its training data. given a tokenizer's merge list along with example data for each category of interest, we formulate a linear program that solves for the proportion of each category in the tokenize...",
+   "evidence_file": "scratch/fetched/pages/hayase_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "hayase",
+   "url": "https://arxiv.org/abs/2407.16607",
+   "quote": "Given a tokenizer's merge list along with example data for each category of interest, we formulate a linear program that solves for the proportion of each category in the tokenizer's training set.",
+   "locator": "Abstract, arXiv:2407.16607",
+   "match": true,
+   "matched_snippet": "... merge rules learned by a bpe tokenizer naturally reveals information about the token frequencies in its training data. given a tokenizer's merge list along with example data for each category of interest, we formulate a linear program that solves for the proportion of each category in the tokenizer's training set. in controlled experiments, we show that our attack recovers mixture ratios with high precision for tokenizers trained on known mixtures of natural languages, programming languages...",
+   "evidence_file": "scratch/fetched/pages/hayase_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "tong",
+   "url": "https://www.usenix.org/system/files/usenixsecurity26-tong.pdf",
+   "quote": "we present the first study on membership leakage through tokenizers and explore five attack methods to infer dataset membership.",
+   "locator": "PDF abstract",
+   "match": true,
+   "matched_snippet": "...rain llms. de- spite these advantages, the potential of tokenizers as an attack vector remains unexplored. to this end, we present the first study on membership leakage through tokenizers and explore five attack methods to infer dataset membership. extensive ex- periments on millions of internet samples reveal the vulnera- bilities in the tokenizers of state-of-the-art llms. to mitigate this emerging risk, we further propose...",
+   "evidence_file": "scratch/fetched/grep/tong_premise.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "land_meister",
+   "url": "https://arxiv.org/abs/2608.08847",
+   "quote": "Switching to this convention mitigates the duplicate-entry issue, but does not improve compression: for both vocabulary-learning algorithms, the best marker scheme stays within one percent of the baseline in characters per token, averaged across six languages.",
+   "locator": "Abstract, arXiv:2608.08847",
+   "match": true,
+   "matched_snippet": "...aces between words are represented as pairs of such markers. two shift codes do the same for title case and upper case. switching to this convention mitigates the duplicate-entry issue, but does not improve compression: for both vocabulary-learning algorithms, the best marker scheme stays within one percent of the baseline in characters per token, averaged across six languages. it does result in better language modeling performance for some languages. in english and russian, language models trained with every marker scheme tested have lower bits per byte...",
+   "evidence_file": "scratch/fetched/pages/land_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "land_meister",
+   "url": "https://arxiv.org/abs/2608.08847",
+   "quote": "It does result in better language modeling performance for some languages.",
+   "locator": "Abstract, arXiv:2608.08847",
+   "match": true,
+   "matched_snippet": "...the best marker scheme stays within one percent of the baseline in characters per token, averaged across six languages. it does result in better language modeling performance for some languages. in english and russian, language models trained with every marker scheme tested have lower bits per byte than the baseline, suggesting that duplication carries a cost that compres...",
+   "evidence_file": "scratch/fetched/pages/land_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "pimentel",
+   "url": "https://arxiv.org/abs/2312.03897",
+   "quote": "Across 13 languages and several experimental settings, we find that length is better predicted by frequency than either of the other hypotheses.",
+   "locator": "Abstract, arXiv:2312.03897",
+   "match": true,
+   "matched_snippet": "...riance-to-mean ratio. experimentally, we compare these three communicative cost functions: zipf's, cch-lower , and cch. across 13 languages and several experimental settings, we find that length is better predicted by frequency than either of the other hypotheses. in fact, when surprisal's expectation, or expectation plus variance-to-mean ratio, is estimated using better language models, it leads to worse word length predictions. we take th...",
+   "evidence_file": "scratch/fetched/pages/pimentel_abs.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "lexground",
+   "url": "https://arxiv.org/html/2406.13560v2",
+   "quote": "We posit that a strong segmentation retains the property of the statistical approaches, i.e., that frequent words are split into fewer tokens than rare words.",
+   "locator": "Section 1 Introduction, arXiv HTML 2406.13560v2",
+   "match": true,
+   "matched_snippet": "...ference, and distillation for efficiency. steps (1)–(3) highlighted in yellow are specific contributions of this paper. we posit that a strong segmentation retains the property of the statistical approaches, i.e., that frequent words are split into fewer tokens than rare words. however, once a word is split into more tokens, the subword boundaries should ideally match the actual morpheme boundaries.11 1 we use the word _morpheme_ for morphologically moti...",
+   "evidence_file": "scratch/fetched/grep/lexground_html.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "lexground",
+   "url": "https://arxiv.org/html/2406.13560v2",
+   "quote": "the subword boundaries should ideally match the actual morpheme boundaries",
+   "locator": "Section 1 Introduction, arXiv HTML 2406.13560v2",
+   "match": true,
+   "matched_snippet": "... i.e., that frequent words are split into fewer tokens than rare words. however, once a word is split into more tokens, the subword boundaries should ideally match the actual morpheme boundaries.11 1 we use the word _morpheme_ for morphologically motivated subword units. some theories (žabokrtský et al., 2022) distinguish _morphs_ as surface realizatio...",
+   "evidence_file": "scratch/fetched/grep/lexground_html.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "yavuz",
+   "url": "https://aclanthology.org/2026.emnlp-main.2307/",
+   "quote": "Evaluating models on bits-per-byte, we find that the search procedure, not the objective, is the dominant factor: bottom-up tokenisers consistently achieve lower bits-per-byte in most settings.",
+   "locator": "Abstract, ACL Anthology landing page",
+   "match": true,
+   "matched_snippet": "...kenisers produced by each algorithm, varying: model size, vocabulary sizes, and domain (english-only vs. multilingual). evaluating models on bits-per-byte, we find that the search procedure, not the objective, is the dominant factor: bottom-up tokenisers consistently achieve lower bits-per-byte in most settings. evaluating models on the blimp task, however, shows no consistent relationship between design choice and performance. overall, our results disentangle the effect of tokeniser desi...",
+   "evidence_file": "scratch/fetched/pages/yavuz_acl.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "lopardo",
+   "url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+   "quote": "predicts downstream performance across model suites, languages, and tasks.",
+   "locator": "PDF introduction, main findings list RQ1 (follows 'No intrinsic tokenizer metric reli-')",
+   "match": true,
+   "matched_snippet": "...rrelates with better performance on other tasks. our main findings are: • rq1: no intrinsic tokenizer metric reli- ably predicts downstream performance across model suites, languages, and tasks. while idiosyncratic correlations exist, they do not generalize. • rq2: intrinsic metrics are highly redundant, metrics within the same category are strongly correlated, and combin...",
+   "evidence_file": "scratch/fetched/grep/lopardo_broad.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "lopardo",
+   "url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+   "quote": "While idiosyncratic correlations exist, they do not generalize.",
+   "locator": "PDF introduction, main findings list RQ1",
+   "match": true,
+   "matched_snippet": "...q1: no intrinsic tokenizer metric reli- ably predicts downstream performance across model suites, languages, and tasks. while idiosyncratic correlations exist, they do not generalize. • rq2: intrinsic metrics are highly redundant, metrics within the same category are strongly correlated, and combining metrics does not improve predicti... -- [436 more matches no...",
+   "evidence_file": "scratch/fetched/grep/lopardo_broad.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "toksuite",
+   "url": "https://proceedings.mlr.press/v306/altintas26a.html",
+   "quote": "we release fourteen pre-trained models that use different off-the-shelf tokenizers but are otherwise identical, using the same architecture, dataset, training budget, and initialization.",
+   "locator": "PMLR landing abstract, Proceedings of ICML 2026",
+   "match": true,
+   "matched_snippet": "...uite, a collection of models and a benchmark that supports research into tokenization’s influence on lms. specifically, we release fourteen pre-trained models that use different off-the-shelf tokenizers but are otherwise identical, using the same architecture, dataset, training budget, and initialization. we also release a multilingual robustness benchmark that measures model performance under real-world perturbations in english, chinese, farsi, italian, and turkish, curated by nat...",
+   "evidence_file": "scratch/fetched/pages/toksuite_pmlr.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "du_chen",
+   "url": "https://arxiv.org/pdf/2609.35869",
+   "quote": "Byte pair encoding lies 2.1% above the constrained lower bound, but 10.9% above the unrestricted bound.",
+   "locator": "PDF abstract",
+   "match": true,
+   "matched_snippet": "1130:...–36.8%. byte pair encoding lies 2.1% above the constrained lower bound, but 10.9% above the unrestricted bound. compression and prediction favour different dictionaries: at 85m non-embedding parameters and matched training-token bud- gets, unrestricted fitting yields higher mean held-out bi...",
+   "evidence_file": "scratch/fetched/grep/du_freq.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "du_chen",
+   "url": "https://arxiv.org/pdf/2609.35869",
+   "quote": "Compression and prediction favour different dictionaries",
+   "locator": "PDF abstract",
+   "match": true,
+   "matched_snippet": "1130:...–36.8%. byte pair encoding lies 2.1% above the constrained lower bound, but 10.9% above the unrestricted bound. compression and prediction favour different dictionaries: at 85m non-embedding parameters and matched training-token bud- gets, unrestricted fitting yields higher mean held-out bits per byte under a common unrestricted decoder in all 12...",
+   "evidence_file": "scratch/fetched/grep/du_freq.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "du_chen",
+   "url": "https://arxiv.org/pdf/2609.35869",
+   "quote": "unrestricted fitting yields higher mean held-out bits per byte under a common unrestricted decoder in all 12 languages in the paired study and 11 of 12 under independent tuning and evaluation.",
+   "locator": "PDF abstract",
+   "match": true,
+   "matched_snippet": "...ion and prediction favour different dictionaries: at 85m non-embedding parameters and matched training-token bud- gets, unrestricted fitting yields higher mean held-out bits per byte under a common unrestricted decoder in all 12 languages in the paired study and 11 of 12 under independent tuning and evaluation. to study intermediate boundary policies, we introduce boundary licences, which limit the vocabulary entries permitted to cross cuts and admit the same form of certificate. on sepa...",
+   "evidence_file": "scratch/fetched/grep/du_freq.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "du_chen",
+   "url": "https://arxiv.org/pdf/2609.35869",
+   "quote": "cut-placement control preserves each document’s cut count and Unicode-character piece-length multiset while permuting their order.",
+   "locator": "PDF section on cut-placement control, near Tables 12-13",
+   "match": true,
+   "matched_snippet": "...ment control. does preserving piece lengths also preserve the compression cost of a boundary rule? a separate k = 8,192 cut-placement control preserves each document’s cut count and unicode-character piece-length multiset while permuting their order. at zero licences, the relative change in optimal token count from regex to random cuts is enclosed by independent certificates. for english, the optimal token-count change is [47....",
+   "evidence_file": "scratch/fetched/grep/du_cutcontrol.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "du_chen",
+   "url": "https://arxiv.org/pdf/2609.35869",
+   "quote": "Thus cut placement affects optimal compression even when the cut count and Unicode-character piece-length multiset are fixed.",
+   "locator": "PDF section on cut-placement control",
+   "match": true,
+   "matched_snippet": "...r english, the optimal token-count change is [47.1, 53.5]%. for chinese, the optimal token-count change is [3.9, 6.5]%. thus cut placement affects optimal compression even when the cut count and unicode-character piece-length multiset are fixed. table 14 gives the complete budget grid. at full licences both cut sets define the same true optimum. the full protocols, held-out compression and token diagnostics appear in appe...",
+   "evidence_file": "scratch/fetched/grep/du_cutcontrol.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "schmidt",
+   "url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+   "quote": "We test the hypothesis that fewer tokens lead to better downstream performance",
+   "locator": "PDF abstract",
+   "match": true,
+   "matched_snippet": "...ggested that the effectiveness of bpe stems from its ability to condense text into a relatively small number of tokens. we test the hypothesis that fewer tokens lead to better downstream performance by introducing pathpiece, a new tokenizer that segments a doc- ument’s text into the minimum number of to- kens for a given vocabulary. through extensive experimentation we find t...",
+   "evidence_file": "scratch/fetched/grep/schmidt_broad.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "schmidt",
+   "url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+   "quote": "We train 64 language models with varying tokenization, ranging in size from 350M to 2.4B parameters",
+   "locator": "PDF introduction",
+   "match": true,
+   "matched_snippet": "... we illustrate the importance of pre- tokenization and the benefits of using bpe to initialize vocabulary construction. we train 64 language models with varying tokenization, ranging in size from 350m to 2.4b parameters, all of which are made publicly available. 1 introduction tokenization is an essential step in nlp that trans- lates human-readable text into a sequence of dis- tinct tokens that ...",
+   "evidence_file": "scratch/fetched/grep/schmidt_broad.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "dror",
+   "url": "https://aclanthology.org/P18-1128.pdf",
+   "quote": "Paired bootstrap test This test is very similar to approximate randomization of the permutation test, with the difference that the sampling is done with replacements",
+   "locator": "PDF p. 1388, sampling-based tests, 'Paired bootstrap test' subsection",
+   "match": true,
+   "matched_snippet": "... context of machine trans- lation). the bootstrap test (efron and tibshirani, 1994) is based on a closely related idea. paired bootstrap test this test is very similar to approximate randomization of the permutation test, with the difference that the sampling is done with replacements (i.e., an example from the orig- inal test data can appear more than once in a sam- ple). the idea of bootstrap is to use the samples as surrogate populations, for the purpose of ...",
+   "evidence_file": "scratch/fetched/grep/dror_boot.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "koehn",
+   "url": "https://aclanthology.org/W04-3250.pdf",
+   "quote": "Given a small collection of translated sentences, we repeatedly (say, 1000 times) create new virtual test sets",
+   "locator": "PDF Section 6 'Paired Bootstrap Resampling', procedure paragraph",
+   "match": true,
+   "matched_snippet": "... in test scores is statistical signiﬁcant. as in the previous section, we use a bootstrap re- sampling method for this: given a small collection of translated sentences, we repeatedly (say, 1000 times) create new virtual test sets by drawing sen- tences with replacement from the collection. for each set, we compute the evaluation metric score for both systems. we note, which system performs better. if, say,...",
+   "evidence_file": "scratch/fetched/grep/koehn_boot2.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "koehn",
+   "url": "https://aclanthology.org/W04-3250.pdf",
+   "quote": "with replacement from the collection.",
+   "locator": "PDF Section 6 'Paired Bootstrap Resampling', procedure paragraph",
+   "match": true,
+   "matched_snippet": "...collection of translated sentences, we repeatedly (say, 1000 times) create new virtual test sets by drawing sen- tences with replacement from the collection. for each set, we compute the evaluation metric score for both systems. we note, which system performs better. if, say, one system outperforms the other sys- tem 95% of the time, w...",
+   "evidence_file": "scratch/fetched/grep/koehn_boot2.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "koehn",
+   "url": "https://aclanthology.org/W04-3250.pdf",
+   "quote": "We call this method paired bootstrap resampling, since we compare a pair of systems.",
+   "locator": "PDF Section 6 'Paired Bootstrap Resampling'",
+   "match": true,
+   "matched_snippet": "...performs the other sys- tem 95% of the time, we draw the conclusion that it is better with 95% statistical signiﬁcance. we call this method paired bootstrap resampling, since we compare a pair of systems. we carry out experiments using this method us- ing the bleu score to compare the spanish-english system with the danish-english system. results are displayed in figure 7. we estim...",
+   "evidence_file": "scratch/fetched/grep/koehn_boot2.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "bergkirkpatrick",
+   "url": "https://aclanthology.org/D12-1091.pdf",
+   "quote": "The bootstrap therefore draws each x(i) from x itself, sampling n items from x with replacement; these new test sets are called bootstrap samples.",
+   "locator": "PDF bootstrap procedure section, Figure 1 procedure description",
+   "match": true,
+   "matched_snippet": "... we lack the ability to actually draw new test sets from the un- derlying population because all we have is our data x. the bootstrap therefore draws each x(i) from x itself, sampling n items from x with replacement; these new test sets are called bootstrap samples. naively, it might seem like we would then check how often a beats b by more than δ(x) on x(i). however, there’s something seriously wrong with these x(i) as far as the null hypoth...",
+   "evidence_file": "scratch/fetched/grep/bergk_boot.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "field_welsh",
+   "url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+   "quote": "discussed the randomized cluster bootstrap",
+   "locator": "PDF introduction reviewing bootstrap methods for clustered data",
+   "match": true,
+   "matched_snippet": "...eriving theoretical results for methods which are already in the literature. davison and hinkley (1997), pages 100–102, discussed the randomized cluster bootstrap (‘strategy 1’) in which clusters are selected by simple random sampling with replacement and then observations within clusters are randomly permuted, the two-stage bootstrap (‘str...",
+   "evidence_file": "scratch/fetched/grep/fieldwelsh_boot.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "field_welsh",
+   "url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+   "quote": "the two-stage bootstrap",
+   "locator": "PDF introduction reviewing bootstrap methods for clustered data",
+   "match": true,
+   "matched_snippet": "...rs are selected by simple random sampling with replacement and then observations within clusters are randomly permuted, the two-stage bootstrap (‘strategy 2’) inwhich,afterselectingclustersasintherandomizedclusterbootstrap,observationswithinclus- ters are selected by simple random sampling with replacement, and the random...",
+   "evidence_file": "scratch/fetched/grep/fieldwelsh_boot.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "field_welsh",
+   "url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+   "quote": "clusters are selected by simple random sampling with replacement",
+   "locator": "PDF introduction reviewing bootstrap methods for clustered data",
+   "match": true,
+   "matched_snippet": "...terature. davison and hinkley (1997), pages 100–102, discussed the randomized cluster bootstrap (‘strategy 1’) in which clusters are selected by simple random sampling with replacement and then observations within clusters are randomly permuted, the two-stage bootstrap (‘strategy 2’) inwhich,afterselectingclustersasintherandomizedclusterbootstrap,observationswit...",
+   "evidence_file": "scratch/fetched/grep/fieldwelsh_boot.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "saravanan",
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+   "quote": "we perform the hierarchical bootstrap on the two highest level groups (drug versus control group in Fig 1d)",
+   "locator": "Methods, 'Bootstrap' method paragraph",
+   "match": true,
+   "matched_snippet": "...iously reduce sample size and therefore power especially if the number of subjects is small. in the “bootstrap” method, we perform the hierarchical bootstrap on the two highest level groups (drug versus control group in fig 1d) to compute posterior distributions of the range of means possible from each group, as follows. first, we sample with replacement (i.e., we sample from the current distribution in ...",
+   "evidence_file": "scratch/fetched/pages/saravanan_europepmc.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "saravanan",
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+   "quote": "First, we sample with replacement (i.e., we sample from the current distribution in such a way that replications of previously drawn samples are allowed) from the subjects in the group.",
+   "locator": "Methods, 'Bootstrap' method paragraph",
+   "match": true,
+   "matched_snippet": "...control group in fig 1d) to compute posterior distributions of the range of means possible from each group, as follows. first, we sample with replacement (i.e., we sample from the current distribution in such a way that replications of previously drawn samples are allowed) from the subjects in the group. then, for the subjects selected, we then sample with replacement from the individual neurons for the number of neurons that were recorded. we then compute the mean firing rate acr...",
+   "evidence_file": "scratch/fetched/pages/saravanan_europepmc.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "saravanan",
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+   "quote": "Then, for the subjects selected, we then sample with replacement from the individual neurons for the number of neurons that were recorded.",
+   "locator": "Methods, 'Bootstrap' method paragraph",
+   "match": true,
+   "matched_snippet": "...t distribution in such a way that replications of previously drawn samples are allowed) from the subjects in the group. then, for the subjects selected, we then sample with replacement from the individual neurons for the number of neurons that were recorded. we then compute the mean firing rate across the group for that resampled population and repeat the entire process nbootstrap times (nbootstrap =104 for all instances in this paper...",
+   "evidence_file": "scratch/fetched/pages/saravanan_europepmc.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nosek",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+   "quote": "An effective solution is to define the research questions and analysis plan before observing the research outcomes",
+   "locator": "Abstract/introduction paragraph",
+   "match": true,
+   "matched_snippet": "...arch findings. however, ordinary biases in human reasoning, such as hindsight bias, make it hard to avoid this mistake. an effective solution is to define the research questions and analysis plan before observing the research outcomes—a process called preregistration. preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions. a variety of practical...",
+   "evidence_file": "scratch/fetched/pages/nosek_pnas.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nosek",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+   "quote": "Preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions.",
+   "locator": "Article text",
+   "match": true,
+   "matched_snippet": "...efine the research questions and analysis plan before observing the research outcomes—a process called preregistration. preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions. a variety of practical strategies are available to make the best possible use of preregistration in circumstances that fall short of the ideal application, such as when the data a...",
+   "evidence_file": "scratch/fetched/pages/nosek_pnas.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "munafo",
+   "url": "https://www.nature.com/articles/s41562-016-0021",
+   "quote": "Pre-registration of the study design, primary outcome(s) and analysis plan",
+   "locator": "Main text, paragraph introducing pre-registration",
+   "match": true,
+   "matched_snippet": "...ref-cr30 \"maccoun, r. & perlmutter, s. blind analysis: hide results to seek the truth. nature 526, 187–189 \\(2015\\).\"). pre-registration of the study design, primary outcome(s) and analysis plan (see ‘promoting study pre-registration’ section’, below) is a highly effective form of blinding because the data do not exist and the outcomes are not yet known. **improving metho...",
+   "evidence_file": "scratch/fetched/grep/munafo_prereg.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "munafo",
+   "url": "https://www.nature.com/articles/s41562-016-0021",
+   "quote": "is a highly effective form of blinding because the data do not exist and the outcomes are not yet known.",
+   "locator": "Main text, paragraph introducing pre-registration",
+   "match": true,
+   "matched_snippet": "...tion of the study design, primary outcome(s) and analysis plan (see ‘promoting study pre-registration’ section’, below) is a highly effective form of blinding because the data do not exist and the outcomes are not yet known. **improving methodological training.** research design and statistical analysis are mutually dependent. common misperceptions, such as the interpretation of _p_ values[31](/articl...",
+   "evidence_file": "scratch/fetched/grep/munafo_prereg.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "chen_goodman",
+   "url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+   "quote": "That is, we interpolate the lower-order distribution for all words, not just for words that have zero counts in the",
+   "locator": "Section 2.7, immediately after Equation (13) discussion",
+   "match": true,
+   "matched_snippet": "...0 γ (wi−1 i−n+1)pkn(wi|wi−1 i−n+2) if c(wi i−n+1) = 0 where γ (wi−1 i−n+1) is chosen to make the distribution sum to 1. that is, we interpolate the lower-order distribution for all words, not just for words that have zero counts in the higher- order distribution. (using the terminology to be deﬁned in section 2.8, we use an inter... -- 26732:...ormance. now, our aim is to ﬁnd a unigram distribution pkn(wi) such ...",
+   "evidence_file": "scratch/fetched/grep/cg99_kn2.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "chen_goodman",
+   "url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+   "quote": "we have three different parameters, D1, D2, and D3+, that are applied to n-grams with one, two, and three or more counts, respectively.",
+   "locator": "Section 3 'Modified Kneser-Ney smoothing' (following the sentence defining modified Kneser-Ney)",
+   "match": true,
+   "matched_snippet": "...und has excellent performance. instead of using a single discount d for all non-zero counts as in kneser–ney smoothing, we have three different parameters, d1, d2, and d3+, that are applied to n-grams with one, two, and three or more counts, respectively. in other words, instead of using equation (13) from section 2.7, we take pkn(wi|wi−1 i−n+1) = c(wi i−n+1) −d(c(wi i−n+1)) p wi c(wi i−n+1) + γ (wi−1 i−n+1)pkn(wi|wi−1 i−n+2) where...",
+   "evidence_file": "scratch/fetched/grep/cg99_kn2.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "chen_goodman",
+   "url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+   "quote": "Solving for pKN(wi), we obtain",
+   "locator": "Section 2.7, derivation of continuation unigram",
+   "match": true,
+   "matched_snippet": "...precede wi in the training data and where n1+(··) = x wi−1 n1+(wi−1·) = |{(wi−1, wi) : c(wi−1wi) > 0}| = x wi n1+(·wi). solving for pkn(wi), we obtain pkn(wi) = n1+(·wi) n1+(··) . generalizing to higher-order models, we have that pkn(wi|wi−1 i−n+2) = n1+(·wi i−n+2) n1+(·wi−1 i−n+2·) (14) where n1+(·wi i−n+2) = |{wi−n+1 : c(wi i−...",
+   "evidence_file": "scratch/fetched/grep/cg99_kn2.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "quote": "except for the held-out counts for 0 and 1, all the other bigram counts in the held-out set could be estimated pretty well by just subtracting 0.75 from the count in the training set!",
+   "locator": "Chapter C, Section C.1, Fig. C.1 discussion",
+   "match": true,
+   "matched_snippet": "...count 0, 1, 2,...,9, the counts of these bigrams in a held-out corpus also of 22 million words. notice in fig. c.1 that except for the held-out counts for 0 and 1, all the other bigram counts in the held-out set could be estimated pretty well by just subtracting 0.75 from the count in the training set! absolute discounting formalizes this in- absolute discounting tuition by subtracting a fixed (absolute) discount d from each count. the intuition is that since we have good estima...",
+   "evidence_file": "scratch/fetched/grep/jurC_kn.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "quote": "The general recursive formulation is as follows",
+   "locator": "Chapter C, Section C.2, Equation C.9",
+   "match": true,
+   "matched_snippet": "...y, the number of word types that we discounted; in other words, the number of times we applied the normalized discount. the general recursive formulation is as follows: pkn(wi|wi−n+1:i−1) = max(ckn(wi−n+1:i)−d,0) p v ckn(wi−n+1:i−1 v) +λ(wi−n+1:i−1)pkn(wi|wi−n+2:i−1) (c.9) where the definition of the count ckn depends on whether we are counting ...",
+   "evidence_file": "scratch/fetched/pages/jurafskyC_pdf.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "quote": "where the definition of the count cKN depends on whether we are counting the highest-order n-gram being interpolated",
+   "locator": "Chapter C, Section C.2, Equation C.10",
+   "match": true,
+   "matched_snippet": "...is as follows: pkn(wi|wi−n+1:i−1) = max(ckn(wi−n+1:i)−d,0) p v ckn(wi−n+1:i−1 v) +λ(wi−n+1:i−1)pkn(wi|wi−n+2:i−1) (c.9) where the definition of the count ckn depends on whether we are counting the highest-order n-gram being interpolated (for example trigram if we are interpolating trigram, bigram, and unigram) or one of the lower-order n-grams (bigram or unigram if we are interpolating trigram, bigram, and unigra...",
+   "evidence_file": "scratch/fetched/pages/jurafskyC_pdf.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "quote": "At the termination of the recursion, unigrams are interpolated with the uniform distribution",
+   "locator": "Chapter C, Section C.2, Equation C.11",
+   "match": true,
+   "matched_snippet": "...ower orders (c.10) the continuation count of a string · is the number of unique single word contexts for that string ·. at the termination of the recursion, unigrams are interpolated with the uniform distribution, where the parameter ϵ is the empty string: pkn(w) = max(ckn(w)−d,0) p w′ ckn(w′) +λ(ϵ) 1 v (c.11) if we want to include an unknown word <unk>, it’s just included as a regular vo-...",
+   "evidence_file": "scratch/fetched/pages/jurafskyC_pdf.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "quote": "is the number of unique single word contexts for that string",
+   "locator": "Chapter C, Section C.2, continuation count definition",
+   "match": true,
+   "matched_snippet": "...·) = \u001a count(·) for the highest order continuationcount(·) for lower orders (c.10) the continuation count of a string · is the number of unique single word contexts for that string ·. at the termination of the recursion, unigrams are interpolated with the uniform distribution, where the parameter ϵ is the empty string: pkn(w) = max(ckn(w)−d,0) p w′ ckn(w′) +...",
+   "evidence_file": "scratch/fetched/pages/jurafskyC_pdf.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "jurafsky",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+   "quote": "The continuation count of a string",
+   "locator": "Chapter C, Section C.2, continuation count definition",
+   "match": true,
+   "matched_snippet": "...g trigram, bigram, and unigram): ckn(·) = \u001a count(·) for the highest order continuationcount(·) for lower orders (c.10) the continuation count of a string · is the number of unique single word contexts for that string ·. at the termination of the recursion, unigrams are interpolated with the uniform distribution, where the parameter...",
+   "evidence_file": "scratch/fetched/pages/jurafskyC_pdf.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "srilm",
+   "url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+   "quote": "The main idea of Kneser-Ney is to use a modified probability estimate for lower order N-grams used for backoff.",
+   "locator": "ngram-discount man page, DESCRIPTION paragraph",
+   "match": true,
+   "matched_snippet": "..._d_ from the n-gram count. the options **-kndiscount** and **-ukndiscount** differ as to how this constant is computed. the main idea of kneser-ney is to use a modified probability estimate for lower order n-grams used for backoff. specifically, the modified probability for a lower order n-gram is taken to be proportional to the number of unique words that precede it in the training data. with discounting an...",
+   "evidence_file": "scratch/fetched/pages/srilm_man.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "srilm",
+   "url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+   "quote": "Specifically, the modified probability for a lower order N-gram is taken to be proportional to the number of unique words that precede it in the training data.",
+   "locator": "ngram-discount man page, DESCRIPTION paragraph",
+   "match": true,
+   "matched_snippet": "...mputed. the main idea of kneser-ney is to use a modified probability estimate for lower order n-grams used for backoff. specifically, the modified probability for a lower order n-gram is taken to be proportional to the number of unique words that precede it in the training data. with discounting and normalization we get: _f_(_a_ __z_) = (_c_(_a_ __z_) - _d0_) / _c_(_a_ _) ;; for highest order n-grams _f_(__z_) = (_n_(*__z_) - _d1_) / _n_(*_*) ;; for lower...",
+   "evidence_file": "scratch/fetched/pages/srilm_man.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_api",
+   "url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+   "quote": "Interpolated version of Kneser-Ney smoothing.",
+   "locator": "nltk.lm.KneserNeyInterpolated class description",
+   "match": true,
+   "matched_snippet": "...anguagemodel`](nltk.lm.models.html#nltk.lm.models.interpolatedlanguagemodel \"nltk.lm.models.interpolatedlanguagemodel\") interpolated version of kneser-ney smoothing. __init__(_order_ , _discount =0.1_, _** kwargs_)[[source]](../_modules/nltk/lm/models.html#kneserneyinterpolated.__init__)¶ creates new languagemodel. parameters * **vocabulary** ...",
+   "evidence_file": "scratch/fetched/pages/nltk_api.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_api",
+   "url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+   "quote": "discount =0.1",
+   "locator": "nltk.lm.KneserNeyInterpolated constructor signature",
+   "match": true,
+   "matched_snippet": "...uagemodel \"nltk.lm.models.interpolatedlanguagemodel\") interpolated version of kneser-ney smoothing. __init__(_order_ , _discount =0.1_, _** kwargs_)[[source]](../_modules/nltk/lm/models.html#kneserneyinterpolated.__init__)¶ creates new languagemodel. parameters * **vocabulary** (nltk.lm.vocabulary or none) – if ...",
+   "evidence_file": "scratch/fetched/pages/nltk_api.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_models",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py",
+   "quote": "def __init__(self, order, discount=0.1, **kwargs):",
+   "locator": "models.py, KneserNeyInterpolated constructor",
+   "match": true,
+   "matched_snippet": "... **kwargs ) class kneserneyinterpolated(interpolatedlanguagemodel): \"\"\"interpolated version of kneser-ney smoothing.\"\"\" def __init__(self, order, discount=0.1, **kwargs): if not (0 <= discount <= 1): raise valueerror( \"discount must be between 0 and 1 for probabilities to sum to unity.\" ) super().__init__( kneserney, order, params={\"discount\": disc...",
+   "evidence_file": "scratch/fetched/pages/nltk_models.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_models",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py",
+   "quote": "class KneserNeyInterpolated(InterpolatedLanguageModel):",
+   "locator": "models.py, class definition",
+   "match": true,
+   "matched_snippet": "...rder, discount=0.75, **kwargs): super().__init__( absolutediscounting, order, params={\"discount\": discount}, **kwargs ) class kneserneyinterpolated(interpolatedlanguagemodel): \"\"\"interpolated version of kneser-ney smoothing.\"\"\" def __init__(self, order, discount=0.1, **kwargs): if not (0 <= discount <= 1): raise valueerror( \"discount must be between 0 a...",
+   "evidence_file": "scratch/fetched/pages/nltk_models.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_smoothing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+   "quote": "alpha = max(word_continuation_count - self.discount, 0.0) / total_count",
+   "locator": "smoothing.py, KneserNey.alpha_gamma",
+   "match": true,
+   "matched_snippet": "...fix_counts[word], prefix_counts.n()) if len(context) + 1 == self._order else self._continuation_counts(word, context) ) alpha = max(word_continuation_count - self.discount, 0.0) / total_count gamma = self.discount * _count_values_gt_zero(prefix_counts) / total_count return alpha, gamma def _continuation_counts(self, word, context=tuple()): \"\"\"count continuations that e...",
+   "evidence_file": "scratch/fetched/pages/nltk_smoothing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_smoothing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+   "quote": "Continuations track unique ngram \"types\", regardless of how many instances were observed for each \"type\".",
+   "locator": "smoothing.py, KneserNey._continuation_counts docstring",
+   "match": true,
+   "matched_snippet": "...ha, gamma def _continuation_counts(self, word, context=tuple()): \"\"\"count continuations that end with context and word. continuations track unique ngram \"types\", regardless of how many instances were observed for each \"type\". this is different than raw ngram counts which track number of instances. \"\"\" word_counts, totals = self._continuation_index(len(context) + 2) return word_counts[context, word], to...",
+   "evidence_file": "scratch/fetched/pages/nltk_smoothing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_smoothing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+   "quote": "This is different than raw ngram counts which track number of instances.",
+   "locator": "smoothing.py, KneserNey._continuation_counts docstring",
+   "match": true,
+   "matched_snippet": "...ext and word. continuations track unique ngram \"types\", regardless of how many instances were observed for each \"type\". this is different than raw ngram counts which track number of instances. \"\"\" word_counts, totals = self._continuation_index(len(context) + 2) return word_counts[context, word], totals[context] def _continuation_index(self, order): \"\"\"continuation count...",
+   "evidence_file": "scratch/fetched/pages/nltk_smoothing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_smoothing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+   "quote": "word_continuation_count, total_count =",
+   "locator": "smoothing.py, KneserNey.alpha_gamma code selecting raw vs continuation counts",
+   "match": true,
+   "matched_snippet": "...r().__init__(vocabulary, counter, **kwargs) self.discount = discount self._order = order def unigram_score(self, word): word_continuation_count, total_count = self._continuation_counts(word) return word_continuation_count / total_count def alpha_gamma(self, word, context): prefix_counts = self.counts[context] word_continuation_count, to...",
+   "evidence_file": "scratch/fetched/pages/nltk_smoothing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_preprocessing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+   "quote": "Pads both ends of a sentence to length specified by ngram order.",
+   "locator": "preprocessing.py, pad_both_ends docstring",
+   "match": true,
+   "matched_snippet": "...pad_sequence, pad_left=true, left_pad_symbol=\"~~\", pad_right=true, right_pad_symbol=\"~~ \", ) pad_both_ends.__doc__ = \"\"\"pads both ends of a sentence to length specified by ngram order. following convention ~~pads the start of sentence~~ pads its end. \"\"\" def padded_everygrams(order, sentence): \"\"\"helper with some useful defaults. applies pad_both_ends to sentenc...",
+   "evidence_file": "scratch/fetched/pages/nltk_preprocessing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_preprocessing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+   "quote": "right_pad_symbol=\"~~ \"",
+   "locator": "preprocessing.py, pad_both_ends definition (right pad symbol includes trailing space in source)",
+   "match": true,
+   "matched_snippet": "...atten = chain.from_iterable pad_both_ends = partial( pad_sequence, pad_left=true, left_pad_symbol=\"~~\", pad_right=true, right_pad_symbol=\"~~ \", ) pad_both_ends.__doc__ = \"\"\"pads both ends of a sentence to length specified by ngram order. following convention ~~pads the start of sentence~~ pads its end. \"\"\" def padded_eve...",
+   "evidence_file": "scratch/fetched/pages/nltk_preprocessing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "nltk_preprocessing",
+   "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+   "quote": "pad_left=True, left_pad_symbol=\"~~\"",
+   "locator": "preprocessing.py, pad_both_ends definition",
+   "match": true,
+   "matched_snippet": "...ain from nltk.util import everygrams, pad_sequence flatten = chain.from_iterable pad_both_ends = partial( pad_sequence, pad_left=true, left_pad_symbol=\"~~\", pad_right=true, right_pad_symbol=\"~~ \", ) pad_both_ends.__doc__ = \"\"\"pads both ends of a sentence to length specified by ngram order. following convention ~~pads the start of sen...",
+   "evidence_file": "scratch/fetched/pages/nltk_preprocessing.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "lesci",
+   "url": "https://arxiv.org/abs/2506.03149",
+   "quote": "Experimentally, we find that tokenisation consistently affects models' outputs across scales, vocabularies, and tokenisers.",
+   "locator": "Abstract, arXiv:2506.03149",
+   "match": true,
+   "matched_snippet": "...s an arbitrary cutoff point. as such, we can estimate a causal effect by comparing similar subwords around this cutoff. experimentally, we find that tokenisation consistently affects models' outputs across scales, vocabularies, and tokenisers. notably, a subword's presence in a small model's vocabulary may increase its characters' probability by up to 17 times, highlighting tokenisation as a key design choice in languag...",
+   "evidence_file": "scratch/fetched/pages/lead_2506_03149.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "chung",
+   "url": "https://arxiv.org/abs/2508.15390",
+   "quote": "Above 24K, every common word is already tokenized as a single token, so enlarging vocabulary only deepens the relative token-frequency imbalance.",
+   "locator": "Abstract, arXiv:2508.15390",
+   "match": true,
+   "matched_snippet": "... of tokenized text -- formalized via kolmogorov complexity -- and show that larger vocabularies reduce this complexity. above 24k, every common word is already tokenized as a single token, so enlarging vocabulary only deepens the relative token-frequency imbalance. word-level loss decomposition shows that larger vocabularies reduce cross-entropy loss almost exclusively by lowering uncertainty on the 2,500 most frequent words, even though los...",
+   "evidence_file": "scratch/fetched/pages/lead_2508_15390.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "oh_granularity",
+   "url": "https://arxiv.org/abs/2412.11940",
+   "quote": "One factor that has been overlooked in cognitive modeling is the granularity of subword tokens, which explicitly encodes information about word length and frequency",
+   "locator": "Abstract, arXiv:2412.11940",
+   "match": true,
+   "matched_snippet": "...of human readers, which raises questions about how various choices in language modeling influence its predictive power. one factor that has been overlooked in cognitive modeling is the granularity of subword tokens, which explicitly encodes information about word length and frequency, and ultimately influences the quality of vector representations that are learned. this paper presents experiments that manipulate the token granularity and evaluate its impact on...",
+   "evidence_file": "scratch/fetched/pages/lead_2412_11940.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "kalcher",
+   "url": "https://arxiv.org/abs/2602.22958",
+   "quote": "FOT segments text into the frozen vocabulary of a pretrained Byte Pair Encoding (BPE) tokenizer, renumbers tokens by frequency with a fixed table",
+   "locator": "Abstract, arXiv:2602.22958",
+   "match": true,
+   "matched_snippet": "...improves lossless text compression by exploiting the power-law frequency distribution of natural language (zipf's law). fot segments text into the frozen vocabulary of a pretrained byte pair encoding (bpe) tokenizer, renumbers tokens by frequency with a fixed table, and writes them with a short byte code before any standard compressor. because the fot stream is less than half the size of the text, compressors at high levels produce smaller o...",
+   "evidence_file": "scratch/fetched/pages/lead_2602_22958.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "raj",
+   "url": "https://arxiv.org/abs/2412.06926",
+   "quote": "an optimal BPE configuration significantly reduces token count compared to greedy segmentation",
+   "locator": "Abstract, arXiv:2412.06926",
+   "match": true,
+   "matched_snippet": "...out their optimality across model scales and languages. in this work, we demonstrate through extensive experiments that an optimal bpe configuration significantly reduces token count compared to greedy segmentation, yielding improvements in token-saving percentages and performance benefits, particularly for smaller models. we evaluate tokenization performance across various intrinsic and ext...",
+   "evidence_file": "scratch/fetched/pages/lead_2412_06926.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "roberts",
+   "url": "https://arxiv.org/abs/2601.11518",
+   "quote": "Our analysis challenges commonly held heuristics about token lengths, finding them to be overly simplistic.",
+   "locator": "Abstract, arXiv:2601.11518",
+   "match": true,
+   "matched_snippet": "...lysis of tokenization, exploring the compression of sequences to tokens across different distributions of textual data. our analysis challenges commonly held heuristics about token lengths, finding them to be overly simplistic. we hope the insights of our study add clarity and intuition toward tokenization in contemporary llms. subjects: | computation and language (cs.cl) ---|--- cite as: | [arxiv:2601.1...",
+   "evidence_file": "scratch/fetched/pages/lead_2601_11518.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "arnett",
+   "url": "https://arxiv.org/abs/2507.06378",
+   "quote": "We find that morphological alignment does not explain very much variance in model performance",
+   "locator": "Abstract, arXiv:2507.06378",
+   "match": true,
+   "matched_snippet": "...ce for five pre-trained languages models on seven tasks, with at least one task in each of the languages in our sample. we find that morphological alignment does not explain very much variance in model performance, suggesting that morphological alignment alone does not measure dimensions of tokenization quality relevant to model performance. comments: | 6 pages, 3 figures. accepted to the t...",
+   "evidence_file": "scratch/fetched/pages/lead_2507_06378.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "vemula",
+   "url": "https://arxiv.org/abs/2508.08424",
+   "quote": "the choice of tokenizer algorithm is the most significant factor influencing performance, with Unigram-based tokenizers consistently outperforming BPE across most settings.",
+   "locator": "Abstract, arXiv:2508.08424",
+   "match": true,
+   "matched_snippet": "...ions of 600 derivational and 7000 inflectional word forms. > our experiments reveal two key findings for telugu. first, the choice of tokenizer algorithm is the most significant factor influencing performance, with unigram-based tokenizers consistently outperforming bpe across most settings. second, while better morphological alignment shows a moderate, positive correlation with performance on text classification and structure prediction tasks, its impact is secondary...",
+   "evidence_file": "scratch/fetched/pages/lead_2508_08424.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "oh_whitespace",
+   "url": "https://arxiv.org/abs/2406.10851",
+   "quote": "there is a confound posed by the most common method of aggregating subword probabilities",
+   "locator": "Abstract, arXiv:2406.10851",
+   "match": true,
+   "matched_snippet": "...odels are often evaluated to model the incremental processing difficulty of human readers. in this paper, we argue that there is a confound posed by the most common method of aggregating subword probabilities of such language models into word probabilities. this is due to the fact that tokens in the subword vocabulary of most language models have leading whitespaces and therefore do no...",
+   "evidence_file": "scratch/fetched/pages/lead_2406_10851.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "tokeval",
+   "url": "https://arxiv.org/abs/2608.18062",
+   "quote": "information-theoretic metrics predict language modeling abilities",
+   "locator": "Abstract, arXiv:2608.18062",
+   "match": true,
+   "matched_snippet": "...code generation. our experiments suggest that different intrinsic properties have different impacts on model abilities: information-theoretic metrics predict language modeling abilities (spearman rho up to 0.80), while structure-sensitive metrics, such as those measuring digit and line-break handling, correlate with task accuracy. we hope tokeval enables more pri...",
+   "evidence_file": "scratch/fetched/pages/lead_2608_18062.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "schaeffer",
+   "url": "https://arxiv.org/abs/2611.04215",
+   "quote": "We identify and challenge three myths in the tokenization research literature.",
+   "locator": "Abstract, arXiv:2611.04215",
+   "match": true,
+   "matched_snippet": "...mponent of modern language models: before a model sees data, its tokenizer has already determined how the data appears. we identify and challenge three myths in the tokenization research literature. myth #1: bits-per-byte (bpb) is agnostic to the tokenizer and/or the vocabulary size: bpb is tokens per byte times bits per token, and the two factors do not cancel; using untrain...",
+   "evidence_file": "scratch/fetched/pages/lead_2611_04215.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "yang_lib",
+   "url": "https://arxiv.org/abs/2403.00417",
+   "quote": "the Less-is-Better (LiB) model could be a new approach for LLM tokenizer.",
+   "locator": "Abstract, arXiv:2403.00417",
+   "match": true,
+   "matched_snippet": "...nd discusses the benefits of this principle for tokenizer development. based on this principle, the paper proposes that the less-is-better (lib) model could be a new approach for llm tokenizer. the lib model can autonomously learn an integrated vocabulary consisting of subwords, words, and mwes, which effectively reduces both the numbers of tokens and types. comparative ...",
+   "evidence_file": "scratch/fetched/pages/lead_2403_00417.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  },
+  {
+   "source_id": "ayoobi",
+   "url": "https://arxiv.org/abs/2601.14658",
+   "quote": "tokenization can betray LLM reasoning through one-to-many token ID mappings.",
+   "locator": "Abstract, arXiv:2601.14658",
+   "match": true,
+   "matched_snippet": "...esentations as distinct \"words\" even when they are semantically identical at the text level. in this work, we show that tokenization can betray llm reasoning through one-to-many token id mappings. we introduce a tokenization-consistency probe that requires models to replace designated target words in context while leaving all other content unchanged. the task is intentional...",
+   "evidence_file": "scratch/fetched/pages/lead_2601_14658.txt",
+   "method": "case/whitespace-normalized substring check on saved fetch/grep text (same normalization as the publication quote checker)"
+  }
+ ],
+ "quote_check_summary": {
+  "quotes_total": 79,
+  "local_match_true": 79,
+  "local_match_false": 0,
+  "method": "case/whitespace-normalized exact substring in saved fetch/grep text"
+ },
+ "metadata": {
+  "note": "Lead metadata comes from the artifact plan and dependency review; actual metadata below was checked on fetched landing pages, PDF headers, or arXiv comments.",
+  "checked": [
+   {
+    "work": "Yavuz, Meister, Pimentel",
+    "lead": "EMNLP 2026; 2x2 objective x search design space",
+    "actual": "ACL Anthology 2026.emnlp-main.2307, EMNLP 2026, pages 52425-52444; authors Ahmetcan Yavuz, Clara Meister, Tiago Pimentel; arXiv 2609.19145 (submitted 16 Sep 2026); abstract mentions 2x2 design space (BottomUpLL, TopDownComp)"
+   },
+   {
+    "work": "Lopardo et al.",
+    "lead": "Findings of EMNLP 2026",
+    "actual": "ACL Anthology 2026.findings-emnlp.96, Findings of EMNLP 2026, pages 1968-2014; authors Antonio Lopardo, Luis Frentzen Salim, Shikhar Srivastava, Kevin Jiang, Mridul Sharma, Catherine Arnett"
+   },
+   {
+    "work": "TokSuite",
+    "lead": "ICML 2026",
+    "actual": "PMLR 306:2134-2179 (Proceedings of the 43rd ICML, 2026); authors Gul Sena Altintas, Malikeh Ehghaghi, Brian Lester, Fengyuan Liu, Wanru Zhao, Marco Ciccone, Colin Raffel; arXiv 2512.20757 (v2 revised 6 Jul 2026)"
+   },
+   {
+    "work": "Du & Chen",
+    "lead": "arXiv 2609.35869",
+    "actual": "arXiv 2609.35869v1, submitted 26 Sep 2026, title 'The Price of Token Boundaries: Compression Certificates and Prediction'; authors Yuhao Du, Shunian Chen; arXiv PDF header says Preprint; OpenReview page blocked"
+   },
+   {
+    "work": "Schmidt et al.",
+    "lead": "EMNLP 2024, aclanthology 2024.emnlp-main.40, arXiv 2402.18376",
+    "actual": "Confirmed ACL Anthology 2024.emnlp-main.40, EMNLP 2024, pages 678-702; authors Craig W Schmidt, Varshini Reddy, Haoran Zhang, Alec Alameddine, Omri Uzan, Yuval Pinter, Chris Tanner"
+   },
+   {
+    "work": "Lexically Grounded Subword Segmentation",
+    "lead": "EMNLP 2024, 2024.emnlp-main.421, arXiv 2406.13560",
+    "actual": "Confirmed ACL Anthology 2024.emnlp-main.421; authors Jindrich Libovicky, Jindrich Helcl; arXiv HTML 2406.13560v2 contains the premise sentence cleanly"
+   },
+   {
+    "work": "Wolleb et al.",
+    "lead": "EAMT 2023, arXiv 2306.01393; authors Benoist Wolleb, Romain Silvestri, Giorgos/Georgios Vernikos, Ljiljana Dolamic, Andrei Popescu-Belis",
+    "actual": "Confirmed ACL Anthology 2023.eamt-1.14 (Proceedings of 24th EAMT, June 2023, Tampere); published author list spells Georgios Vernikos; arXiv comments 'Accepted at EAMT 2023'"
+   },
+   {
+    "work": "Hayase et al.",
+    "lead": "NeurIPS 2024, arXiv 2407.16607",
+    "actual": "Confirmed arXiv 2407.16607v4 (submitted 23 Jul 2024, revised 30 Nov 2024); PDF header '38th Conference on Neural Information Processing Systems (NeurIPS 2024)'; authors Jonathan Hayase, Alisa Liu, Yejin Choi, Sewoong Oh, Noah A. Smith"
+   },
+   {
+    "work": "Tong et al.",
+    "lead": "USENIX Security 2026, usenixsecurity26-tong.pdf",
+    "actual": "Confirmed landing page and PDF: 35th USENIX Security Symposium, August 12-14, 2026; authors Meng Tong, Yuntao Du, Kejiang Chen, Weiming Zhang, Ninghui Li; equal contribution noted"
+   },
+   {
+    "work": "Land & Meister",
+    "lead": "dependency summary called it preprint",
+    "actual": "arXiv 2608.08847 comments: 'Accepted at EACL 2027'; tokenize.rs page labels it Preprint; year 2026 from arXiv submission"
+   },
+   {
+    "work": "Pimentel et al.",
+    "lead": "dependency source had year null and only arXiv 2312.03897",
+    "actual": "arXiv comments: 'Published at EMNLP 2023'; set year 2023, venue EMNLP 2023"
+   },
+   {
+    "work": "Dror et al.",
+    "lead": "plan paired-bootstrap lead (2018)",
+    "actual": "PDF title 'The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing'; ACL 2018 pages 1383-1392; authors Rotem Dror, Gili Baumer, Segev Shlomov, Roi Reichart"
+   },
+   {
+    "work": "Koehn",
+    "lead": "plan paired-bootstrap lead (2004)",
+    "actual": "ACL Anthology W04-3250: 'Statistical Significance Tests for Machine Translation Evaluation', EMNLP 2004, Barcelona; pages 388-395; author Philipp Koehn"
+   },
+   {
+    "work": "Berg-Kirkpatrick, Burkett, Klein",
+    "lead": "plan lead said 2014 EMNLP",
+    "actual": "ACL Anthology D12-1091: EMNLP-CoNLL 2012 (Jeju Island, Korea, July 12-14, 2012), pages 995-1005; title 'An Empirical Investigation of Statistical Significance in NLP'"
+   },
+   {
+    "work": "Field & Welsh",
+    "lead": "plan two-level bootstrap lead 2007 JRSS-B",
+    "actual": "PDF first page: 'Bootstrapping clustered data', J. R. Statist. Soc. B (2007) 69, Part 3, pp. 369-390; authors C. A. Field and A. H. Welsh"
+   },
+   {
+    "work": "Saravanan, Berman, Sober",
+    "lead": "plan hierarchical bootstrap lead 2020",
+    "actual": "PMC7906290 title 'Application of the hierarchical bootstrap to multi-level data in neuroscience'; authors Varun Saravanan, Gordon J. Berman, Samuel J. Sober"
+   },
+   {
+    "work": "Nosek et al.",
+    "lead": "plan pre-registration lead 2018 PNAS",
+    "actual": "PMC5856500: 'The preregistration revolution', PNAS 2018 Mar 13;115(11):2600-2606; authors Brian A. Nosek, Charles R. Ebersole, Alexander C. DeHaven, David T. Mellor"
+   },
+   {
+    "work": "Munafo et al.",
+    "lead": "plan pre-registration lead 2017 Nature Human Behaviour",
+    "actual": "Nature Human Behaviour page: 'A manifesto for reproducible science', Article 0021, 10 January 2017; authors Marcus R. Munafo, Brian A. Nosek, Dorothy V. M. Bishop, Katherine S. Button, Christopher D. Chambers, Nathalie Percie du Sert, Uri Simonsohn, Eric-Jan Wagenmakers, Jennifer J. Ware, John P. A. Ioannidis"
+   },
+   {
+    "work": "Chen & Goodman",
+    "lead": "plan cited 1999 Computer Speech and Language and said D=0.75",
+    "actual": "PDF first page: 'An empirical study of smoothing techniques for language modeling', Computer Speech and Language (1999) 13, 359-394; authors Stanley F. Chen and Joshua Goodman; section 2.7 derives interpolated KN with discount D; section 3 introduces modified KN with D1, D2, D3+"
+   },
+   {
+    "work": "Jurafsky & Martin",
+    "lead": "plan listed Jurafsky SLP chapter for KN semantics/discount",
+    "actual": "Chapter C draft of August 19, 2026; Section C.1 states Church and Gale held-out counts can be estimated by subtracting 0.75; Section C.2 gives recursive formulas C.9-C.11 and continuation count definition"
+   },
+   {
+    "work": "NLTK",
+    "lead": "plan said minimum order (2), default discount noted; expected NLTK KneserNeyInterpolated details",
+    "actual": "Fetched API page/signature: __init__(order, discount=0.1, **kwargs); models.py default discount 0.1; smoothing.py raw counts at highest order and continuation counts at lower orders; unigram_score uses continuation counts; preprocessing.py pad symbols as rendered. No explicit order>=2 guard found in fetched docs/source"
+   },
+   {
+    "work": "Lesci et al.",
+    "lead": "not in plan lead list; nearest partial candidate found in S14g",
+    "actual": "arXiv 2506.03149; authors Pietro Lesci, Clara Meister, Thomas Hofmann, Andreas Vlachos, Tiago Pimentel; arXiv comments 'Published as a conference paper at ACL 2025'"
+   },
+   {
+    "work": "Chung",
+    "lead": "nearest partial candidate found in S13s",
+    "actual": "arXiv 2508.15390; author Woojin Chung; arXiv comments 'NeurIPS 2025'"
+   },
+   {
+    "work": "Oh & Schuler (granularity)",
+    "lead": "screened candidate found in S07g/S17g",
+    "actual": "arXiv 2412.11940; comments 'ACL 2025'; authors Byung-Doh Oh, William Schuler"
+   },
+   {
+    "work": "Kalcher (FOT)",
+    "lead": "screened candidate found in S03s/S15s",
+    "actual": "arXiv 2602.22958; comments 'Paper accepted at DCC 2027'; author Maximilian Kalcher"
+   },
+   {
+    "work": "Raj et al.",
+    "lead": "nearest partial candidate found in S07g/S19s",
+    "actual": "arXiv 2412.06926; comments 'LoResLM @ COLING 2025'; authors Bharath Raj, Garvit Suri, Vikrant Dewangan, Raghav Sonavane"
+   },
+   {
+    "work": "Roberts et al.",
+    "lead": "screened candidate found in S03g",
+    "actual": "arXiv 2601.11518, submitted 16 Jan 2026; no comments; authors Jonathan Roberts, Kai Han, Samuel Albanie"
+   },
+   {
+    "work": "Arnett et al.",
+    "lead": "screened candidate found in S04g/S17g/S18g",
+    "actual": "arXiv 2507.06378; comments 'Accepted to the Tokenization Workshop at ICML 2025'; authors Catherine Arnett, Marisa Hudspeth, Brendan O'Connor"
+   },
+   {
+    "work": "Vemula et al.",
+    "lead": "screened candidate found in hits list",
+    "actual": "arXiv 2508.08424; authors Saketh Reddy Vemula, Sandipan Dandapat, Dipti Misra Sharma, Parameswari Krishnamurthy; no arXiv comments captured; year 2025"
+   },
+   {
+    "work": "Oh & Schuler (whitespace)",
+    "lead": "screened candidate found in hits list",
+    "actual": "arXiv 2406.10851; comments 'EMNLP 2024'; authors Byung-Doh Oh, William Schuler"
+   },
+   {
+    "work": "TokEval (Meister)",
+    "lead": "screened candidate found in hits list",
+    "actual": "arXiv 2608.18062; comments 'Published as a conference paper at COLM 2026'; author Clara Meister"
+   },
+   {
+    "work": "Schaeffer & Koyejo",
+    "lead": "screened candidate found in hits list",
+    "actual": "arXiv 2611.04215, submitted 3 Nov 2026; no publication comments; authors Rylan Schaeffer, Sanmi Koyejo"
+   },
+   {
+    "work": "Yang (LiB)",
+    "lead": "screened candidate found in hits list",
+    "actual": "arXiv 2403.00417, submitted 1 Mar 2024; author Jinbiao Yang; no publication comments"
+   },
+   {
+    "work": "Ayoobi et al.",
+    "lead": "screened candidate found in hits list",
+    "actual": "arXiv 2601.14658, submitted 21 Jan 2026; authors Navid Ayoobi, Marcus I Armstrong, Arjun Mukherjee; no publication comments"
+   }
+  ]
+ },
+ "discrepancies": [
+  {
+   "lead_vs_actual": "Pairwise-bootstrap paper lead named Berg-Kirkpatrick et al. 2014 EMNLP; actual ACL Anthology D12-1091 is 'An Empirical Investigation of Statistical Significance in NLP', EMNLP-CoNLL 2012 (Jeju Island, July 12-14, 2012), pages 995-1005.",
+   "severity": "metadata year/venue mismatch",
+   "evidence": "https://aclanthology.org/D12-1091/ (fetched landing)"
+  },
+  {
+   "lead_vs_actual": "Wolleb et al. lead gave 90%-95%; EAMT landing abstract says frequency alone accounts for 'approximately 90%' of BLEU scores reached by BPE, while arXiv v3 abstract says '90%-95% of the scores reached by BPE'. We quote arXiv v3 and set venue from EAMT landing.",
+   "severity": "wording difference between arXiv version and publisher abstract",
+   "evidence": "scratch/fetched/pages/wolleb_eamt.txt vs wolleb_abs.txt"
+  },
+  {
+   "lead_vs_actual": "Wolleb author spelling: arXiv page and PDF list Giorgos Vernikos; EAMT ACL Anthology page lists Georgios Vernikos. Published metadata uses Georgios.",
+   "severity": "author-name spelling",
+   "evidence": "ACL Anthology 2023.eamt-1.14 landing"
+  },
+  {
+   "lead_vs_actual": "Dependency list had Pimentel year null; arXiv comments say 'Published at EMNLP 2023', so year set 2023 and venue EMNLP 2023.",
+   "severity": "year/venue added",
+   "evidence": "arXiv abs 2312.03897 comments"
+  },
+  {
+   "lead_vs_actual": "Dependency summary called Land & Meister a preprint; arXiv comments say 'Accepted at EACL 2027', while tokenize.rs labels the page Preprint.",
+   "severity": "peer-review status",
+   "evidence": "arXiv abs 2608.08847 comments; tokenize.rs page"
+  },
+  {
+   "lead_vs_actual": "Chen & Goodman lead mentioned D=0.75; fetched Chen & Goodman 1999 text does not state 0.75 as a prescribed discount. It uses a single discount D in ordinary interpolated KN and three discounts D1, D2, D3+ in modified KN. 0.75 is the empirical held-out observation (Church and Gale) reported in Jurafsky Appendix C.",
+   "severity": "attribution detail",
+   "evidence": "chen-goodman-99.pdf sections 2.7 and 3; jurafsky C.pdf C.1"
+  },
+  {
+   "lead_vs_actual": "Plan lead expected an NLTK minimum order (2); fetched NLTK docs/source show no explicit order >= 2 guard (only 0 <= discount <= 1 is checked). Default discount in NLTK KneserNeyInterpolated is 0.1, not 0.75; set discount=0.75 explicitly if matching experiment protocol.",
+   "severity": "unconfirmed lead detail",
+   "evidence": "nltk models.py, smoothing.py, API page"
+  },
+  {
+   "lead_vs_actual": "TokSuite PMLR PDF fetch returned 0 chars; the arXiv PDF 2512.20757 was used for full-text greps, while PMLR landing was used for formal abstract/metadata. Not a content mismatch, an access limitation.",
+   "severity": "access limitation",
+   "evidence": "toksuite_broad.txt 0 chars vs toksuite_freq.txt from arXiv PDF"
+  },
+  {
+   "lead_vs_actual": "Du & Chen OpenReview forum fetch returned 224 chars with browser verification; peer-review status remains preprint from arXiv header, not confirmed conference acceptance.",
+   "severity": "peer-review status unverified",
+   "evidence": "du_openreview.txt"
+  },
+  {
+   "lead_vs_actual": "Plan's Wolleb wording uses 'compositionality has less importance than previously thought'; arXiv abstract has that exact clause. EAMT landing abstract differs in figure wording; no conflict on conclusion.",
+   "severity": "wording variant",
+   "evidence": "wolleb_abs.txt vs wolleb_eamt.txt"
+  },
+  {
+   "lead_vs_actual": "Plan's Schmidt phrase 'minimum number of tokens for a given vocabulary' is present in PDF abstract; PDF extraction of the full sentence crosses line-wrap hyphens, so the supporting passage uses the verified prefix instead.",
+   "severity": "quote fragment handling",
+   "evidence": "schmidt_broad.txt"
+  },
+  {
+   "lead_vs_actual": "Saturation search hit for the prior ffe51d repository is an own-run repository page, not external prior work; excluded from novelty claims as self-hit.",
+   "severity": "screening classification",
+   "evidence": "search_records S01g/S04g hits"
+  }
+ ],
+ "limitations": [
+  "Desk research only: no experiments, datasets, or model training were run.",
+  "Citation chasing through OpenAlex/Semantic Scholar APIs failed (HTTP 429), so forward citation lists were not enumerated; saturation is limited to the listed queries and top hits.",
+  "Search engines are date-sensitive: 74 queries were run on 2026-12-24; hit sets can drift on rerun. The verdict is bounded to these records.",
+  "Total search hits returned: 639 across 74 queries (16 locate, 18 norm, 40 saturation); all returned hits were screened (max 10 per query). Engine mix: ddgs 29, exa 15, crossref 14, openalex 8, serper 8.",
+  "The PMLR TokSuite PDF, Du OpenReview forum, and one OpenAlex metadata lookup (oa_wolleb mis-guessed DOI) were not accessible; substitutes noted.",
+  "Quote matching here is local whitespace/case substring matching on saved text; the publication gate re-fetches each source URL and runs the official quote checker independently. A quote whose source page changed or blocks re-fetch could still become unverified.",
+  "Query strings and exact top hit tables are preserved in scratch/search_records.jsonl and search_log.json.",
+  "PMC article pages intermittently returned HTTP 200 bot/challenge text under the official checker; the two affected sources use stable alternate URLs containing the same passages: Europe PMC rendered PDF for Saravanan and the PNAS DOI page for Nosek."
+ ],
+ "official_quote_check": {
+  "tool": "aii_verify_quotes.py core_verify_quotes (standalone official checker)",
+  "artifact": "research_out.json supporting_passages",
+  "citations_total": 73,
+  "valid_count": 73,
+  "invalid_count": 0,
+  "error_count": 0,
+  "all_valid": true,
+  "scope_note": "All 73 supporting passages in research_out.json (external sources 1-40) checked against their cited URLs after switching two intermittent PMC article URLs to stable alternate renderings (Europe PMC backend PDF for Saravanan; PNAS DOI for Nosek). The registry has 79 quote checks, including 6 earlier own-run quotes excluded from research_out.",
+  "raw_result_file": "scratch/official_quote_checks.json"
+ }
+}

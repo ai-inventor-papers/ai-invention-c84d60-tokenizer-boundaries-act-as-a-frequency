@@ -1,0 +1,18 @@
+[
+  {"id": "yavuz_abs", "url": "https://arxiv.org/abs/2609.19145", "max_chars": 5000},
+  {"id": "lopardo_acl", "url": "https://aclanthology.org/2026.findings-emnlp.96/", "max_chars": 6000},
+  {"id": "toksuite_pmlr", "url": "https://proceedings.mlr.press/v306/altintas26a.html", "max_chars": 6000},
+  {"id": "toksuite_abs", "url": "https://arxiv.org/abs/2512.20757", "max_chars": 5000},
+  {"id": "du_openreview", "url": "https://openreview.net/forum?id=X0JRRtjqhs", "max_chars": 5000},
+  {"id": "du_abs_v1", "url": "https://arxiv.org/abs/2609.35869v1", "max_chars": 5000},
+  {"id": "schmidt_acl", "url": "https://aclanthology.org/2024.emnlp-main.40/", "max_chars": 6000},
+  {"id": "lexground_acl", "url": "https://aclanthology.org/2024.emnlp-main.421/", "max_chars": 6000},
+  {"id": "wolleb_abs", "url": "https://arxiv.org/abs/2306.01393", "max_chars": 5000},
+  {"id": "hayase_abs", "url": "https://arxiv.org/abs/2407.16607", "max_chars": 5000},
+  {"id": "tong_usenix", "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/tong", "max_chars": 6000},
+  {"id": "nguyen_acl", "url": "https://aclanthology.org/2026.conll-main.3/", "max_chars": 6000},
+  {"id": "bostrom_acl", "url": "https://aclanthology.org/2020.findings-emnlp.414/", "max_chars": 6000},
+  {"id": "land_abs", "url": "https://arxiv.org/abs/2608.08847", "max_chars": 5000},
+  {"id": "land_page", "url": "https://www.tokenize.rs/boundary", "max_chars": 8000},
+  {"id": "pimentel_abs", "url": "https://arxiv.org/abs/2312.03897", "max_chars": 5000}
+]

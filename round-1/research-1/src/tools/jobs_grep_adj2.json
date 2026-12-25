@@ -1,0 +1,12 @@
+[
+  {"id": "yavuz_freq", "url": "https://aclanthology.org/2026.emnlp-main.2307.pdf",
+   "pattern": "token-frequency|token frequency|frequency distribution|frequency structure|intrinsic analys|vocabulary composition|Zipf|bits-per-byte|bpb|BLiMP|vocabulary size|model size|100M|training tokens|FineWeb|C4|the Pile", "max_matches": 25, "context_chars": 280},
+  {"id": "lopardo_freq", "url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+   "pattern": "Zipf|word frequency|token frequency|frequency distribution|frequency of|n-gram|character-level|Spearman|Pearson|word-level|token count|average token|fertility|Renyi|Rényi", "max_matches": 25, "context_chars": 280},
+  {"id": "toksuite_freq", "url": "https://arxiv.org/pdf/2512.20757",
+   "pattern": "word frequency|token frequency|frequency|Zipf|boundar|n-gram|character|correlat|compression|bits per byte|bits-per-byte|fertility|intrinsic|slice", "max_matches": 25, "context_chars": 280},
+  {"id": "du_freq", "url": "https://arxiv.org/pdf/2609.35869",
+   "pattern": "word frequency|token frequency|Zipf|frequency|n-gram|character|Spearman|correlat|held-out bits|prediction quality|licen|pre-tokenisation rule|regular expression", "max_matches": 25, "context_chars": 280},
+  {"id": "schmidt_freq", "url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+   "pattern": "word frequency|token frequency|frequency\b|Zipf|n-gram|character-level|Spearman|correlat|pathpiece|pre-tokenization|pre-tokenisation|vocabulary construction|compression|fertility|average token", "max_matches": 25, "context_chars": 280}
+]

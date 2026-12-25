@@ -1,0 +1,16 @@
+[
+  {"id": "nguyen_key", "url": "https://aclanthology.org/2026.conll-main.3.pdf",
+   "pattern": "vocabulary size|surprisal|words that|get split|split into|reading time|5-gram|LSTM|GPT-2|main finding|we find", "max_matches": 25, "context_chars": 320},
+  {"id": "bostrom_key", "url": "https://aclanthology.org/2020.findings-emnlp.414.pdf",
+   "pattern": "unigram|suboptimal|outperform|better|BPE tokenization|morpholog|greedy", "max_matches": 25, "context_chars": 320},
+  {"id": "land_key", "url": "https://arxiv.org/pdf/2608.08847",
+   "pattern": "bits per byte|bits-per-byte|bits/byte|lowered|boundary marker|improve|compression|BPE and unigram|one form per word|perplexity", "max_matches": 25, "context_chars": 320},
+  {"id": "pimentel_key", "url": "https://arxiv.org/pdf/2312.03897",
+   "pattern": "frequency|better predicted|best predicted|word length|surprisal|correlat|predict|13 languages", "max_matches": 25, "context_chars": 320},
+  {"id": "run_ffe", "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-ffe51d-tokenizer-choice-and-word-frequency/main/README.md",
+   "pattern": "Spearman|0\\.00|boundary|transplant|random cut|random-cut|D =|cross-fit|margin", "max_matches": 25, "context_chars": 320},
+  {"id": "run_d356", "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-d356b7-tokenizer-choice-and-word-frequency/main/round-2/experiment-5/src/report.md",
+   "pattern": "Spearman|0\\.5|0\\.02|gap|partial|16,000|8,000|pipe|character", "max_matches": 25, "context_chars": 320},
+  {"id": "run_19da", "url": "https://raw.githubusercontent.com/ai-inventor-papers/ai-invention-19da68-tokenizer-effect-confined-to-context/main/round-1/experiment-3/src/README.md",
+   "pattern": "bits|Spearman|0\\.16|0\\.03|character|order|stored|50,000|200,000|vocabulary", "max_matches": 25, "context_chars": 320}
+]

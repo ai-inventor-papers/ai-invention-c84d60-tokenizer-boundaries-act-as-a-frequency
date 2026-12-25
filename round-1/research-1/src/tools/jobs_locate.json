@@ -1,0 +1,18 @@
+[
+  {"id": "L01", "mode": "general", "query": "Objective vs. Search: Decomposing What Makes a Good Tokeniser Yavuz"},
+  {"id": "L01s", "mode": "scholarly", "query": "Objective vs Search Decomposing What Makes a Good Tokeniser"},
+  {"id": "L02", "mode": "general", "query": "No Single Tokenizer Feature Reliably Predicts Downstream LM Performance Lopardo"},
+  {"id": "L02s", "mode": "scholarly", "query": "No Single Tokenizer Feature Reliably Predicts Downstream Language Model Performance"},
+  {"id": "L03", "mode": "general", "query": "TokSuite tokenizer evaluation benchmark ICML 2026"},
+  {"id": "L03s", "mode": "scholarly", "query": "TokSuite tokenizer benchmark suite evaluation"},
+  {"id": "L04", "mode": "general", "query": "The Price of Token Boundaries Du Chen arXiv"},
+  {"id": "L04s", "mode": "scholarly", "query": "The Price of Token Boundaries tokenizer"},
+  {"id": "L05", "mode": "general", "query": "Tokenization Is More Than Compression Schmidt arXiv"},
+  {"id": "L05s", "mode": "scholarly", "query": "Tokenization Is More Than Compression"},
+  {"id": "L06", "mode": "general", "query": "\"Lexically Grounded Subword Segmentation\" EMNLP 2024"},
+  {"id": "L06s", "mode": "scholarly", "query": "Lexically Grounded Subword Segmentation"},
+  {"id": "L07", "mode": "general", "query": "toksuite github tokenizer benchmark word frequency slice"},
+  {"id": "L08", "mode": "general", "query": "Tokenization Is More Than Compression Schmidt 2402.18376"},
+  {"id": "L09", "mode": "general", "query": "\"The Price of Token Boundaries\""},
+  {"id": "L10", "mode": "general", "query": "No Single Tokenizer Feature Reliably Predicts findings emnlp 2026 aclanthology"}
+]

@@ -1,0 +1,18 @@
+[
+  {"id": "lead_2601_11518", "url": "https://arxiv.org/abs/2601.11518", "max_chars": 3500},
+  {"id": "lead_2412_06926", "url": "https://arxiv.org/abs/2412.06926", "max_chars": 3500},
+  {"id": "lead_2412_11940", "url": "https://arxiv.org/abs/2412.11940", "max_chars": 3500},
+  {"id": "lead_2406_10851", "url": "https://arxiv.org/abs/2406.10851", "max_chars": 3500},
+  {"id": "lead_2508_08424", "url": "https://arxiv.org/abs/2508.08424", "max_chars": 3500},
+  {"id": "lead_2507_06378", "url": "https://arxiv.org/abs/2507.06378", "max_chars": 3500},
+  {"id": "lead_2611_04215", "url": "https://arxiv.org/abs/2611.04215", "max_chars": 3500},
+  {"id": "lead_2608_18062", "url": "https://arxiv.org/abs/2608.18062", "max_chars": 3500},
+  {"id": "lead_2601_14658", "url": "https://arxiv.org/abs/2601.14658", "max_chars": 3500},
+  {"id": "lead_2403_00417", "url": "https://arxiv.org/abs/2403.00417", "max_chars": 3500},
+  {"id": "oa_wolleb", "url": "https://api.openalex.org/works/doi:10.18653/v1/2023.eamt-1.14?select=id,title,publication_year,cited_by_count", "max_chars": 1500},
+  {"id": "oa_lexground", "url": "https://api.openalex.org/works/doi:10.18653/v1/2024.emnlp-main.421?select=id,title,publication_year,cited_by_count", "max_chars": 1500},
+  {"id": "oa_schmidt", "url": "https://api.openalex.org/works/doi:10.18653/v1/2024.emnlp-main.40?select=id,title,publication_year,cited_by_count", "max_chars": 1500},
+  {"id": "oa_yavuz", "url": "https://api.openalex.org/works/doi:10.18653/2026.emnlp-main.2307?select=id,title,publication_year,cited_by_count", "max_chars": 1500},
+  {"id": "oa_lopardo", "url": "https://api.openalex.org/works/doi:10.18653/2026.findings-emnlp.96?select=id,title,publication_year,cited_by_count", "max_chars": 1500},
+  {"id": "oa_hayase", "url": "https://api.openalex.org/works/doi:10.48550/arxiv.2407.16607?select=id,title,publication_year,cited_by_count", "max_chars": 1500}
+]

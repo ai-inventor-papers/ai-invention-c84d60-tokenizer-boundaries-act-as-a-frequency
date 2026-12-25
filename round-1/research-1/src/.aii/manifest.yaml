@@ -1,0 +1,6 @@
+entries:
+- path: scratch/
+  delete: regenerable
+  source: Rerun tools/run_search_batch.py, tools/run_fetch_batch.py and tools/run_grep_batch.py
+    on the retained tools/jobs_*.json lists, then rerun scratch/build_registry.py
+    and scratch/build_verification.py; see README.md Restoring removed files and reproducibility.md

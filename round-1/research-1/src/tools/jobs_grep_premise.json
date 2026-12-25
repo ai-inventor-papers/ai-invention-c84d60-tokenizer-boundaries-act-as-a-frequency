@@ -1,0 +1,10 @@
+[
+  {"id": "lexground_premise", "url": "https://aclanthology.org/2024.emnlp-main.421.pdf",
+   "pattern": "fewer tokens|frequent words|rare words|desiderat|frequency|token count|split into|number of tokens|piece count|length", "max_matches": 25, "context_chars": 320},
+  {"id": "wolleb_premise", "url": "https://arxiv.org/pdf/2306.01393",
+   "pattern": "Huffman|90|95|frequency accounts|accounts for|compositionality|percent|%", "max_matches": 25, "context_chars": 320},
+  {"id": "hayase_premise", "url": "https://arxiv.org/pdf/2407.16607",
+   "pattern": "merge|ordered|reveals|training data|mixture|token frequency|frequenc", "max_matches": 25, "context_chars": 320},
+  {"id": "tong_premise", "url": "https://www.usenix.org/system/files/usenixsecurity26-tong.pdf",
+   "pattern": "membership|frequency|merge|vocabulary|leak|artifact|attack", "max_matches": 25, "context_chars": 320}
+]

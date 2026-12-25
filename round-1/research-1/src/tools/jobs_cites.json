@@ -1,0 +1,8 @@
+[
+  {"id": "cites_schmidt", "url": "https://api.openalex.org/works?filter=cites:W4404783106&per-page=25&select=title,publication_year,doi,cited_by_count&sort=cited_by_count:desc", "max_chars": 40000},
+  {"id": "cites_lexground", "url": "https://api.openalex.org/works?filter=cites:W4404783377&per-page=25&select=title,publication_year,doi,cited_by_count&sort=cited_by_count:desc", "max_chars": 40000},
+  {"id": "cites_hayase", "url": "https://api.openalex.org/works?filter=cites:W4406074021&per-page=25&select=title,publication_year,doi,cited_by_count&sort=cited_by_count:desc", "max_chars": 40000},
+  {"id": "cites_yavuz", "url": "https://api.openalex.org/works?filter=cites:W7213563771&per-page=25&select=title,publication_year,doi,cited_by_count&sort=cited_by_count:desc", "max_chars": 40000},
+  {"id": "cites_lopardo", "url": "https://api.openalex.org/works?filter=cites:W7222852232&per-page=25&select=title,publication_year,doi,cited_by_count&sort=cited_by_count:desc", "max_chars": 40000},
+  {"id": "oa_wolleb_search", "url": "https://api.openalex.org/works?search=Assessing%20the%20Importance%20of%20Frequency%20versus%20Compositionality%20for%20Subword-based%20Tokenization&select=id,title,doi,cited_by_count&per-page=3", "max_chars": 3000}
+]

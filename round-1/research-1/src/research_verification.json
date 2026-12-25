@@ -1,0 +1,679 @@
+{
+  "valid": true,
+  "file_errors": [],
+  "schema_errors": [],
+  "content_warnings": [
+    "research_out.json: Sources with uncited indices: [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]",
+    "structured_output: Sources with uncited indices: [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]",
+    "Source [1] passage 'these differences primarily affect words that are split by the tokenizer': unverified (source or quote checker unavailable).",
+    "Source [2] passage 'Across downstream tasks and two languages (English and Japanese), we find that the unigram LM tokeni': unverified (source or quote checker unavailable).",
+    "Source [3] passage 'Experiments with CS-DE, EN-FR and EN-DE NMT show that frequency alone accounts for 90%-95% of the sc': unverified (source or quote checker unavailable).",
+    "Source [3] passage 'The approach uses Huffman coding to tokenize words, by order of frequency, using a fixed amount of s': unverified (source or quote checker unavailable).",
+    "Source [4] passage 'Our key insight is that the ordered list of merge rules learned by a BPE tokenizer naturally reveals': unverified (source or quote checker unavailable).",
+    "Source [4] passage \"Given a tokenizer's merge list along with example data for each category of interest, we formulate a\": unverified (source or quote checker unavailable).",
+    "Source [5] passage 'we present the first study on membership leakage through tokenizers and explore five attack methods ': unverified (source or quote checker unavailable).",
+    "Source [6] passage 'Switching to this convention mitigates the duplicate-entry issue, but does not improve compression: ': unverified (source or quote checker unavailable).",
+    "Source [6] passage 'It does result in better language modeling performance for some languages.': unverified (source or quote checker unavailable).",
+    "Source [7] passage 'Across 13 languages and several experimental settings, we find that length is better predicted by fr': unverified (source or quote checker unavailable).",
+    "Source [8] passage 'We posit that a strong segmentation retains the property of the statistical approaches, i.e., that f': unverified (source or quote checker unavailable).",
+    "Source [8] passage 'the subword boundaries should ideally match the actual morpheme boundaries': unverified (source or quote checker unavailable).",
+    "Source [9] passage 'Evaluating models on bits-per-byte, we find that the search procedure, not the objective, is the dom': unverified (source or quote checker unavailable).",
+    "Source [10] passage 'predicts downstream performance across model suites, languages, and tasks.': unverified (source or quote checker unavailable).",
+    "Source [10] passage 'While idiosyncratic correlations exist, they do not generalize.': unverified (source or quote checker unavailable).",
+    "Source [11] passage 'we release fourteen pre-trained models that use different off-the-shelf tokenizers but are otherwise': unverified (source or quote checker unavailable).",
+    "Source [12] passage 'Byte pair encoding lies 2.1% above the constrained lower bound, but 10.9% above the unrestricted bou': unverified (source or quote checker unavailable).",
+    "Source [12] passage 'Compression and prediction favour different dictionaries': unverified (source or quote checker unavailable).",
+    "Source [12] passage 'unrestricted fitting yields higher mean held-out bits per byte under a common unrestricted decoder i': unverified (source or quote checker unavailable).",
+    "Source [12] passage 'cut-placement control preserves each document’s cut count and Unicode-character piece-length multise': unverified (source or quote checker unavailable).",
+    "Source [12] passage 'Thus cut placement affects optimal compression even when the cut count and Unicode-character piece-l': unverified (source or quote checker unavailable).",
+    "Source [13] passage 'We test the hypothesis that fewer tokens lead to better downstream performance': unverified (source or quote checker unavailable).",
+    "Source [13] passage 'We train 64 language models with varying tokenization, ranging in size from 350M to 2.4B parameters': unverified (source or quote checker unavailable).",
+    "Source [14] passage 'Paired bootstrap test This test is very similar to approximate randomization of the permutation test': unverified (source or quote checker unavailable).",
+    "Source [15] passage 'Given a small collection of translated sentences, we repeatedly (say, 1000 times) create new virtual': unverified (source or quote checker unavailable).",
+    "Source [15] passage 'with replacement from the collection.': unverified (source or quote checker unavailable).",
+    "Source [15] passage 'We call this method paired bootstrap resampling, since we compare a pair of systems.': unverified (source or quote checker unavailable).",
+    "Source [16] passage 'The bootstrap therefore draws each x(i) from x itself, sampling n items from x with replacement; the': unverified (source or quote checker unavailable).",
+    "Source [17] passage 'discussed the randomized cluster bootstrap': unverified (source or quote checker unavailable).",
+    "Source [17] passage 'the two-stage bootstrap': unverified (source or quote checker unavailable).",
+    "Source [17] passage 'clusters are selected by simple random sampling with replacement': unverified (source or quote checker unavailable).",
+    "Source [18] passage 'we perform the hierarchical bootstrap on the two highest level groups (drug versus control group in ': unverified (source or quote checker unavailable).",
+    "Source [18] passage 'First, we sample with replacement (i.e., we sample from the current distribution in such a way that ': unverified (source or quote checker unavailable).",
+    "Source [18] passage 'Then, for the subjects selected, we then sample with replacement from the individual neurons for the': unverified (source or quote checker unavailable).",
+    "Source [19] passage 'An effective solution is to define the research questions and analysis plan before observing the res': unverified (source or quote checker unavailable).",
+    "Source [19] passage 'Preregistration distinguishes analyses and outcomes that result from predictions from those that res': unverified (source or quote checker unavailable).",
+    "Source [20] passage 'Pre-registration of the study design, primary outcome(s) and analysis plan': unverified (source or quote checker unavailable).",
+    "Source [20] passage 'is a highly effective form of blinding because the data do not exist and the outcomes are not yet kn': unverified (source or quote checker unavailable).",
+    "Source [21] passage 'That is, we interpolate the lower-order distribution for all words, not just for words that have zer': unverified (source or quote checker unavailable).",
+    "Source [21] passage 'we have three different parameters, D1, D2, and D3+, that are applied to n-grams with one, two, and ': unverified (source or quote checker unavailable).",
+    "Source [21] passage 'Solving for pKN(wi), we obtain': unverified (source or quote checker unavailable).",
+    "Source [22] passage 'except for the held-out counts for 0 and 1, all the other bigram counts in the held-out set could be': unverified (source or quote checker unavailable).",
+    "Source [22] passage 'The general recursive formulation is as follows': unverified (source or quote checker unavailable).",
+    "Source [22] passage 'where the definition of the count cKN depends on whether we are counting the highest-order n-gram be': unverified (source or quote checker unavailable).",
+    "Source [22] passage 'At the termination of the recursion, unigrams are interpolated with the uniform distribution': unverified (source or quote checker unavailable).",
+    "Source [22] passage 'is the number of unique single word contexts for that string': unverified (source or quote checker unavailable).",
+    "Source [22] passage 'The continuation count of a string': unverified (source or quote checker unavailable).",
+    "Source [23] passage 'The main idea of Kneser-Ney is to use a modified probability estimate for lower order N-grams used f': unverified (source or quote checker unavailable).",
+    "Source [23] passage 'Specifically, the modified probability for a lower order N-gram is taken to be proportional to the n': unverified (source or quote checker unavailable).",
+    "Source [24] passage 'Interpolated version of Kneser-Ney smoothing.': unverified (source or quote checker unavailable).",
+    "Source [24] passage 'discount =0.1': unverified (source or quote checker unavailable).",
+    "Source [25] passage 'def __init__(self, order, discount=0.1, **kwargs):': unverified (source or quote checker unavailable).",
+    "Source [25] passage 'class KneserNeyInterpolated(InterpolatedLanguageModel):': unverified (source or quote checker unavailable).",
+    "Source [26] passage 'alpha = max(word_continuation_count - self.discount, 0.0) / total_count': unverified (source or quote checker unavailable).",
+    "Source [26] passage 'Continuations track unique ngram \"types\", regardless of how many instances were observed for each \"t': unverified (source or quote checker unavailable).",
+    "Source [26] passage 'This is different than raw ngram counts which track number of instances.': unverified (source or quote checker unavailable).",
+    "Source [26] passage 'word_continuation_count, total_count =': unverified (source or quote checker unavailable).",
+    "Source [27] passage 'Pads both ends of a sentence to length specified by ngram order.': unverified (source or quote checker unavailable).",
+    "Source [27] passage 'right_pad_symbol=\"~~ \"': unverified (source or quote checker unavailable).",
+    "Source [27] passage 'pad_left=True, left_pad_symbol=\"~~\"': unverified (source or quote checker unavailable).",
+    "Source [28] passage \"Experimentally, we find that tokenisation consistently affects models' outputs across scales, vocabu\": unverified (source or quote checker unavailable).",
+    "Source [29] passage 'Above 24K, every common word is already tokenized as a single token, so enlarging vocabulary only de': unverified (source or quote checker unavailable).",
+    "Source [30] passage 'One factor that has been overlooked in cognitive modeling is the granularity of subword tokens, whic': unverified (source or quote checker unavailable).",
+    "Source [31] passage 'FOT segments text into the frozen vocabulary of a pretrained Byte Pair Encoding (BPE) tokenizer, ren': unverified (source or quote checker unavailable).",
+    "Source [32] passage 'an optimal BPE configuration significantly reduces token count compared to greedy segmentation': unverified (source or quote checker unavailable).",
+    "Source [33] passage 'Our analysis challenges commonly held heuristics about token lengths, finding them to be overly simp': unverified (source or quote checker unavailable).",
+    "Source [34] passage 'We find that morphological alignment does not explain very much variance in model performance': unverified (source or quote checker unavailable).",
+    "Source [35] passage 'the choice of tokenizer algorithm is the most significant factor influencing performance, with Unigr': unverified (source or quote checker unavailable).",
+    "Source [36] passage 'there is a confound posed by the most common method of aggregating subword probabilities': unverified (source or quote checker unavailable).",
+    "Source [37] passage 'information-theoretic metrics predict language modeling abilities': unverified (source or quote checker unavailable).",
+    "Source [38] passage 'We identify and challenge three myths in the tokenization research literature.': unverified (source or quote checker unavailable).",
+    "Source [39] passage 'the Less-is-Better (LiB) model could be a new approach for LLM tokenizer.': unverified (source or quote checker unavailable).",
+    "Source [40] passage 'tokenization can betray LLM reasoning through one-to-many token ID mappings.': unverified (source or quote checker unavailable)."
+  ],
+  "files_found": {
+    "research_out.json": {
+      "exists": true,
+      "path": "research_out.json",
+      "source_count": 40,
+      "size": 65773
+    }
+  },
+  "source_count": 40,
+  "checked_at": "2026-12-25T10:18:35.598828+00:00",
+  "passage_check_scope": "Case/whitespace-normalized text occurrence at the source URL (or archive fallback). Not claim entailment, locator verification, or author/year verification. status=error means unverified, not a misquotation.",
+  "passages": [
+    {
+      "source_index": 1,
+      "source_url": "https://aclanthology.org/2026.conll-main.3/",
+      "quote": "these differences primarily affect words that are split by the tokenizer",
+      "locator": "Abstract, ACL Anthology landing page",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 2,
+      "source_url": "https://aclanthology.org/2020.findings-emnlp.414/",
+      "quote": "Across downstream tasks and two languages (English and Japanese), we find that the unigram LM tokenization method matches or outperforms BPE.",
+      "locator": "Abstract, ACL Anthology landing page",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 3,
+      "source_url": "https://arxiv.org/abs/2306.01393",
+      "quote": "Experiments with CS-DE, EN-FR and EN-DE NMT show that frequency alone accounts for 90%-95% of the scores reached by BPE, hence compositionality has less importance than previously thought.",
+      "locator": "Abstract, arXiv:2306.01393",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 3,
+      "source_url": "https://arxiv.org/abs/2306.01393",
+      "quote": "The approach uses Huffman coding to tokenize words, by order of frequency, using a fixed amount of symbols.",
+      "locator": "Abstract, arXiv:2306.01393",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 4,
+      "source_url": "https://arxiv.org/abs/2407.16607",
+      "quote": "Our key insight is that the ordered list of merge rules learned by a BPE tokenizer naturally reveals information about the token frequencies in its training data.",
+      "locator": "Abstract, arXiv:2407.16607",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 4,
+      "source_url": "https://arxiv.org/abs/2407.16607",
+      "quote": "Given a tokenizer's merge list along with example data for each category of interest, we formulate a linear program that solves for the proportion of each category in the tokenizer's training set.",
+      "locator": "Abstract, arXiv:2407.16607",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 5,
+      "source_url": "https://www.usenix.org/system/files/usenixsecurity26-tong.pdf",
+      "quote": "we present the first study on membership leakage through tokenizers and explore five attack methods to infer dataset membership.",
+      "locator": "PDF abstract",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 6,
+      "source_url": "https://arxiv.org/abs/2608.08847",
+      "quote": "Switching to this convention mitigates the duplicate-entry issue, but does not improve compression: for both vocabulary-learning algorithms, the best marker scheme stays within one percent of the baseline in characters per token, averaged across six languages.",
+      "locator": "Abstract, arXiv:2608.08847",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 6,
+      "source_url": "https://arxiv.org/abs/2608.08847",
+      "quote": "It does result in better language modeling performance for some languages.",
+      "locator": "Abstract, arXiv:2608.08847",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 7,
+      "source_url": "https://arxiv.org/abs/2312.03897",
+      "quote": "Across 13 languages and several experimental settings, we find that length is better predicted by frequency than either of the other hypotheses.",
+      "locator": "Abstract, arXiv:2312.03897",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 8,
+      "source_url": "https://arxiv.org/html/2406.13560v2",
+      "quote": "We posit that a strong segmentation retains the property of the statistical approaches, i.e., that frequent words are split into fewer tokens than rare words.",
+      "locator": "Section 1 Introduction, arXiv HTML 2406.13560v2",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 8,
+      "source_url": "https://arxiv.org/html/2406.13560v2",
+      "quote": "the subword boundaries should ideally match the actual morpheme boundaries",
+      "locator": "Section 1 Introduction, arXiv HTML 2406.13560v2",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 9,
+      "source_url": "https://aclanthology.org/2026.emnlp-main.2307/",
+      "quote": "Evaluating models on bits-per-byte, we find that the search procedure, not the objective, is the dominant factor: bottom-up tokenisers consistently achieve lower bits-per-byte in most settings.",
+      "locator": "Abstract, ACL Anthology landing page",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 10,
+      "source_url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+      "quote": "predicts downstream performance across model suites, languages, and tasks.",
+      "locator": "PDF introduction, main findings list RQ1 (follows 'No intrinsic tokenizer metric reli-')",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 10,
+      "source_url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+      "quote": "While idiosyncratic correlations exist, they do not generalize.",
+      "locator": "PDF introduction, main findings list RQ1",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 11,
+      "source_url": "https://proceedings.mlr.press/v306/altintas26a.html",
+      "quote": "we release fourteen pre-trained models that use different off-the-shelf tokenizers but are otherwise identical, using the same architecture, dataset, training budget, and initialization.",
+      "locator": "PMLR landing abstract, Proceedings of ICML 2026",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 12,
+      "source_url": "https://arxiv.org/pdf/2609.35869",
+      "quote": "Byte pair encoding lies 2.1% above the constrained lower bound, but 10.9% above the unrestricted bound.",
+      "locator": "PDF abstract",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 12,
+      "source_url": "https://arxiv.org/pdf/2609.35869",
+      "quote": "Compression and prediction favour different dictionaries",
+      "locator": "PDF abstract",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 12,
+      "source_url": "https://arxiv.org/pdf/2609.35869",
+      "quote": "unrestricted fitting yields higher mean held-out bits per byte under a common unrestricted decoder in all 12 languages in the paired study and 11 of 12 under independent tuning and evaluation.",
+      "locator": "PDF abstract",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 12,
+      "source_url": "https://arxiv.org/pdf/2609.35869",
+      "quote": "cut-placement control preserves each document’s cut count and Unicode-character piece-length multiset while permuting their order.",
+      "locator": "PDF section on cut-placement control, near Tables 12-13",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 12,
+      "source_url": "https://arxiv.org/pdf/2609.35869",
+      "quote": "Thus cut placement affects optimal compression even when the cut count and Unicode-character piece-length multiset are fixed.",
+      "locator": "PDF section on cut-placement control",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 13,
+      "source_url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+      "quote": "We test the hypothesis that fewer tokens lead to better downstream performance",
+      "locator": "PDF abstract",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 13,
+      "source_url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+      "quote": "We train 64 language models with varying tokenization, ranging in size from 350M to 2.4B parameters",
+      "locator": "PDF introduction",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 14,
+      "source_url": "https://aclanthology.org/P18-1128.pdf",
+      "quote": "Paired bootstrap test This test is very similar to approximate randomization of the permutation test, with the difference that the sampling is done with replacements",
+      "locator": "PDF p. 1388, sampling-based tests, 'Paired bootstrap test' subsection",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 15,
+      "source_url": "https://aclanthology.org/W04-3250.pdf",
+      "quote": "Given a small collection of translated sentences, we repeatedly (say, 1000 times) create new virtual test sets",
+      "locator": "PDF Section 6 'Paired Bootstrap Resampling', procedure paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 15,
+      "source_url": "https://aclanthology.org/W04-3250.pdf",
+      "quote": "with replacement from the collection.",
+      "locator": "PDF Section 6 'Paired Bootstrap Resampling', procedure paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 15,
+      "source_url": "https://aclanthology.org/W04-3250.pdf",
+      "quote": "We call this method paired bootstrap resampling, since we compare a pair of systems.",
+      "locator": "PDF Section 6 'Paired Bootstrap Resampling'",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 16,
+      "source_url": "https://aclanthology.org/D12-1091.pdf",
+      "quote": "The bootstrap therefore draws each x(i) from x itself, sampling n items from x with replacement; these new test sets are called bootstrap samples.",
+      "locator": "PDF bootstrap procedure section, Figure 1 procedure description",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 17,
+      "source_url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+      "quote": "discussed the randomized cluster bootstrap",
+      "locator": "PDF introduction reviewing bootstrap methods for clustered data",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 17,
+      "source_url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+      "quote": "the two-stage bootstrap",
+      "locator": "PDF introduction reviewing bootstrap methods for clustered data",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 17,
+      "source_url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+      "quote": "clusters are selected by simple random sampling with replacement",
+      "locator": "PDF introduction reviewing bootstrap methods for clustered data",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 18,
+      "source_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+      "quote": "we perform the hierarchical bootstrap on the two highest level groups (drug versus control group in Fig 1d)",
+      "locator": "Methods, 'Bootstrap' method paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 18,
+      "source_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+      "quote": "First, we sample with replacement (i.e., we sample from the current distribution in such a way that replications of previously drawn samples are allowed) from the subjects in the group.",
+      "locator": "Methods, 'Bootstrap' method paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 18,
+      "source_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+      "quote": "Then, for the subjects selected, we then sample with replacement from the individual neurons for the number of neurons that were recorded.",
+      "locator": "Methods, 'Bootstrap' method paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 19,
+      "source_url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+      "quote": "An effective solution is to define the research questions and analysis plan before observing the research outcomes",
+      "locator": "Abstract/introduction paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 19,
+      "source_url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+      "quote": "Preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions.",
+      "locator": "Article text",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 20,
+      "source_url": "https://www.nature.com/articles/s41562-016-0021",
+      "quote": "Pre-registration of the study design, primary outcome(s) and analysis plan",
+      "locator": "Main text, paragraph introducing pre-registration",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 20,
+      "source_url": "https://www.nature.com/articles/s41562-016-0021",
+      "quote": "is a highly effective form of blinding because the data do not exist and the outcomes are not yet known.",
+      "locator": "Main text, paragraph introducing pre-registration",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 21,
+      "source_url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+      "quote": "That is, we interpolate the lower-order distribution for all words, not just for words that have zero counts in the",
+      "locator": "Section 2.7, immediately after Equation (13) discussion",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 21,
+      "source_url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+      "quote": "we have three different parameters, D1, D2, and D3+, that are applied to n-grams with one, two, and three or more counts, respectively.",
+      "locator": "Section 3 'Modified Kneser-Ney smoothing' (following the sentence defining modified Kneser-Ney)",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 21,
+      "source_url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+      "quote": "Solving for pKN(wi), we obtain",
+      "locator": "Section 2.7, derivation of continuation unigram",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 22,
+      "source_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "quote": "except for the held-out counts for 0 and 1, all the other bigram counts in the held-out set could be estimated pretty well by just subtracting 0.75 from the count in the training set!",
+      "locator": "Chapter C, Section C.1, Fig. C.1 discussion",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 22,
+      "source_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "quote": "The general recursive formulation is as follows",
+      "locator": "Chapter C, Section C.2, Equation C.9",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 22,
+      "source_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "quote": "where the definition of the count cKN depends on whether we are counting the highest-order n-gram being interpolated",
+      "locator": "Chapter C, Section C.2, Equation C.10",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 22,
+      "source_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "quote": "At the termination of the recursion, unigrams are interpolated with the uniform distribution",
+      "locator": "Chapter C, Section C.2, Equation C.11",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 22,
+      "source_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "quote": "is the number of unique single word contexts for that string",
+      "locator": "Chapter C, Section C.2, continuation count definition",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 22,
+      "source_url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "quote": "The continuation count of a string",
+      "locator": "Chapter C, Section C.2, continuation count definition",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 23,
+      "source_url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+      "quote": "The main idea of Kneser-Ney is to use a modified probability estimate for lower order N-grams used for backoff.",
+      "locator": "ngram-discount man page, DESCRIPTION paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 23,
+      "source_url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+      "quote": "Specifically, the modified probability for a lower order N-gram is taken to be proportional to the number of unique words that precede it in the training data.",
+      "locator": "ngram-discount man page, DESCRIPTION paragraph",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 24,
+      "source_url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+      "quote": "Interpolated version of Kneser-Ney smoothing.",
+      "locator": "nltk.lm.KneserNeyInterpolated class description",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 24,
+      "source_url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+      "quote": "discount =0.1",
+      "locator": "nltk.lm.KneserNeyInterpolated constructor signature",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 25,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py",
+      "quote": "def __init__(self, order, discount=0.1, **kwargs):",
+      "locator": "models.py, KneserNeyInterpolated constructor",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 25,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py",
+      "quote": "class KneserNeyInterpolated(InterpolatedLanguageModel):",
+      "locator": "models.py, class definition",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 26,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+      "quote": "alpha = max(word_continuation_count - self.discount, 0.0) / total_count",
+      "locator": "smoothing.py, KneserNey.alpha_gamma",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 26,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+      "quote": "Continuations track unique ngram \"types\", regardless of how many instances were observed for each \"type\".",
+      "locator": "smoothing.py, KneserNey._continuation_counts docstring",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 26,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+      "quote": "This is different than raw ngram counts which track number of instances.",
+      "locator": "smoothing.py, KneserNey._continuation_counts docstring",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 26,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+      "quote": "word_continuation_count, total_count =",
+      "locator": "smoothing.py, KneserNey.alpha_gamma code selecting raw vs continuation counts",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 27,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+      "quote": "Pads both ends of a sentence to length specified by ngram order.",
+      "locator": "preprocessing.py, pad_both_ends docstring",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 27,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+      "quote": "right_pad_symbol=\"~~ \"",
+      "locator": "preprocessing.py, pad_both_ends definition (right pad symbol includes trailing space in source)",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 27,
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+      "quote": "pad_left=True, left_pad_symbol=\"~~\"",
+      "locator": "preprocessing.py, pad_both_ends definition",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 28,
+      "source_url": "https://arxiv.org/abs/2506.03149",
+      "quote": "Experimentally, we find that tokenisation consistently affects models' outputs across scales, vocabularies, and tokenisers.",
+      "locator": "Abstract, arXiv:2506.03149",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 29,
+      "source_url": "https://arxiv.org/abs/2508.15390",
+      "quote": "Above 24K, every common word is already tokenized as a single token, so enlarging vocabulary only deepens the relative token-frequency imbalance.",
+      "locator": "Abstract, arXiv:2508.15390",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 30,
+      "source_url": "https://arxiv.org/abs/2412.11940",
+      "quote": "One factor that has been overlooked in cognitive modeling is the granularity of subword tokens, which explicitly encodes information about word length and frequency",
+      "locator": "Abstract, arXiv:2412.11940",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 31,
+      "source_url": "https://arxiv.org/abs/2602.22958",
+      "quote": "FOT segments text into the frozen vocabulary of a pretrained Byte Pair Encoding (BPE) tokenizer, renumbers tokens by frequency with a fixed table",
+      "locator": "Abstract, arXiv:2602.22958",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 32,
+      "source_url": "https://arxiv.org/abs/2412.06926",
+      "quote": "an optimal BPE configuration significantly reduces token count compared to greedy segmentation",
+      "locator": "Abstract, arXiv:2412.06926",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 33,
+      "source_url": "https://arxiv.org/abs/2601.11518",
+      "quote": "Our analysis challenges commonly held heuristics about token lengths, finding them to be overly simplistic.",
+      "locator": "Abstract, arXiv:2601.11518",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 34,
+      "source_url": "https://arxiv.org/abs/2507.06378",
+      "quote": "We find that morphological alignment does not explain very much variance in model performance",
+      "locator": "Abstract, arXiv:2507.06378",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 35,
+      "source_url": "https://arxiv.org/abs/2508.08424",
+      "quote": "the choice of tokenizer algorithm is the most significant factor influencing performance, with Unigram-based tokenizers consistently outperforming BPE across most settings.",
+      "locator": "Abstract, arXiv:2508.08424",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 36,
+      "source_url": "https://arxiv.org/abs/2406.10851",
+      "quote": "there is a confound posed by the most common method of aggregating subword probabilities",
+      "locator": "Abstract, arXiv:2406.10851",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 37,
+      "source_url": "https://arxiv.org/abs/2608.18062",
+      "quote": "information-theoretic metrics predict language modeling abilities",
+      "locator": "Abstract, arXiv:2608.18062",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 38,
+      "source_url": "https://arxiv.org/abs/2611.04215",
+      "quote": "We identify and challenge three myths in the tokenization research literature.",
+      "locator": "Abstract, arXiv:2611.04215",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 39,
+      "source_url": "https://arxiv.org/abs/2403.00417",
+      "quote": "the Less-is-Better (LiB) model could be a new approach for LLM tokenizer.",
+      "locator": "Abstract, arXiv:2403.00417",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    },
+    {
+      "source_index": 40,
+      "source_url": "https://arxiv.org/abs/2601.14658",
+      "quote": "tokenization can betray LLM reasoning through one-to-many token ID mappings.",
+      "locator": "Abstract, arXiv:2601.14658",
+      "status": "error",
+      "error_message": "Quote checker returned no matching result"
+    }
+  ]
+}

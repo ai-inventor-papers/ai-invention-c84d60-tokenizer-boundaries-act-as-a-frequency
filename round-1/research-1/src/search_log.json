@@ -1,0 +1,776 @@
+[
+  {
+    "query": "No Single Tokenizer Feature Reliably Predicts Downstream LM Performance Lopardo",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "lopardo"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): lopardo"
+  },
+  {
+    "query": "No Single Tokenizer Feature Reliably Predicts Downstream Language Model Performance",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "lopardo"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): lopardo"
+  },
+  {
+    "query": "TokSuite tokenizer benchmark suite evaluation",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "toksuite",
+      "schaeffer",
+      "lopardo"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): toksuite, schaeffer, lopardo"
+  },
+  {
+    "query": "The Price of Token Boundaries Du Chen arXiv",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "du_chen"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): du_chen"
+  },
+  {
+    "query": "Objective vs Search Decomposing What Makes a Good Tokeniser",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "yavuz"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): yavuz"
+  },
+  {
+    "query": "Objective vs. Search: Decomposing What Makes a Good Tokeniser Yavuz",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "yavuz"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): yavuz"
+  },
+  {
+    "query": "Tokenization Is More Than Compression Schmidt arXiv",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "schmidt"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): schmidt"
+  },
+  {
+    "query": "TokSuite tokenizer evaluation benchmark ICML 2026",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "toksuite",
+      "schaeffer",
+      "lopardo"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): toksuite, schaeffer, lopardo"
+  },
+  {
+    "query": "Tokenization Is More Than Compression",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "schmidt"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): schmidt"
+  },
+  {
+    "query": "The Price of Token Boundaries tokenizer",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "\"Lexically Grounded Subword Segmentation\" EMNLP 2024",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "lexground"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): lexground"
+  },
+  {
+    "query": "Tokenization Is More Than Compression Schmidt 2402.18376",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "schmidt"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): schmidt"
+  },
+  {
+    "query": "\"The Price of Token Boundaries\"",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "du_chen"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): du_chen"
+  },
+  {
+    "query": "Lexically Grounded Subword Segmentation",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "lexground"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): lexground"
+  },
+  {
+    "query": "No Single Tokenizer Feature Reliably Predicts findings emnlp 2026 aclanthology",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "lopardo"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): lopardo"
+  },
+  {
+    "query": "toksuite github tokenizer benchmark word frequency slice",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "toksuite"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): toksuite"
+  },
+  {
+    "query": "An Empirical Investigation of Statistical Significance in NLP Berg-Kirkpatrick",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "dror"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): dror"
+  },
+  {
+    "query": "Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing Dror",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "dror"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): dror"
+  },
+  {
+    "query": "Bootstrapping clustered data Field Welsh 2007",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "field_welsh"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): field_welsh"
+  },
+  {
+    "query": "Statistical Significance Tests for Machine Translation Evaluation Koehn 2004",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "koehn"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): koehn"
+  },
+  {
+    "query": "hierarchical bootstrap two-level resampling clusters units confidence interval",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "field_welsh"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): field_welsh"
+  },
+  {
+    "query": "cluster bootstrap standard errors clustered data",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "The preregistration revolution Nosek 2018 PNAS",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "nosek"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): nosek"
+  },
+  {
+    "query": "Kneser-Ney interpolated formula discount continuation counts",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "jurafsky"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): jurafsky"
+  },
+  {
+    "query": "An Empirical Study of Smoothing Techniques for Language Modeling Chen Goodman",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "chen_goodman"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): chen_goodman"
+  },
+  {
+    "query": "A manifesto for reproducible science Munafo 2017",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "munafo"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): munafo"
+  },
+  {
+    "query": "srilm ngram-discount kneser ney discount 0.75 kenlm",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "srilm"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): srilm"
+  },
+  {
+    "query": "Improved backing-off for m-gram language modeling Kneser Ney 1995",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "preregistered decision rules outcome mapping machine learning",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "NLTK KneserNeyInterpolated source nltk lm models.py",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "nltk_models",
+      "nltk_api"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): nltk_models, nltk_api"
+  },
+  {
+    "query": "An Empirical Investigation of Statistical Significance in NLP Berg-Kirkpatrick 2014 aclanthology",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "bergkirkpatrick"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): bergkirkpatrick"
+  },
+  {
+    "query": "hierarchical bootstrap resampling two levels examples psychology paper",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "saravanan"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): saravanan"
+  },
+  {
+    "query": "\"An Empirical Study of Smoothing Techniques for Language Modeling\" Chen Goodman pdf",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "chen_goodman"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): chen_goodman"
+  },
+  {
+    "query": "Jurafsky Martin Speech and Language Processing chapter 3 n-gram pdf",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [],
+    "notes": "all 9 returned hits screened (top-k=9); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "character n-gram word frequency tokenizer boundaries",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "ffe51d"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): ffe51d"
+  },
+  {
+    "query": "character n-gram word frequency tokenizer boundaries",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [],
+    "notes": "all 9 returned hits screened (top-k=9); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "tokenizer piece boundary frequency code",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "roberts",
+      "ffe51d"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): roberts, ffe51d"
+  },
+  {
+    "query": "boundary layout frequency side channel",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "tokenizer piece boundary frequency code",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "kalcher"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): kalcher"
+  },
+  {
+    "query": "tokenizer boundaries predict word frequency",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "ffe51d",
+      "arnett"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): ffe51d, arnett"
+  },
+  {
+    "query": "boundary-aware character n-gram word frequency",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [],
+    "notes": "all 7 returned hits screened (top-k=7); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "boundary-aware character n-gram word frequency",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [],
+    "notes": "all 9 returned hits screened (top-k=9); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "tokenizer boundaries predict word frequency",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "nguyen_arehalli"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): nguyen_arehalli"
+  },
+  {
+    "query": "boundary layout frequency side channel",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "token count correlates with word frequency subword",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "raj",
+      "wolleb_eamt"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): raj, wolleb_eamt"
+  },
+  {
+    "query": "token count correlates with word frequency subword",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [],
+    "notes": "all 9 returned hits screened (top-k=9); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "BPE unigram matched vocabulary character n-gram word frequency",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [],
+    "notes": "all 7 returned hits screened (top-k=7); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "subword segmentation frequency leakage character n-gram",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "BPE unigram matched vocabulary character n-gram word frequency",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "symbol-normalized character n-gram word frequency",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "symbol-normalized character n-gram word frequency",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [],
+    "notes": "all 9 returned hits screened (top-k=9); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "subword segmentation frequency leakage character n-gram",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "wolleb_eamt"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): wolleb_eamt"
+  },
+  {
+    "query": "frequency-blind boundary transplant",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "permuting token boundaries counterfactual",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [],
+    "notes": "all 7 returned hits screened (top-k=7); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "boundary-layout transplant",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [],
+    "notes": "all 9 returned hits screened (top-k=9); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "permuting token boundaries counterfactual",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "frequency-blind boundary transplant",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "boundary-layout transplant",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "tokenizer boundary intervention causal mediation",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "Huffman code length word frequency tokenizer",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [],
+    "notes": "all 7 returned hits screened (top-k=7); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "Huffman code length word frequency tokenizer",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "kalcher"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): kalcher"
+  },
+  {
+    "query": "counterfactual token segmentation word frequency",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "wolleb_eamt",
+      "lexground",
+      "lesci",
+      "yang_lib"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): wolleb_eamt, lexground, lesci, yang_lib"
+  },
+  {
+    "query": "counterfactual token segmentation word frequency",
+    "engine": "serper",
+    "date": "2026-12-24",
+    "hit_count": 9,
+    "screened_top_k": 9,
+    "relevant_ids": [
+      "chung"
+    ],
+    "notes": "all 9 returned hits screened (top-k=9); target work(s): chung"
+  },
+  {
+    "query": "frequent words fewer tokens subword segmentation",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "lexground"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): lexground"
+  },
+  {
+    "query": "tokenizer boundary intervention causal mediation",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "lesci"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): lesci"
+  },
+  {
+    "query": "word frequency prediction from tokenizer boundaries",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "arnett",
+      "ffe51d"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): arnett, ffe51d"
+  },
+  {
+    "query": "do tokenizer boundaries leak word frequency",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [
+      "ayoobi",
+      "arnett"
+    ],
+    "notes": "all 7 returned hits screened (top-k=7); target work(s): ayoobi, arnett"
+  },
+  {
+    "query": "frequent words fewer tokens subword segmentation",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "piece count word frequency correlation subword segmentation analysis",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "raj"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): raj"
+  },
+  {
+    "query": "do tokenizer boundaries leak word frequency",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "nguyen_arehalli"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): nguyen_arehalli"
+  },
+  {
+    "query": "word frequency prediction from tokenizer boundaries",
+    "engine": "crossref",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "nguyen_arehalli"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): nguyen_arehalli"
+  },
+  {
+    "query": "character n-gram predicts word frequency across tokenizers",
+    "engine": "ddgs",
+    "date": "2026-12-24",
+    "hit_count": 7,
+    "screened_top_k": 7,
+    "relevant_ids": [],
+    "notes": "all 7 returned hits screened (top-k=7); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "character n-gram predicts word frequency across tokenizers",
+    "engine": "openalex",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [],
+    "notes": "all 10 returned hits screened (top-k=10); no registered target work matched by URL/title scan"
+  },
+  {
+    "query": "piece count word frequency correlation subword segmentation analysis",
+    "engine": "exa",
+    "date": "2026-12-24",
+    "hit_count": 10,
+    "screened_top_k": 10,
+    "relevant_ids": [
+      "wolleb_eamt",
+      "schmidt"
+    ],
+    "notes": "all 10 returned hits screened (top-k=10); target work(s): wolleb_eamt, schmidt"
+  }
+]

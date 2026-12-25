@@ -1,0 +1,1065 @@
+{
+  "title": "Can tokenizer boundaries reveal word frequency?",
+  "layman_summary": "This desk review reports that its searches on 2026-12-24 found no study that both measures word frequency from how a tokenizer splits words into pieces and swaps those splits randomly to test the effect.",
+  "summary": "This desk-research artifact reports an external-literature check carried out on 2026-12-24 and gives methodology norms for a planned experiment. It contains a research report, a registry of 40 external sources, 79 locally verified quotes and follow-up questions. No experiments, datasets or paid large language model (LLM) calls were run. The 74 queries split into 16 locate, 18 norm and 40 saturation queries across five engines and returned 639 hits, with 134 locate, 149 norm and 356 saturation hits. Every returned hit was screened, with screened_top_k equal to hit count and at most 10 hits per query.\n\nThe bounded verdict is that the target combination was not found in the searches listed. The target combines (i) a symbol-normalized character n-gram word-frequency score at matched realized vocabulary and (ii) a frequency-blind boundary-layout transplant. Five flagged adjacent works [9], [10], [11], [12], [13] do neither. Du and Chen [12] are the closest related-setting partial for (ii). Their document-level cut-placement control preserves each document's cut count and piece-length multiset while permuting order. It is compression randomization, not a per-word frequency-blind transplant at matched vocabulary. Four premise papers state that frequent words receive fewer tokens [8] and that tokenizer artifacts encode training frequency [3], [4], [5], but provide neither criterion. Lesci et al. [28] show a vocabulary-cutoff regression-discontinuity intervention affecting character probabilities up to 17 times. No screened work supplies both criteria. One own-run repository hit was excluded as a self-hit.\n\nThree prior AI-inventor runs are carried as internal context and are not numbered external citations. ffe51d Experiment 6 uses character 5-gram Kneser-Ney plus boundary features on 218,224 WikiText-103 types with cross-fitting and 2,000 paired bootstrap resamples. D is +0.002 to +0.006 in all eight cells but misses the 0.02 margin. Leak-free designs reverse sign by 0.01 to 0.02, and random-cut control contrast is within about 0.001. d356b7 scores pipe-joined tokenizer pieces with interpolated character Kneser-Ney. Unigram is better by about 0.022 at 16,000 vocabulary across three draws. The 8,000 gap about 0.009 is below the 0.02 protocol threshold. 19da68 compares SentencePiece Byte-Pair Encoding (BPE) and unigram by subword n-gram cross-entropy at matched stored n-gram counts. Unigram is better by 0.16 to 0.18 bits per word at order 2 and 50,000 n-grams, and BPE by 0.03 bits at order 3 and 200,000 on WikiText. These are feature, score or cross-entropy contrasts, not symbol-normalized matched-realized-vocabulary transplants.\n\nThe first methodology norm is paired bootstrap. It uses B = 2,000 held-out word-type resamples with one identical draw across arms and controls, paired D and B_extra, and percentile 95% intervals with standard error (SE). The second is hierarchical two-level bootstrap. It resamples top clusters with replacement and lower units. The third is preregistration. It fixes thresholds |D| >= 0.010, B_extra >= 0.03 and transplant <= 0.005, with an exhaustive decision table mapping outcomes to verdicts before scoring. The fourth is interpolated Kneser-Ney semantics. It uses all-word interpolation, unique-type continuation counts, N1+(·w)/N1+(··) unigram continuation, and modified Kneser-Ney discounts D1, D2 and D3+. Chen and Goodman do not prescribe 0.75. The Natural Language Toolkit (NLTK) defaults to 0.1 and pads with '~~' and '~~ ', so the order-4 experiment must set discount=0.75 explicitly.\n\nLimits include bounded absence and arXiv-versus-ACL Anthology version differences. Citation services returned HTTP 429, blocking forward citation chasing. TokSuite PMLR PDF returned 0 characters, so the arXiv PDF supplied full text. The blocked Du OpenReview forum leaves peer-review status unconfirmed. Local quote verification matched saved texts, while the publication gate re-fetches URLs. Hit sets are date-sensitive for the 74 queries run on 2026-12-24.",
+  "answer": "This external-evidence check asks for work that satisfies two criteria together. Criterion (i) is a symbol-normalized character n-gram word-frequency score at a matched realized vocabulary, and criterion (ii) is a frequency-blind boundary-layout transplant that permutes word boundaries while holding realized vocabulary and frequency information fixed. The bounded verdict is that this combination was not found in the searches listed.\n\nThe premise behind criterion (i) is established in prior literature. Lexically Grounded Subword Segmentation posits that frequent words are split into fewer tokens than rare words [8]. Wolleb et al. report that frequency alone accounts for 90%-95% of neural machine translation (NMT) scores reached by Byte-Pair Encoding (BPE) on CS-DE, EN-FR and EN-DE, using Huffman coding by frequency with a fixed symbol count, and 32,000-symbol Huffman vocabularies are within 10-12% BLEU and 4-8% COMET [3]. Hayase et al. show that ordered BPE merge rules reveal token frequencies in training data and use a linear program to estimate training-data mixture proportions [4]. Tong et al. show membership leakage through tokenizers using merge order and other artifacts with five attack methods [5]. These works show that tokenizer artifacts encode training frequency, but none derives a symbol-normalized character n-gram word-frequency measurement at matched realized vocabulary or carries out a frequency-blind boundary-layout transplant [8], [3], [4], [5].\n\nBroader tokenizer results include vocabulary-size effects on language-model surprisal mainly for words split by the tokenizer [1], unigram matching or outperforming BPE across English and Japanese downstream tasks [2], explicit boundary markers staying within one percent of baseline characters per token across six languages [6], and frequency predicting word length better than channel-capacity or surprisal accounts across 13 languages [7].\n\nFive flagged adjacent works neither test a boundary-only word-frequency predictor beyond length nor carry out a boundary-layout transplant. Yavuz, Meister and Pimentel test a 2x2 objective-by-search design space and find the search procedure, not the objective, dominates bits-per-byte [9]. Lopardo et al. analyze about 200 language models in nine languages and find no intrinsic tokenizer metric reliably predicts downstream performance, while idiosyncratic correlations do not generalize [10]. TokSuite releases fourteen otherwise-identical pretrained models differing only in off-the-shelf tokenizers and a multilingual robustness benchmark [11]. Du and Chen study pre-tokenization cuts as constraints on tokenizer vocabularies and report that compression and prediction favour different dictionaries [12]. Schmidt et al. introduce PathPiece minimum-token segmentation, train 64 models from 350M to 2.4B parameters, and find the fewer-tokens hypothesis false [13]. None of these five tests a boundary-only word-frequency predictor beyond length or carries out a boundary-layout transplant [9], [10], [11], [12], [13].\n\nDu and Chen [12] are the closest related-setting partial for criterion (ii). Their K = 8,192 document-level cut-placement control preserves each document's cut count and Unicode-character piece-length multiset while permuting cuts, and cut placement affects optimal compression even at fixed cut count and length multiset [12]. That control is document-level compression randomization, not a per-word frequency-blind boundary-layout transplant at matched realized vocabulary, and the paper has no symbol-normalized character n-gram word-frequency score [12]. Lesci et al. [28] are the closest causal vocabulary intervention partial. They estimate a causal effect of a subword's vocabulary inclusion on character probabilities via regression discontinuity around the vocabulary cutoff and report increases up to 17 times for a small model's vocabulary [28]. This intervenes on vocabulary inclusion around a cutoff, not per-word boundary layout [28]. Chung [29] holds data, computation and optimization fixed while scaling vocabulary from 24K to 196K, reports common words become single tokens above 24K, and shows word-level loss gains concentrate on the 2,500 most frequent words [29]. Oh and Schuler [30] manipulate token granularity and vocabulary size and evaluate language-model surprisal against reading times [30]. Kalcher [31] renumbers BPE token IDs by frequency into short byte codes for compression [31]. Raj et al. [32] optimize BPE configurations to reduce token count versus greedy segmentation [32]. None supplies a boundary-only word-frequency predictor or transplant [28], [29], [30], [31], [32].\n\nRoberts et al. study token-length compression statistics without a word-frequency predictor [33]. Arnett et al. correlate morphological boundary alignment across 70 languages with downstream performance [34]. Vemula et al. compare unigram and BPE with morphological alignment on Telugu [35]. Oh and Schuler show leading-whitespace aggregation confounds for language-model word probabilities [36]. TokEval supplies tokenizer evaluation metrics [37]. Schaeffer and Koyejo critique tokenization metrics [38]. Yang proposes a Less-is-Better tokenizer design [39]. Ayoobi et al. study tokenizer artifacts in language-model reasoning [40]. None supplies both criteria.\n\nThe verdict rests on 40 saturation queries with 356 hits and the full 74 queries with 639 screened hits, and is bounded to the records for 2026-12-24. Citation services returned HTTP 429, so forward citation chasing was unavailable. Three direct prior AI-inventor runs are carried as internal context in Section 2, and the artifact does not cite their repository URLs as external bibliography entries.",
+  "sources": [
+    {
+      "index": 1,
+      "url": "https://aclanthology.org/2026.conll-main.3/",
+      "title": "Word predictability estimates from language models are not robust to tokenizer vocabulary",
+      "summary": "Compares 100 BPE tokenizer vocabularies from 257 to 50,257 on morphological plausibility, 5-gram/LSTM/GPT-2 surprisal and reading times, finding that differences primarily affect words split by the tokenizer.",
+      "authors": [
+        "Kien Nguyen",
+        "Suhas Arehalli"
+      ],
+      "year": 2026,
+      "venue": "CoNLL 2026 (Proceedings of the 30th Conference on Computational Natural Language Learning)",
+      "peer_review_status": "peer-reviewed conference paper (ACL Anthology)",
+      "supporting_passages": [
+        {
+          "quote": "these differences primarily affect words that are split by the tokenizer",
+          "locator": "Abstract, ACL Anthology landing page"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "url": "https://aclanthology.org/2020.findings-emnlp.414/",
+      "title": "Byte Pair Encoding is Suboptimal for Language Model Pretraining",
+      "summary": "Compares BPE and unigram language-model tokenization for masked language-model pretraining and downstream task performance across English and Japanese, finding unigram matches or outperforms BPE and better aligns morphology.",
+      "authors": [
+        "Kaj Bostrom",
+        "Greg Durrett"
+      ],
+      "year": 2020,
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+      "peer_review_status": "peer-reviewed conference paper (ACL Anthology)",
+      "supporting_passages": [
+        {
+          "quote": "Across downstream tasks and two languages (English and Japanese), we find that the unigram LM tokenization method matches or outperforms BPE.",
+          "locator": "Abstract, ACL Anthology landing page"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "url": "https://arxiv.org/abs/2306.01393",
+      "title": "Assessing the Importance of Frequency versus Compositionality for Subword-based Tokenization in NMT",
+      "summary": "Decomposes BPE benefits into frequency and compositionality using Huffman coding by word frequency with a fixed symbol count, reporting that frequency alone accounts for 90%-95% of BPE neural machine translation scores and that Huffman 32k-symbol vocabularies are within 10-12% BLEU and 4-8% COMET.",
+      "authors": [
+        "Benoist Wolleb",
+        "Romain Silvestri",
+        "Georgios Vernikos",
+        "Ljiljana Dolamic",
+        "Andrei Popescu-Belis"
+      ],
+      "year": 2023,
+      "venue": "Proceedings of the 24th Annual Conference of the European Association for Machine Translation (EAMT 2023)",
+      "peer_review_status": "peer-reviewed conference paper (EAMT 2023, ACL Anthology)",
+      "supporting_passages": [
+        {
+          "quote": "Experiments with CS-DE, EN-FR and EN-DE NMT show that frequency alone accounts for 90%-95% of the scores reached by BPE, hence compositionality has less importance than previously thought.",
+          "locator": "Abstract, arXiv:2306.01393"
+        },
+        {
+          "quote": "The approach uses Huffman coding to tokenize words, by order of frequency, using a fixed amount of symbols.",
+          "locator": "Abstract, arXiv:2306.01393"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "url": "https://arxiv.org/abs/2407.16607",
+      "title": "Data Mixture Inference: What do BPE Tokenizers Reveal about their Training Data?",
+      "summary": "Shows that the ordered list of BPE merge rules reveals token frequencies in training data and uses a linear program with example data per category to estimate training-data mixture proportions for GPT-4O, Mistral Nemo, Llama 3, GPT-3.5 and Claude.",
+      "authors": [
+        "Jonathan Hayase",
+        "Alisa Liu",
+        "Yejin Choi",
+        "Sewoong Oh",
+        "Noah A. Smith"
+      ],
+      "year": 2024,
+      "venue": "38th Conference on Neural Information Processing Systems (NeurIPS 2024)",
+      "peer_review_status": "peer-reviewed conference paper (NeurIPS 2024)",
+      "supporting_passages": [
+        {
+          "quote": "Our key insight is that the ordered list of merge rules learned by a BPE tokenizer naturally reveals information about the token frequencies in its training data.",
+          "locator": "Abstract, arXiv:2407.16607"
+        },
+        {
+          "quote": "Given a tokenizer's merge list along with example data for each category of interest, we formulate a linear program that solves for the proportion of each category in the tokenizer's training set.",
+          "locator": "Abstract, arXiv:2407.16607"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "url": "https://www.usenix.org/system/files/usenixsecurity26-tong.pdf",
+      "title": "Membership Inference Attacks on Tokenizers of Large Language Models",
+      "summary": "Presents membership inference attacks on large language models through tokenizer merge order and other artifacts, with five attack methods on millions of Internet samples and an adaptive defense.",
+      "authors": [
+        "Meng Tong",
+        "Yuntao Du",
+        "Kejiang Chen",
+        "Weiming Zhang",
+        "Ninghui Li"
+      ],
+      "year": 2026,
+      "venue": "35th USENIX Security Symposium (August 12-14, 2026)",
+      "peer_review_status": "peer-reviewed conference proceedings (USENIX Security 2026)",
+      "supporting_passages": [
+        {
+          "quote": "we present the first study on membership leakage through tokenizers and explore five attack methods to infer dataset membership.",
+          "locator": "PDF abstract"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "url": "https://arxiv.org/abs/2608.08847",
+      "title": "Explicit Boundary Markers for Subword Vocabularies",
+      "summary": "Introduces atomic explicit word-boundary markers in pretraining for BPE and unigram vocabularies, finding the best marker scheme stays within one percent of baseline characters per token across six languages while improving language modeling for some languages.",
+      "authors": [
+        "Sander Land",
+        "Clara Meister"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2608.08847; accepted at EACL 2027 per arXiv comments",
+      "peer_review_status": "accepted at EACL 2027 (per arXiv comments; proceedings not verified); arXiv preprint",
+      "supporting_passages": [
+        {
+          "quote": "Switching to this convention mitigates the duplicate-entry issue, but does not improve compression: for both vocabulary-learning algorithms, the best marker scheme stays within one percent of the baseline in characters per token, averaged across six languages.",
+          "locator": "Abstract, arXiv:2608.08847"
+        },
+        {
+          "quote": "It does result in better language modeling performance for some languages.",
+          "locator": "Abstract, arXiv:2608.08847"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "url": "https://arxiv.org/abs/2312.03897",
+      "title": "Revisiting the Optimality of Word Lengths",
+      "summary": "Compares Zipf frequency, channel-capacity and surprisal accounts of word length across 13 languages, finding frequency predicts length better than the other hypotheses.",
+      "authors": [
+        "Tiago Pimentel",
+        "Clara Meister",
+        "Ethan Gotlieb Wilcox",
+        "Kyle Mahowald",
+        "Ryan Cotterell"
+      ],
+      "year": 2023,
+      "venue": "arXiv:2312.03897; published at EMNLP 2023 per arXiv comments",
+      "peer_review_status": "peer-reviewed (EMNLP 2023 per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "Across 13 languages and several experimental settings, we find that length is better predicted by frequency than either of the other hypotheses.",
+          "locator": "Abstract, arXiv:2312.03897"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "url": "https://arxiv.org/html/2406.13560v2",
+      "title": "Lexically Grounded Subword Segmentation",
+      "summary": "Proposes Morfessor-style unsupervised morphological pre-tokenization, algebraic subword embeddings grounded in word-embedding space, cosine-similarity-minus-length segmentation and subword bigram beam search, evaluated through morphological boundary precision, Renyi efficiency, part-of-speech tagging and machine translation in eight languages.",
+      "authors": [
+        "Jindrich Libovicky",
+        "Jindrich Helcl"
+      ],
+      "year": 2024,
+      "venue": "EMNLP 2024 (ACL Anthology 2024.emnlp-main.421; arXiv:2406.13560)",
+      "peer_review_status": "peer-reviewed conference paper (EMNLP 2024)",
+      "supporting_passages": [
+        {
+          "quote": "We posit that a strong segmentation retains the property of the statistical approaches, i.e., that frequent words are split into fewer tokens than rare words.",
+          "locator": "Section 1 Introduction, arXiv HTML 2406.13560v2"
+        },
+        {
+          "quote": "the subword boundaries should ideally match the actual morpheme boundaries",
+          "locator": "Section 1 Introduction, arXiv HTML 2406.13560v2"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "url": "https://aclanthology.org/2026.emnlp-main.2307/",
+      "title": "Objective vs. Search: Decomposing What Makes a Good Tokeniser",
+      "summary": "Tests a 2x2 design space of objective (likelihood versus compression) and search (BottomUpLL versus TopDownComp) for tokenizers, finding the search procedure, not the objective, is the dominant factor for language-model bits-per-byte, while BLiMP shows no consistent relationship.",
+      "authors": [
+        "Ahmetcan Yavuz",
+        "Clara Meister",
+        "Tiago Pimentel"
+      ],
+      "year": 2026,
+      "venue": "EMNLP 2026 (ACL Anthology 2026.emnlp-main.2307, pages 52425-52444)",
+      "peer_review_status": "peer-reviewed conference paper (EMNLP 2026)",
+      "supporting_passages": [
+        {
+          "quote": "Evaluating models on bits-per-byte, we find that the search procedure, not the objective, is the dominant factor: bottom-up tokenisers consistently achieve lower bits-per-byte in most settings.",
+          "locator": "Abstract, ACL Anthology landing page"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "url": "https://aclanthology.org/2026.findings-emnlp.96.pdf",
+      "title": "No Single Tokenizer Feature Reliably Predicts Downstream Language Model Performance",
+      "summary": "Analyzes approximately 200 language models trained on nine languages and finds no intrinsic tokenizer metric reliably predicts downstream performance across model suites, languages and tasks, while idiosyncratic correlations exist and do not generalize.",
+      "authors": [
+        "Antonio Lopardo",
+        "Luis Frentzen Salim",
+        "Shikhar Srivastava",
+        "Kevin Jiang",
+        "Mridul Sharma",
+        "Catherine Arnett"
+      ],
+      "year": 2026,
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026 (pages 1968-2014)",
+      "peer_review_status": "peer-reviewed conference paper (Findings of EMNLP 2026)",
+      "supporting_passages": [
+        {
+          "quote": "predicts downstream performance across model suites, languages, and tasks.",
+          "locator": "PDF introduction, main findings list RQ1 (follows 'No intrinsic tokenizer metric reli-')"
+        },
+        {
+          "quote": "While idiosyncratic correlations exist, they do not generalize.",
+          "locator": "PDF introduction, main findings list RQ1"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "url": "https://proceedings.mlr.press/v306/altintas26a.html",
+      "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+      "summary": "Releases fourteen otherwise-identical pretrained models differing only in off-the-shelf tokenizers and a multilingual robustness benchmark for perturbations in English, Chinese, Farsi, Italian and Turkish.",
+      "authors": [
+        "Gul Sena Altintas",
+        "Malikeh Ehghaghi",
+        "Brian Lester",
+        "Fengyuan Liu",
+        "Wanru Zhao",
+        "Marco Ciccone",
+        "Colin Raffel"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306:2134-2179, 2026",
+      "peer_review_status": "peer-reviewed conference proceedings (ICML 2026)",
+      "supporting_passages": [
+        {
+          "quote": "we release fourteen pre-trained models that use different off-the-shelf tokenizers but are otherwise identical, using the same architecture, dataset, training budget, and initialization.",
+          "locator": "PMLR landing abstract, Proceedings of ICML 2026"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "url": "https://arxiv.org/pdf/2609.35869",
+      "title": "The Price of Token Boundaries: Compression Certificates and Prediction",
+      "summary": "Studies pre-tokenization cut boundaries as constraints on tokenizer vocabularies with compression certificates and boundary licences, reports that compression and prediction favour different dictionaries, and includes a K = 8,192 document-level cut-placement control permuting piece-length order.",
+      "authors": [
+        "Yuhao Du",
+        "Shunian Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2609.35869v1 (submitted 26 Sep 2026); preprint",
+      "peer_review_status": "preprint (not peer-reviewed; OpenReview page blocked by browser check)",
+      "supporting_passages": [
+        {
+          "quote": "Byte pair encoding lies 2.1% above the constrained lower bound, but 10.9% above the unrestricted bound.",
+          "locator": "PDF abstract"
+        },
+        {
+          "quote": "Compression and prediction favour different dictionaries",
+          "locator": "PDF abstract"
+        },
+        {
+          "quote": "unrestricted fitting yields higher mean held-out bits per byte under a common unrestricted decoder in all 12 languages in the paired study and 11 of 12 under independent tuning and evaluation.",
+          "locator": "PDF abstract"
+        },
+        {
+          "quote": "cut-placement control preserves each document’s cut count and Unicode-character piece-length multiset while permuting their order.",
+          "locator": "PDF section on cut-placement control, near Tables 12-13"
+        },
+        {
+          "quote": "Thus cut placement affects optimal compression even when the cut count and Unicode-character piece-length multiset are fixed.",
+          "locator": "PDF section on cut-placement control"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "url": "https://aclanthology.org/2024.emnlp-main.40.pdf",
+      "title": "Tokenization Is More Than Compression",
+      "summary": "Introduces PathPiece minimum-token segmentation, trains 64 language models from 350M to 2.4B parameters varying tokenization, and finds the fewer-tokens hypothesis false.",
+      "authors": [
+        "Craig W Schmidt",
+        "Varshini Reddy",
+        "Haoran Zhang",
+        "Alec Alameddine",
+        "Omri Uzan",
+        "Yuval Pinter",
+        "Chris Tanner"
+      ],
+      "year": 2024,
+      "venue": "EMNLP 2024 (ACL Anthology 2024.emnlp-main.40, pages 678-702)",
+      "peer_review_status": "peer-reviewed conference paper (EMNLP 2024)",
+      "supporting_passages": [
+        {
+          "quote": "We test the hypothesis that fewer tokens lead to better downstream performance",
+          "locator": "PDF abstract"
+        },
+        {
+          "quote": "We train 64 language models with varying tokenization, ranging in size from 350M to 2.4B parameters",
+          "locator": "PDF introduction"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "url": "https://aclanthology.org/P18-1128.pdf",
+      "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+      "summary": "Provides a paired bootstrap test convention for natural language processing significance testing with sampling done with replacement, and reviews permutation and bootstrap tests.",
+      "authors": [
+        "Rotem Dror",
+        "Gili Baumer",
+        "Segev Shlomov",
+        "Roi Reichart"
+      ],
+      "year": 2018,
+      "venue": "ACL 2018 (Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, Melbourne, July 15-20, 2018), pages 1383-1392",
+      "peer_review_status": "peer-reviewed conference paper (ACL 2018)",
+      "supporting_passages": [
+        {
+          "quote": "Paired bootstrap test This test is very similar to approximate randomization of the permutation test, with the difference that the sampling is done with replacements",
+          "locator": "PDF p. 1388, sampling-based tests, 'Paired bootstrap test' subsection"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "url": "https://aclanthology.org/W04-3250.pdf",
+      "title": "Statistical Significance Tests for Machine Translation Evaluation",
+      "summary": "Proposes paired bootstrap resampling for machine translation evaluation, creating virtual test sets by drawing sentences with replacement and comparing a pair of systems.",
+      "authors": [
+        "Philipp Koehn"
+      ],
+      "year": 2004,
+      "venue": "EMNLP 2004 (ACL Anthology W04-3250, Barcelona, July 2004)",
+      "peer_review_status": "peer-reviewed conference paper (EMNLP 2004)",
+      "supporting_passages": [
+        {
+          "quote": "Given a small collection of translated sentences, we repeatedly (say, 1000 times) create new virtual test sets",
+          "locator": "PDF Section 6 'Paired Bootstrap Resampling', procedure paragraph"
+        },
+        {
+          "quote": "with replacement from the collection.",
+          "locator": "PDF Section 6 'Paired Bootstrap Resampling', procedure paragraph"
+        },
+        {
+          "quote": "We call this method paired bootstrap resampling, since we compare a pair of systems.",
+          "locator": "PDF Section 6 'Paired Bootstrap Resampling'"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "url": "https://aclanthology.org/D12-1091.pdf",
+      "title": "An Empirical Investigation of Statistical Significance in NLP",
+      "summary": "Uses paired bootstrap resampling over test items in machine translation evaluation, drawing each bootstrap sample of n items from the observed data with replacement.",
+      "authors": [
+        "Taylor Berg-Kirkpatrick",
+        "David Burkett",
+        "Dan Klein"
+      ],
+      "year": 2012,
+      "venue": "EMNLP-CoNLL 2012 (Jeju Island, Korea, July 12-14, 2012), pages 995-1005",
+      "peer_review_status": "peer-reviewed conference paper (EMNLP-CoNLL 2012)",
+      "supporting_passages": [
+        {
+          "quote": "The bootstrap therefore draws each x(i) from x itself, sampling n items from x with replacement; these new test sets are called bootstrap samples.",
+          "locator": "PDF bootstrap procedure section, Figure 1 procedure description"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+      "title": "Bootstrapping clustered data",
+      "summary": "Reviews and derives theoretical results for cluster bootstrap methods for clustered data, including randomized cluster bootstrap and two-stage bootstrap with clusters selected by simple random sampling with replacement.",
+      "authors": [
+        "C. A. Field",
+        "A. H. Welsh"
+      ],
+      "year": 2007,
+      "venue": "Journal of the Royal Statistical Society: Series B, 69(3):369-390",
+      "peer_review_status": "peer-reviewed journal article",
+      "supporting_passages": [
+        {
+          "quote": "discussed the randomized cluster bootstrap",
+          "locator": "PDF introduction reviewing bootstrap methods for clustered data"
+        },
+        {
+          "quote": "the two-stage bootstrap",
+          "locator": "PDF introduction reviewing bootstrap methods for clustered data"
+        },
+        {
+          "quote": "clusters are selected by simple random sampling with replacement",
+          "locator": "PDF introduction reviewing bootstrap methods for clustered data"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC7906290&blobtype=pdf",
+      "title": "Application of the hierarchical bootstrap to multi-level data in neuroscience",
+      "summary": "Shows the hierarchical bootstrap for multi-level neuroscience data, resampling subjects with replacement and then neurons within selected subjects, keeping the Type-I error bound and power relative to summarizing.",
+      "authors": [
+        "Varun Saravanan",
+        "Gordon J. Berman",
+        "Samuel J. Sober"
+      ],
+      "year": 2020,
+      "venue": "Neuron, Behavior, and Data Analysis Theory, 3(5) (PMC7906290)",
+      "peer_review_status": "peer-reviewed journal article (PMC author manuscript)",
+      "supporting_passages": [
+        {
+          "quote": "we perform the hierarchical bootstrap on the two highest level groups (drug versus control group in Fig 1d)",
+          "locator": "Methods, 'Bootstrap' method paragraph"
+        },
+        {
+          "quote": "First, we sample with replacement (i.e., we sample from the current distribution in such a way that replications of previously drawn samples are allowed) from the subjects in the group.",
+          "locator": "Methods, 'Bootstrap' method paragraph"
+        },
+        {
+          "quote": "Then, for the subjects selected, we then sample with replacement from the individual neurons for the number of neurons that were recorded.",
+          "locator": "Methods, 'Bootstrap' method paragraph"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1708274114",
+      "title": "The preregistration revolution",
+      "summary": "Explains preregistration as defining research questions and analysis plans before observing outcomes, and distinguishes predicted analyses and outcomes from postdictions.",
+      "authors": [
+        "Brian A. Nosek",
+        "Charles R. Ebersole",
+        "Alexander C. DeHaven",
+        "David T. Mellor"
+      ],
+      "year": 2018,
+      "venue": "Proceedings of the National Academy of Sciences (PNAS) 115(11):2600-2606, 2018",
+      "peer_review_status": "peer-reviewed journal article",
+      "supporting_passages": [
+        {
+          "quote": "An effective solution is to define the research questions and analysis plan before observing the research outcomes",
+          "locator": "Abstract/introduction paragraph"
+        },
+        {
+          "quote": "Preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions.",
+          "locator": "Article text"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "url": "https://www.nature.com/articles/s41562-016-0021",
+      "title": "A manifesto for reproducible science",
+      "summary": "Presents a reproducible-science manifesto covering preregistration of study design, primary outcomes and analysis plan, blinding, replication and reporting, and argues preregistration is effective blinding because outcomes are not yet known.",
+      "authors": [
+        "Marcus R. Munafo",
+        "Brian A. Nosek",
+        "Dorothy V. M. Bishop",
+        "Katherine S. Button",
+        "Christopher D. Chambers",
+        "Nathalie Percie du Sert",
+        "Uri Simonsohn",
+        "Eric-Jan Wagenmakers",
+        "Jennifer J. Ware",
+        "John P. A. Ioannidis"
+      ],
+      "year": 2017,
+      "venue": "Nature Human Behaviour 1, Article 0021 (10 January 2017)",
+      "peer_review_status": "peer-reviewed journal article (open access Perspective)",
+      "supporting_passages": [
+        {
+          "quote": "Pre-registration of the study design, primary outcome(s) and analysis plan",
+          "locator": "Main text, paragraph introducing pre-registration"
+        },
+        {
+          "quote": "is a highly effective form of blinding because the data do not exist and the outcomes are not yet known.",
+          "locator": "Main text, paragraph introducing pre-registration"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "url": "https://u.cs.biu.ac.il/~yogo/courses/mt2013/papers/chen-goodman-99.pdf",
+      "title": "An empirical study of smoothing techniques for language modeling",
+      "summary": "Derives interpolated Kneser-Ney with the lower-order distribution for all words and introduces modified Kneser-Ney with three discounts D1, D2 and D3+, while ordinary single-discount Kneser-Ney uses one discount D.",
+      "authors": [
+        "Stanley F. Chen",
+        "Joshua Goodman"
+      ],
+      "year": 1999,
+      "venue": "Computer Speech and Language 13:359-394 (1999)",
+      "peer_review_status": "peer-reviewed journal article",
+      "supporting_passages": [
+        {
+          "quote": "That is, we interpolate the lower-order distribution for all words, not just for words that have zero counts in the",
+          "locator": "Section 2.7, immediately after Equation (13) discussion"
+        },
+        {
+          "quote": "we have three different parameters, D1, D2, and D3+, that are applied to n-grams with one, two, and three or more counts, respectively.",
+          "locator": "Section 3 'Modified Kneser-Ney smoothing' (following the sentence defining modified Kneser-Ney)"
+        },
+        {
+          "quote": "Solving for pKN(wi), we obtain",
+          "locator": "Section 2.7, derivation of continuation unigram"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/C.pdf",
+      "title": "Speech and Language Processing (3rd edition draft), Chapter C: Kneser-Ney Smoothing",
+      "summary": "Textbook draft chapter on Kneser-Ney smoothing gives the general recursive formulation, continuation counts and uniform unigram termination, and reports Church and Gale's empirical 0.75 discount observation.",
+      "authors": [
+        "Daniel Jurafsky",
+        "James H. Martin"
+      ],
+      "year": 2026,
+      "venue": "Textbook draft chapter, draft of August 19, 2026",
+      "peer_review_status": "textbook draft; not peer-reviewed",
+      "supporting_passages": [
+        {
+          "quote": "except for the held-out counts for 0 and 1, all the other bigram counts in the held-out set could be estimated pretty well by just subtracting 0.75 from the count in the training set!",
+          "locator": "Chapter C, Section C.1, Fig. C.1 discussion"
+        },
+        {
+          "quote": "The general recursive formulation is as follows",
+          "locator": "Chapter C, Section C.2, Equation C.9"
+        },
+        {
+          "quote": "where the definition of the count cKN depends on whether we are counting the highest-order n-gram being interpolated",
+          "locator": "Chapter C, Section C.2, Equation C.10"
+        },
+        {
+          "quote": "At the termination of the recursion, unigrams are interpolated with the uniform distribution",
+          "locator": "Chapter C, Section C.2, Equation C.11"
+        },
+        {
+          "quote": "is the number of unique single word contexts for that string",
+          "locator": "Chapter C, Section C.2, continuation count definition"
+        },
+        {
+          "quote": "The continuation count of a string",
+          "locator": "Chapter C, Section C.2, continuation count definition"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "url": "https://www.speech.sri.com/projects/srilm/manpages/ngram-discount.7.html",
+      "title": "SRILM ngram-discount documentation",
+      "summary": "Documents Kneser-Ney discounting options and explains that lower-order estimates are proportional to the number of unique words preceding them, with interpolation options.",
+      "authors": null,
+      "year": null,
+      "venue": "SRILM documentation man page (ngram-discount)",
+      "peer_review_status": "technical documentation; not peer-reviewed",
+      "supporting_passages": [
+        {
+          "quote": "The main idea of Kneser-Ney is to use a modified probability estimate for lower order N-grams used for backoff.",
+          "locator": "ngram-discount man page, DESCRIPTION paragraph"
+        },
+        {
+          "quote": "Specifically, the modified probability for a lower order N-gram is taken to be proportional to the number of unique words that precede it in the training data.",
+          "locator": "ngram-discount man page, DESCRIPTION paragraph"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "url": "https://www.nltk.org/api/nltk.lm.KneserNeyInterpolated.html",
+      "title": "nltk.lm.KneserNeyInterpolated - NLTK API documentation",
+      "summary": "Documentation reference for nltk.lm.KneserNeyInterpolated gives the class description and constructor signature with default discount 0.1.",
+      "authors": [
+        "NLTK Team"
+      ],
+      "year": null,
+      "venue": "NLTK documentation API reference",
+      "peer_review_status": "open-source documentation (not peer-reviewed)",
+      "supporting_passages": [
+        {
+          "quote": "Interpolated version of Kneser-Ney smoothing.",
+          "locator": "nltk.lm.KneserNeyInterpolated class description"
+        },
+        {
+          "quote": "discount =0.1",
+          "locator": "nltk.lm.KneserNeyInterpolated constructor signature"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/models.py",
+      "title": "nltk/lm/models.py - NLTK source code",
+      "summary": "NLTK source defines the KneserNeyInterpolated class with constructor default discount 0.1 and passes the KneserNey estimator to the interpolation base.",
+      "authors": [
+        "NLTK developers"
+      ],
+      "year": null,
+      "venue": "NLTK source code repository (develop branch)",
+      "peer_review_status": "open-source code; not peer-reviewed",
+      "supporting_passages": [
+        {
+          "quote": "def __init__(self, order, discount=0.1, **kwargs):",
+          "locator": "models.py, KneserNeyInterpolated constructor"
+        },
+        {
+          "quote": "class KneserNeyInterpolated(InterpolatedLanguageModel):",
+          "locator": "models.py, class definition"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/smoothing.py",
+      "title": "nltk/lm/smoothing.py - NLTK source code",
+      "summary": "NLTK source implements Kneser-Ney alpha and gamma, uses raw counts at the highest order and continuation counts at lower orders, uses continuation counts in unigram_score, and sets gamma proportional to nonzero prefix values.",
+      "authors": [
+        "NLTK developers"
+      ],
+      "year": null,
+      "venue": "NLTK source code repository (develop branch)",
+      "peer_review_status": "open-source code; not peer-reviewed",
+      "supporting_passages": [
+        {
+          "quote": "alpha = max(word_continuation_count - self.discount, 0.0) / total_count",
+          "locator": "smoothing.py, KneserNey.alpha_gamma"
+        },
+        {
+          "quote": "Continuations track unique ngram \"types\", regardless of how many instances were observed for each \"type\".",
+          "locator": "smoothing.py, KneserNey._continuation_counts docstring"
+        },
+        {
+          "quote": "This is different than raw ngram counts which track number of instances.",
+          "locator": "smoothing.py, KneserNey._continuation_counts docstring"
+        },
+        {
+          "quote": "word_continuation_count, total_count =",
+          "locator": "smoothing.py, KneserNey.alpha_gamma code selecting raw vs continuation counts"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "url": "https://raw.githubusercontent.com/nltk/nltk/develop/nltk/lm/preprocessing.py",
+      "title": "nltk/lm/preprocessing.py - NLTK source code",
+      "summary": "NLTK source defines pad_both_ends with left pad symbol '~~' and right pad symbol '~~ ' and provides padded_everygrams for language-model training streams.",
+      "authors": [
+        "NLTK developers"
+      ],
+      "year": null,
+      "venue": "NLTK source code repository (develop branch)",
+      "peer_review_status": "open-source code; not peer-reviewed",
+      "supporting_passages": [
+        {
+          "quote": "Pads both ends of a sentence to length specified by ngram order.",
+          "locator": "preprocessing.py, pad_both_ends docstring"
+        },
+        {
+          "quote": "right_pad_symbol=\"~~ \"",
+          "locator": "preprocessing.py, pad_both_ends definition (right pad symbol includes trailing space in source)"
+        },
+        {
+          "quote": "pad_left=True, left_pad_symbol=\"~~\"",
+          "locator": "preprocessing.py, pad_both_ends definition"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "url": "https://arxiv.org/abs/2506.03149",
+      "title": "Causal Estimation of Tokenisation Bias",
+      "summary": "Estimates causal effects of subword vocabulary inclusion on character probabilities using regression discontinuity around a vocabulary cutoff, reporting effects across scales, vocabularies and tokenizers and character probability increases up to 17 times.",
+      "authors": [
+        "Pietro Lesci",
+        "Clara Meister",
+        "Thomas Hofmann",
+        "Andreas Vlachos",
+        "Tiago Pimentel"
+      ],
+      "year": 2025,
+      "venue": "ACL 2025 (per arXiv comments)",
+      "peer_review_status": "peer-reviewed conference paper (ACL 2025 per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "Experimentally, we find that tokenisation consistently affects models' outputs across scales, vocabularies, and tokenisers.",
+          "locator": "Abstract, arXiv:2506.03149"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "url": "https://arxiv.org/abs/2508.15390",
+      "title": "Exploiting Vocabulary Frequency Imbalance in Language Model Pre-training",
+      "summary": "Scales vocabulary from 24K to 196K holding data, computation and optimization fixed, shows common words become single tokens above 24K, and finds word-level loss gains concentrate on the 2,500 most frequent words.",
+      "authors": [
+        "Woojin Chung"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025 (per arXiv comments)",
+      "peer_review_status": "peer-reviewed conference paper (NeurIPS 2025 per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "Above 24K, every common word is already tokenized as a single token, so enlarging vocabulary only deepens the relative token-frequency imbalance.",
+          "locator": "Abstract, arXiv:2508.15390"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "url": "https://arxiv.org/abs/2412.11940",
+      "title": "The Impact of Token Granularity on the Predictive Power of Language Model Surprisal",
+      "summary": "Manipulates subword token granularity and vocabulary size, evaluates language-model surprisal against naturalistic reading times and garden-path constructions, and reports the 8,000-vocabulary setting most predictive for naturalistic reading times.",
+      "authors": [
+        "Byung-Doh Oh",
+        "William Schuler"
+      ],
+      "year": 2025,
+      "venue": "ACL 2025 (per arXiv comments)",
+      "peer_review_status": "peer-reviewed conference paper (ACL 2025 per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "One factor that has been overlooked in cognitive modeling is the granularity of subword tokens, which explicitly encodes information about word length and frequency",
+          "locator": "Abstract, arXiv:2412.11940"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "url": "https://arxiv.org/abs/2602.22958",
+      "title": "Frequency-Ordered Tokenization for Better Text Compression",
+      "summary": "Presents Frequency-Ordered Tokenization, renumbering pretrained BPE token IDs by frequency with a fixed table and writing short byte codes, improving zlib/xz/brotli/zstd compression on enwik8 and enwik9.",
+      "authors": [
+        "Maximilian Kalcher"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2602.22958v3; accepted at DCC 2027 per arXiv comments",
+      "peer_review_status": "accepted at DCC 2027 (per arXiv comments); arXiv preprint",
+      "supporting_passages": [
+        {
+          "quote": "FOT segments text into the frozen vocabulary of a pretrained Byte Pair Encoding (BPE) tokenizer, renumbers tokens by frequency with a fixed table",
+          "locator": "Abstract, arXiv:2602.22958"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "url": "https://arxiv.org/abs/2412.06926",
+      "title": "When Every Token Counts: Optimal Segmentation for Low-Resource Language Models",
+      "summary": "Optimizes BPE configurations to reduce token count compared with greedy segmentation, reporting token-saving percentages and performance benefits especially for smaller and multilingual low-resource models.",
+      "authors": [
+        "Bharath Raj",
+        "Garvit Suri",
+        "Vikrant Dewangan",
+        "Raghav Sonavane"
+      ],
+      "year": 2024,
+      "venue": "arXiv:2412.06926v5; LoResLM @ COLING 2025 per arXiv comments",
+      "peer_review_status": "workshop paper accepted at LoResLM @ COLING 2025 (per arXiv comments); arXiv preprint",
+      "supporting_passages": [
+        {
+          "quote": "an optimal BPE configuration significantly reduces token count compared to greedy segmentation",
+          "locator": "Abstract, arXiv:2412.06926"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "url": "https://arxiv.org/abs/2601.11518",
+      "title": "How Long Is a Piece of String? A Brief Empirical Analysis of Tokenizers",
+      "summary": "Empirically analyzes token compression across tokenizers and domains and challenges commonly held token-length heuristics as overly simplistic.",
+      "authors": [
+        "Jonathan Roberts",
+        "Kai Han",
+        "Samuel Albanie"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2601.11518v1, submitted 16 Jan 2026; preprint",
+      "peer_review_status": "preprint",
+      "supporting_passages": [
+        {
+          "quote": "Our analysis challenges commonly held heuristics about token lengths, finding them to be overly simplistic.",
+          "locator": "Abstract, arXiv:2601.11518"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "url": "https://arxiv.org/abs/2507.06378",
+      "title": "Evaluating Morphological Alignment of Tokenizers in 70 Languages",
+      "summary": "Expands MorphScore morphological token-boundary alignment to 70 languages and correlates alignment with downstream performance across five pretrained models and seven tasks, finding alignment explains little variance.",
+      "authors": [
+        "Catherine Arnett",
+        "Marisa Hudspeth",
+        "Brendan O'Connor"
+      ],
+      "year": 2025,
+      "venue": "Tokenization Workshop at ICML 2025 per arXiv comments",
+      "peer_review_status": "workshop paper accepted at the Tokenization Workshop at ICML 2025 (per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "We find that morphological alignment does not explain very much variance in model performance",
+          "locator": "Abstract, arXiv:2507.06378"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "url": "https://arxiv.org/abs/2508.08424",
+      "title": "Rethinking Tokenization for Rich Morphology: The Dominance of Unigram over BPE and Morphological Alignment",
+      "summary": "Evaluates BPE versus unigram tokenizers with small BERT models on Telugu plus Hindi and English using gold morpheme segmentations, finding tokenizer algorithm most significant with unigram outperforming BPE across most settings.",
+      "authors": [
+        "Saketh Reddy Vemula",
+        "Sandipan Dandapat",
+        "Dipti Misra Sharma",
+        "Parameswari Krishnamurthy"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2508.08424v3, submitted Aug 2025; preprint",
+      "peer_review_status": "preprint",
+      "supporting_passages": [
+        {
+          "quote": "the choice of tokenizer algorithm is the most significant factor influencing performance, with Unigram-based tokenizers consistently outperforming BPE across most settings.",
+          "locator": "Abstract, arXiv:2508.08424"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "url": "https://arxiv.org/abs/2406.10851",
+      "title": "Leading Whitespaces of Language Models' Subword Vocabulary Pose a Confound for Calculating Word Probabilities",
+      "summary": "Shows that leading whitespaces in tokenizer subword vocabularies confound aggregating subword language-model probabilities into word probabilities, proposes a decoding correction, and tests garden-path and reading-time effects.",
+      "authors": [
+        "Byung-Doh Oh",
+        "William Schuler"
+      ],
+      "year": 2024,
+      "venue": "EMNLP 2024 per arXiv comments",
+      "peer_review_status": "peer-reviewed conference paper (EMNLP 2024 per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "there is a confound posed by the most common method of aggregating subword probabilities",
+          "locator": "Abstract, arXiv:2406.10851"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "url": "https://arxiv.org/abs/2608.18062",
+      "title": "TokEval: A Tokenizer Evaluation Suite",
+      "summary": "Introduces TokEval, a tokenizer evaluation metric suite beyond fertility and compression capturing UTF-8 character boundary integrity and digit place-value boundaries, tested with controlled pretraining, and information-theoretic metrics predict language-model abilities with Spearman rho up to 0.80.",
+      "authors": [
+        "Clara Meister"
+      ],
+      "year": 2026,
+      "venue": "Published as a conference paper at COLM 2026 per arXiv comments",
+      "peer_review_status": "peer-reviewed conference paper (COLM 2026 per arXiv comments)",
+      "supporting_passages": [
+        {
+          "quote": "information-theoretic metrics predict language modeling abilities",
+          "locator": "Abstract, arXiv:2608.18062"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "url": "https://arxiv.org/abs/2611.04215",
+      "title": "Tokenizer Myths and Where To Find Them",
+      "summary": "Identifies and challenges three tokenization myths, including that bits-per-byte is not tokenizer or vocabulary-size agnostic and that lower bits-per-byte does not imply better models, and presents a tokenizer trilemma.",
+      "authors": [
+        "Rylan Schaeffer",
+        "Sanmi Koyejo"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.04215v1, submitted Nov 2026; preprint",
+      "peer_review_status": "preprint",
+      "supporting_passages": [
+        {
+          "quote": "We identify and challenge three myths in the tokenization research literature.",
+          "locator": "Abstract, arXiv:2611.04215"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "url": "https://arxiv.org/abs/2403.00417",
+      "title": "Rethinking Tokenization: Crafting Better Tokenizers for Large Language Models",
+      "summary": "Traces word-to-subword tokenizer evolution and proposes the Principle of Least Effort and the Less-is-Better model integrating subwords, words and multiword expressions with token count and type comparisons.",
+      "authors": [
+        "Jinbiao Yang"
+      ],
+      "year": 2024,
+      "venue": "arXiv:2403.00417v1, submitted 1 Mar 2024; preprint",
+      "peer_review_status": "preprint",
+      "supporting_passages": [
+        {
+          "quote": "the Less-is-Better (LiB) model could be a new approach for LLM tokenizer.",
+          "locator": "Abstract, arXiv:2403.00417"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "url": "https://arxiv.org/abs/2601.14658",
+      "title": "Say Anything but This: When Tokenizer Betrays Reasoning in LLMs",
+      "summary": "Shows that tokenization can betray language-model reasoning through one-to-many token ID mappings, using a tokenization-consistency probe over 11,000 replacement trials and a taxonomy of eight tokenizer artifacts including whitespace-boundary shifts.",
+      "authors": [
+        "Navid Ayoobi",
+        "Marcus I. Armstrong",
+        "Arjun Mukherjee"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2601.14658v1, submitted Jan 2026; preprint",
+      "peer_review_status": "preprint",
+      "supporting_passages": [
+        {
+          "quote": "tokenization can betray LLM reasoning through one-to-many token ID mappings.",
+          "locator": "Abstract, arXiv:2601.14658"
+        }
+      ]
+    }
+  ],
+  "follow_up_questions": [
+    "How does a frequency-blind boundary-layout transplant at matched realized vocabulary change the symbol-normalized character n-gram word-frequency score when tokenizer training text excludes held-out word types?",
+    "How do hierarchical two-level bootstrap intervals over primary and secondary splits compare with paired bootstrap intervals over held-out word types for the planned transplant contrast?",
+    "How should an order-4 interpolated Kneser-Ney model use the planned caret, dollar and pipe sentinels so that toy-sequence conditional probabilities match NLTK to 1e-6 and seen-context distributions sum to 1?"
+  ],
+  "out_expected_files": {
+    "output": "research_out.json",
+    "reproducibility": "reproducibility.md"
+  },
+  "novelty_boundary": "The premise is already established. Frequent words receive fewer tokens [8], and tokenizer artifacts encode training frequency through Huffman frequency coding [3], ordered merge rules [4] and membership leakage [5]. The five flagged works [9], [10], [11], [12], [13] neither test a boundary-only word-frequency predictor beyond length nor carry out a boundary-layout transplant. Du and Chen [12] provide only a related-setting partial. Their document-level cut-placement control permutes cuts while preserving cut count and piece-length multiset, not per-word frequency-blind boundaries at matched realized vocabulary. Novelty is claimed only for two criteria: (i) a symbol-normalized character n-gram word-frequency measurement at matched realized vocabulary, and (ii) a frequency-blind boundary-layout transplant treated as causal mediation. No screened work found in the searches listed combines both criteria. The claim is bounded to the 74 queries and 639 screened hits recorded on 2026-12-24.",
+  "methodology_norms": [
+    {
+      "norm": "Paired bootstrap",
+      "convention": "Resample held-out word types with replacement using B = 2,000 resamples at fixed seed 0, with one identical draw applied to both tokenizer arms and controlled baselines. Compute the paired difference D and B_extra on each resample, and report percentile 95% confidence intervals and standard error (SE).",
+      "sources": [
+        14,
+        15,
+        16
+      ],
+      "quote": "We call this method paired bootstrap resampling, since we compare a pair of systems.",
+      "quote_locator": "PDF Section 6 'Paired Bootstrap Resampling'",
+      "implication": "The planned CPU experiment should generate 2,000 held-out-type resamples once with seed 0 and reuse the identical sampled indices across arms and baselines, then compute D and B_extra per resample and report percentile 95% intervals with SE. The shared draw keeps arm scores paired on the same virtual held-out set."
+    },
+    {
+      "norm": "Hierarchical two-level bootstrap",
+      "convention": "Resample highest-level clusters (primary and secondary splits) with replacement first, then resample lower units within each selected cluster with replacement. Never treat correlated splits as independent replications, and the hierarchical bootstrap keeps the Type-I error bound and preserves power relative to summarizing at one level.",
+      "sources": [
+        17,
+        18
+      ],
+      "quote": "First, we sample with replacement (i.e., we sample from the current distribution in such a way that replications of previously drawn samples are allowed) from the subjects in the group.",
+      "quote_locator": "Methods, 'Bootstrap' method paragraph",
+      "implication": "For the planned CPU experiment, resample primary and secondary splits with replacement at the top level and then resample held-out word types within each selected split, reusing the split draw across arms. Treating correlated splits or nested types as independent replications overstates effective sample size and weakens the Type-I error control."
+    },
+    {
+      "norm": "Pre-registration with exhaustive outcome mapping",
+      "convention": "protocol.md fixes thresholds |D| >= 0.010, B_extra >= 0.03 and transplant <= 0.005, and fixes an exhaustive decision table mapping literal outcome Q and mechanism outcome M to verdicts before scoring. verdict_table.json extracts pass/fail per cell mechanically, and no prose adjudication occurs after outcomes are seen.",
+      "sources": [
+        19,
+        20
+      ],
+      "quote": "An effective solution is to define the research questions and analysis plan before observing the research outcomes",
+      "quote_locator": "Abstract/introduction paragraph",
+      "implication": "Write protocol.md before scoring cells with the thresholds and complete Q-versus-M decision table, have a script fill verdict_table.json from numeric outcomes, and forbid prose relabeling after seeing results. This keeps predicted analyses separate from postdictions."
+    },
+    {
+      "norm": "Interpolated Kneser-Ney semantics including NLTK specifics",
+      "convention": "Use the lower-order distribution for all words, not only zero-count words. Lower-order counts are continuation counts of unique types N1+(context·), unigram continuation is N1+(·w)/N1+(··), the highest order uses raw count c, and recursive interpolation uses lambda = D * N1+(context) / sum counts with uniform base. Modified Kneser-Ney uses D1, D2 and D3+. Chen and Goodman (1999) use a single D for ordinary KN and do not prescribe 0.75. The 0.75 value is Church and Gale's empirical held-out observation reported by Jurafsky. NLTK KneserNeyInterpolated defaults to discount 0.1, so set discount=0.75 and order=4 explicitly. In NLTK smoothing.py, alpha_gamma uses raw prefix_counts when len(context)+1 == self._order else continuation counts, gamma = discount * count_values_gt_zero(prefix_counts) / total_count, unigram_score uses continuation_count / total_count, and _continuation_counts counts unique ngram types > 0. NLTK pads both ends with '~~' and '~~ ', so the planned sentinel mapping (^, $, |) must be documented. No explicit order >= 2 guard was found.",
+      "sources": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "quote": "That is, we interpolate the lower-order distribution for all words, not just for words that have zero counts in the",
+      "quote_locator": "Section 2.7, immediately after Equation (13) discussion",
+      "implication": "Implement order-4 interpolated Kneser-Ney with discount=0.75 explicitly, raw counts at the highest order and continuation counts at lower orders, all-word interpolation to a uniform unigram base. Document sentinels and verify a toy-sequence conditional probability matches NLTK to 1e-6 with seen-context distributions summing to 1. Add the experiment's own order check because no order >= 2 guard was found."
+    }
+  ],
+  "saturation_search": {
+    "queries_run": 40,
+    "queries": [
+      "character n-gram word frequency tokenizer boundaries",
+      "character n-gram word frequency tokenizer boundaries",
+      "tokenizer piece boundary frequency code",
+      "boundary layout frequency side channel",
+      "tokenizer piece boundary frequency code",
+      "tokenizer boundaries predict word frequency",
+      "boundary-aware character n-gram word frequency",
+      "boundary-aware character n-gram word frequency",
+      "tokenizer boundaries predict word frequency",
+      "boundary layout frequency side channel",
+      "token count correlates with word frequency subword",
+      "token count correlates with word frequency subword",
+      "BPE unigram matched vocabulary character n-gram word frequency",
+      "subword segmentation frequency leakage character n-gram",
+      "BPE unigram matched vocabulary character n-gram word frequency",
+      "symbol-normalized character n-gram word frequency",
+      "symbol-normalized character n-gram word frequency",
+      "subword segmentation frequency leakage character n-gram",
+      "frequency-blind boundary transplant",
+      "permuting token boundaries counterfactual",
+      "boundary-layout transplant",
+      "permuting token boundaries counterfactual",
+      "frequency-blind boundary transplant",
+      "boundary-layout transplant",
+      "tokenizer boundary intervention causal mediation",
+      "Huffman code length word frequency tokenizer",
+      "Huffman code length word frequency tokenizer",
+      "counterfactual token segmentation word frequency",
+      "counterfactual token segmentation word frequency",
+      "frequent words fewer tokens subword segmentation",
+      "tokenizer boundary intervention causal mediation",
+      "word frequency prediction from tokenizer boundaries",
+      "do tokenizer boundaries leak word frequency",
+      "frequent words fewer tokens subword segmentation",
+      "piece count word frequency correlation subword segmentation analysis",
+      "do tokenizer boundaries leak word frequency",
+      "word frequency prediction from tokenizer boundaries",
+      "character n-gram predicts word frequency across tokenizers",
+      "character n-gram predicts word frequency across tokenizers",
+      "piece count word frequency correlation subword segmentation analysis"
+    ],
+    "engines": [
+      "ddgs",
+      "exa",
+      "serper",
+      "crossref",
+      "openalex"
+    ],
+    "engines_returning_saturation_hits": [
+      "crossref",
+      "ddgs",
+      "exa",
+      "openalex",
+      "serper"
+    ],
+    "date": "2026-12-24",
+    "hits_returned": 356,
+    "screened": 356,
+    "verdict": "Not found in the searches listed: no screened external work combines (i) a symbol-normalized character n-gram word-frequency score at matched realized vocabulary with (ii) a frequency-blind boundary-layout transplant."
+  },
+  "verification_summary": "The verification pass recorded 79 quote checks, and all 79 matched locally by case and whitespace normalized substring search against saved fetch or grep texts. Metadata were checked against fetched landing pages, PDF headers and arXiv comments, resolving lead-versus-actual discrepancies such as Berg-Kirkpatrick et al. [16] being EMNLP-CoNLL 2012 rather than 2014, Wolleb et al. [3] having an arXiv-versus-EAMT wording difference with the 90%-95% figure from arXiv v3, and Chen and Goodman [21] not prescribing 0.75. The TokSuite PMLR PDF returned 0 characters, so the arXiv PDF supplied full text while the PMLR landing supplied formal metadata. The Du OpenReview forum was blocked, so peer-review status remained unconfirmed. One saturation hit to the prior ffe51d repository was classified as an own-run self-hit. NLTK defaults discount to 0.1 and showed no explicit order >= 2 guard. The publication gate independently re-fetches every source URL and runs the official quote checker. Remaining limits are desk-research scope, HTTP 429 citation service blocks, date sensitivity of the 74 queries on 2026-12-24 and bounded absence. No experiments, datasets or paid large language model (LLM) calls were run."
+}

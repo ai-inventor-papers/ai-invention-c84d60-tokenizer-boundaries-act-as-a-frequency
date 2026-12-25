@@ -1,0 +1,242 @@
+[
+ {
+  "id": "S01g",
+  "mode": "general",
+  "query": "character n-gram word frequency tokenizer boundaries",
+  "max_results": 10
+ },
+ {
+  "id": "S01s",
+  "mode": "scholarly",
+  "query": "character n-gram word frequency tokenizer boundaries",
+  "max_results": 10
+ },
+ {
+  "id": "S02g",
+  "mode": "general",
+  "query": "boundary layout frequency side channel",
+  "max_results": 10
+ },
+ {
+  "id": "S02s",
+  "mode": "scholarly",
+  "query": "boundary layout frequency side channel",
+  "max_results": 10
+ },
+ {
+  "id": "S03g",
+  "mode": "general",
+  "query": "tokenizer piece boundary frequency code",
+  "max_results": 10
+ },
+ {
+  "id": "S03s",
+  "mode": "scholarly",
+  "query": "tokenizer piece boundary frequency code",
+  "max_results": 10
+ },
+ {
+  "id": "S04g",
+  "mode": "general",
+  "query": "tokenizer boundaries predict word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S04s",
+  "mode": "scholarly",
+  "query": "tokenizer boundaries predict word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S05g",
+  "mode": "general",
+  "query": "boundary-aware character n-gram word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S05s",
+  "mode": "scholarly",
+  "query": "boundary-aware character n-gram word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S06g",
+  "mode": "general",
+  "query": "subword segmentation frequency leakage character n-gram",
+  "max_results": 10
+ },
+ {
+  "id": "S06s",
+  "mode": "scholarly",
+  "query": "subword segmentation frequency leakage character n-gram",
+  "max_results": 10
+ },
+ {
+  "id": "S07g",
+  "mode": "general",
+  "query": "token count correlates with word frequency subword",
+  "max_results": 10
+ },
+ {
+  "id": "S07s",
+  "mode": "scholarly",
+  "query": "token count correlates with word frequency subword",
+  "max_results": 10
+ },
+ {
+  "id": "S08g",
+  "mode": "general",
+  "query": "BPE unigram matched vocabulary character n-gram word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S08s",
+  "mode": "scholarly",
+  "query": "BPE unigram matched vocabulary character n-gram word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S09g",
+  "mode": "general",
+  "query": "symbol-normalized character n-gram word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S09s",
+  "mode": "scholarly",
+  "query": "symbol-normalized character n-gram word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S10g",
+  "mode": "general",
+  "query": "frequency-blind boundary transplant",
+  "max_results": 10
+ },
+ {
+  "id": "S10s",
+  "mode": "scholarly",
+  "query": "frequency-blind boundary transplant",
+  "max_results": 10
+ },
+ {
+  "id": "S11g",
+  "mode": "general",
+  "query": "boundary-layout transplant",
+  "max_results": 10
+ },
+ {
+  "id": "S11s",
+  "mode": "scholarly",
+  "query": "boundary-layout transplant",
+  "max_results": 10
+ },
+ {
+  "id": "S12g",
+  "mode": "general",
+  "query": "permuting token boundaries counterfactual",
+  "max_results": 10
+ },
+ {
+  "id": "S12s",
+  "mode": "scholarly",
+  "query": "permuting token boundaries counterfactual",
+  "max_results": 10
+ },
+ {
+  "id": "S13g",
+  "mode": "general",
+  "query": "counterfactual token segmentation word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S13s",
+  "mode": "scholarly",
+  "query": "counterfactual token segmentation word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S14g",
+  "mode": "general",
+  "query": "tokenizer boundary intervention causal mediation",
+  "max_results": 10
+ },
+ {
+  "id": "S14s",
+  "mode": "scholarly",
+  "query": "tokenizer boundary intervention causal mediation",
+  "max_results": 10
+ },
+ {
+  "id": "S15g",
+  "mode": "general",
+  "query": "Huffman code length word frequency tokenizer",
+  "max_results": 10
+ },
+ {
+  "id": "S15s",
+  "mode": "scholarly",
+  "query": "Huffman code length word frequency tokenizer",
+  "max_results": 10
+ },
+ {
+  "id": "S16g",
+  "mode": "general",
+  "query": "frequent words fewer tokens subword segmentation",
+  "max_results": 10
+ },
+ {
+  "id": "S16s",
+  "mode": "scholarly",
+  "query": "frequent words fewer tokens subword segmentation",
+  "max_results": 10
+ },
+ {
+  "id": "S17g",
+  "mode": "general",
+  "query": "word frequency prediction from tokenizer boundaries",
+  "max_results": 10
+ },
+ {
+  "id": "S17s",
+  "mode": "scholarly",
+  "query": "word frequency prediction from tokenizer boundaries",
+  "max_results": 10
+ },
+ {
+  "id": "S18g",
+  "mode": "general",
+  "query": "do tokenizer boundaries leak word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S18s",
+  "mode": "scholarly",
+  "query": "do tokenizer boundaries leak word frequency",
+  "max_results": 10
+ },
+ {
+  "id": "S19g",
+  "mode": "general",
+  "query": "piece count word frequency correlation subword segmentation analysis",
+  "max_results": 10
+ },
+ {
+  "id": "S19s",
+  "mode": "scholarly",
+  "query": "piece count word frequency correlation subword segmentation analysis",
+  "max_results": 10
+ },
+ {
+  "id": "S20g",
+  "mode": "general",
+  "query": "character n-gram predicts word frequency across tokenizers",
+  "max_results": 10
+ },
+ {
+  "id": "S20s",
+  "mode": "scholarly",
+  "query": "character n-gram predicts word frequency across tokenizers",
+  "max_results": 10
+ }
+]
