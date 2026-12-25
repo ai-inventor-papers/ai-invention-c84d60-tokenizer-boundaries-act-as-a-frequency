@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "variant": "mini",
+    "n_examples": 3,
+    "protocol_version": "wt2-wordfreq-v1.0",
+    "split_id": "first80_lines_file_order"
+  },
+  "datasets": [
+    {
+      "dataset": "wikitext-2-raw-v1-train-80-20-heldout-types",
+      "examples": [
+        {
+          "input": "the",
+          "output": "27502",
+          "metadata_fold": 0,
+          "metadata_held_out_count": 27502,
+          "metadata_length": 3,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "of",
+          "output": "12457",
+          "metadata_fold": 2,
+          "metadata_held_out_count": 12457,
+          "metadata_length": 2,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "and",
+          "output": "10701",
+          "metadata_fold": 1,
+          "metadata_held_out_count": 10701,
+          "metadata_length": 3,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        }
+      ]
+    }
+  ]
+}

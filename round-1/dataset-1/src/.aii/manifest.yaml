@@ -1,0 +1,7 @@
+entries:
+  - path: .venv/
+    delete: regenerable
+    source: "uv venv .venv --python=3.12 && uv sync"
+  - path: scratch/
+    delete: regenerable
+    source: "uv run data.py --determinism-check (downloads train/validation/test parquets into scratch/datasets/ via requests; run logs regenerate on rerun; fallback: curl -sL -o scratch/datasets/wt2_<split>.parquet https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/<split>-00000-of-00001.parquet for split in train validation test)"

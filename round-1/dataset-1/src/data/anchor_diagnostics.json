@@ -1,0 +1,226 @@
+{
+  "protocol_version": "wt2-wordfreq-v1.0",
+  "anchor_status": "partial",
+  "all_verified": false,
+  "n_verified": 11,
+  "n_total": 15,
+  "anchors": [
+    {
+      "id": "n_rows",
+      "expected": 36718,
+      "observed": 36718,
+      "verified": true,
+      "meaning": "rows in wikitext-2-raw-v1/train parquet"
+    },
+    {
+      "id": "n_chars_sum_len_cells",
+      "expected": 10929708,
+      "observed": 10892990,
+      "verified": false,
+      "meaning": "sum(len(cell)) over raw text cells (plan wording: 10,929,708 characters)",
+      "alternate_definition": {
+        "definition": "sum(len(cell) + 1) over cells: one line terminator counted per row",
+        "value": 10929708,
+        "matches_expected": true
+      },
+      "diagnosis": "sum(len(cell))=10892990; sum(len(cell)+1)=10929708 matches the plan anchor. The parquet has 12951 empty-string cells and 23767 non-empty cells ending U+000A (non-empty cells not ending U+000A: 0). Keeping the raw cells byte-for-byte reproduces every word/type anchor; no trailing newline was stripped."
+    },
+    {
+      "id": "n_train_lines",
+      "expected": 29374,
+      "observed": 29374,
+      "verified": true,
+      "meaning": "int(0.8 * 36718)"
+    },
+    {
+      "id": "n_held_out_lines",
+      "expected": 7344,
+      "observed": 7344,
+      "verified": true,
+      "meaning": "36718 - 29374"
+    },
+    {
+      "id": "n_words_train",
+      "expected": 1290417,
+      "observed": 1290417,
+      "verified": true,
+      "meaning": "letter-only words len>=2 in train partition"
+    },
+    {
+      "id": "n_words_test",
+      "expected": 337974,
+      "observed": 337974,
+      "verified": true,
+      "meaning": "letter-only words len>=2 in held-out partition"
+    },
+    {
+      "id": "n_words_total",
+      "expected": 1628391,
+      "observed": 1628391,
+      "verified": true,
+      "meaning": "1290417 + 337974"
+    },
+    {
+      "id": "n_types_E1",
+      "expected": 26673,
+      "observed": 26673,
+      "verified": true,
+      "meaning": "held-out types with count >= 1"
+    },
+    {
+      "id": "n_types_E2",
+      "expected": 15259,
+      "observed": 15259,
+      "verified": true,
+      "meaning": "held-out types with count >= 2 (primary subset)"
+    },
+    {
+      "id": "n_types_E3",
+      "expected": 11111,
+      "observed": 11111,
+      "verified": true,
+      "meaning": "held-out types with count >= 3 (sensitivity subset)"
+    },
+    {
+      "id": "stripped_train_words_retained",
+      "expected": 142947,
+      "observed": 142956,
+      "verified": false,
+      "meaning": "W_train occurrences kept after stripping the E2 type set",
+      "alternate_definition": {
+        "definition": "apostrophe-free regex [a-z]+",
+        "retained": 142947,
+        "removed": 1147470,
+        "matches_expected": true
+      },
+      "diagnosis": "literal WORD_RE [a-z]+(?:'[a-z]+)? gives retained=142956, removed=1147461; apostrophe-free [a-z]+ gives retained=142947, removed=1147470, which matches the plan anchor. The 9-token difference is 9 train occurrences of k'in (1), n'roll (5), u'll (3): not held-out types, kept by the literal regex; [a-z]+ splits them into in/roll/ll (E2 types) and strips those occurrences."
+    },
+    {
+      "id": "stripped_train_words_removed",
+      "expected": 1147470,
+      "observed": 1147461,
+      "verified": false,
+      "meaning": "1290417 - 142947",
+      "alternate_definition": {
+        "definition": "apostrophe-free regex [a-z]+",
+        "retained": 142947,
+        "removed": 1147470,
+        "matches_expected": true
+      },
+      "diagnosis": "literal WORD_RE [a-z]+(?:'[a-z]+)? gives retained=1147461, removed=1147461; apostrophe-free [a-z]+ gives retained=142947, removed=1147470, which matches the plan anchor. The 9-token difference is 9 train occurrences of k'in (1), n'roll (5), u'll (3): not held-out types, kept by the literal regex; [a-z]+ splits them into in/roll/ll (E2 types) and strips those occurrences."
+    },
+    {
+      "id": "seen_fraction_E2_approx",
+      "expected": 0.89,
+      "observed": 0.8436332656137362,
+      "verified": false,
+      "meaning": "plan's approximate '~0.89' seen-type fraction for E2",
+      "tolerance": 0.005,
+      "alternate_definition": {
+        "E3_seen_fraction": 0.8943389433894339,
+        "E2_occurrence_weighted_seen_fraction": 0.9656295933365997,
+        "E2_seen_types": 12873,
+        "E2_n_types": 15259
+      },
+      "diagnosis": "E2 type-level seen fraction is 12873/15259 = 0.843633; the plan's ~0.89 equals the E3 seen fraction 9937/11111 = 0.894339. E2 occurrence-weighted seen fraction is 315336/326560 = 0.965630. Exact E2 type-level value is recorded."
+    },
+    {
+      "id": "external_validation_rows",
+      "expected": 3760,
+      "observed": 3760,
+      "verified": true,
+      "meaning": "rows in wikitext-2-raw-v1/validation parquet"
+    },
+    {
+      "id": "external_test_rows",
+      "expected": 4358,
+      "observed": 4358,
+      "verified": true,
+      "meaning": "rows in wikitext-2-raw-v1/test parquet"
+    }
+  ],
+  "observed_core": {
+    "n_rows": 36718,
+    "rows_char_sum_len_cells": 10892990,
+    "rows_char_sum_plus_one_per_row": 10929708,
+    "n_train": 29374,
+    "n_held_out": 7344,
+    "n_words_train": 1290417,
+    "n_words_test": 337974,
+    "n_types_E1": 26673,
+    "n_types_E2": 15259,
+    "n_types_E3": 11111,
+    "stripped_retained": 142956,
+    "stripped_removed": 1147461
+  },
+  "counts": {
+    "n_lines_with_u2019": 225,
+    "n_single_letter_tokens_dropped": 65997,
+    "n_digit_tokens_dropped": 65853,
+    "n_empty_lines": 12951,
+    "n_header_lines": 6211,
+    "n_apostrophe_types_E1": 0,
+    "n_apostrophe_occurrences_train": 9
+  },
+  "simple_regex_diagnosis": {
+    "literal_word_regex": "[a-z]+(?:'[a-z]+)?",
+    "literal_retained": 142956,
+    "literal_removed": 1147461,
+    "simple_letter_regex": "[a-z]+",
+    "simple_letter_regex_n_words_train": 1290417,
+    "simple_letter_regex_n_words_test": 337974,
+    "simple_letter_regex_n_types": 26673,
+    "simple_letter_regex_n_types_ge2": 15259,
+    "simple_letter_regex_n_types_ge3": 11111,
+    "simple_letter_regex_retained": 142947,
+    "simple_letter_regex_removed": 1147470,
+    "apostrophe_train_tokens_not_heldout": {
+      "k'in": {
+        "train_occurrences": 1,
+        "letter_parts_kept_by_simple_regex": [
+          {
+            "part": "in",
+            "train_count": 36004,
+            "test_count": 9023,
+            "in_S_ge2": true
+          }
+        ],
+        "token_in_literal_S": false
+      },
+      "n'roll": {
+        "train_occurrences": 5,
+        "letter_parts_kept_by_simple_regex": [
+          {
+            "part": "roll",
+            "train_count": 62,
+            "test_count": 7,
+            "in_S_ge2": true
+          }
+        ],
+        "token_in_literal_S": false
+      },
+      "u'll": {
+        "train_occurrences": 3,
+        "letter_parts_kept_by_simple_regex": [
+          {
+            "part": "ll",
+            "train_count": 68,
+            "test_count": 14,
+            "in_S_ge2": true
+          }
+        ],
+        "token_in_literal_S": false
+      }
+    },
+    "explanation": "The plan anchor '142947 retained / 1147470 removed' is exactly reproduced by the apostrophe-free regex [a-z]+ (9 fewer retained occurrences). The literal WORD_RE [a-z]+(?:'[a-z]+)? keeps 9 apostrophe-containing train occurrences (k'in, n'roll, u'll = 1, 5, 3 occurrences) that are not held-out types, so they are not stripped; under [a-z]+ the letter parts in, roll, ll are E2 types (test counts 9023, 7, 14) and those 9 occurrences are stripped. Literal protocol retained = 142956, removed = 1147461."
+  },
+  "trailing_newline_structure": {
+    "n_nonempty_cells_ending_U000A": 23767,
+    "n_nonempty_cells_not_ending_U000A": 0,
+    "n_empty_cells": 12951,
+    "n_cells_ending_CRLF": 0,
+    "cells_total_chars": 10892990,
+    "cells_total_plus_one_per_row": 10929708
+  },
+  "note": "Anchors are plan-stated expectations. All table anchors that depend only on word extraction (rows, split line counts, word occurrences, E1/E2/E3 type counts) verify. The mismatching entries are plan-expectation conventions, not data defects; the literal protocol tables are delivered unchanged and the exact diffs are recorded here."
+}

@@ -1,0 +1,997 @@
+{"NOTE (published copy)": "NOTE (published copy): this file names server paths this repository does not publish: round-1/dataset-1/src/scratch/datasets/wt2_train.parquet, round-1/dataset-1/src/scratch/datasets/wt2_validation.parquet, round-1/dataset-1/src/scratch/datasets/wt2_test.parquet", 
+  "protocol_version": "wt2-wordfreq-v1.0",
+  "mode": "build",
+  "all_passed": true,
+  "n_assertions": 155,
+  "n_failed": 0,
+  "assertions": [
+    {
+      "id": "meta.protocol_version",
+      "passed": true,
+      "detail": "wt2-wordfreq-v1.0"
+    },
+    {
+      "id": "parquet.train_exists",
+      "passed": true,
+      "detail": "../scratch/datasets/wt2_train.parquet"
+    },
+    {
+      "id": "parquet.train_sha256",
+      "passed": true,
+      "detail": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+    },
+    {
+      "id": "parquet.train_bytes",
+      "passed": true,
+      "detail": "6357543"
+    },
+    {
+      "id": "parquet.train_magic_PAR1",
+      "passed": true,
+      "detail": "PAR1"
+    },
+    {
+      "id": "parquet.train_rows_36718",
+      "passed": true,
+      "detail": "n=36718"
+    },
+    {
+      "id": "parquet.n_train_split_boundary",
+      "passed": true,
+      "detail": "n=36718 n_train=29374"
+    },
+    {
+      "id": "raw.cells_char_sum_matches_meta",
+      "passed": true,
+      "detail": "10892990"
+    },
+    {
+      "id": "raw.char_anchor_identity",
+      "passed": true,
+      "detail": "10892990+36718"
+    },
+    {
+      "id": "raw.n_empty_cells_matches_meta",
+      "passed": true,
+      "detail": "12951"
+    },
+    {
+      "id": "raw.nonempty_cells_all_end_U000A",
+      "passed": true,
+      "detail": "23767/0"
+    },
+    {
+      "id": "raw.cells_plus_anchor",
+      "passed": true,
+      "detail": "10929708"
+    },
+    {
+      "id": "raw.nfkc_lower_delta_matches_meta",
+      "passed": true,
+      "detail": "105"
+    },
+    {
+      "id": "raw.diagnostics_empty_lines",
+      "passed": true,
+      "detail": "12951"
+    },
+    {
+      "id": "raw.diagnostics_u2019_lines",
+      "passed": true,
+      "detail": "225"
+    },
+    {
+      "id": "raw.diagnostics_header_lines",
+      "passed": true,
+      "detail": "6211"
+    },
+    {
+      "id": "primary.train_lines_count_29374",
+      "passed": true,
+      "detail": "29374"
+    },
+    {
+      "id": "primary.test_lines_count_7344",
+      "passed": true,
+      "detail": "7344"
+    },
+    {
+      "id": "primary.train_lines_equal_rebuilt",
+      "passed": true,
+      "detail": "list equality against rebuilt normalized train lines"
+    },
+    {
+      "id": "primary.test_lines_equal_rebuilt",
+      "passed": true,
+      "detail": "list equality against rebuilt normalized held-out lines"
+    },
+    {
+      "id": "primary.line_partition_disjoint_covering",
+      "passed": true,
+      "detail": "29374+7344==36718"
+    },
+    {
+      "id": "primary.train_words_count_1290417",
+      "passed": true,
+      "detail": "1290417"
+    },
+    {
+      "id": "primary.test_words_count_337974",
+      "passed": true,
+      "detail": "337974"
+    },
+    {
+      "id": "primary.train_words_equal_extract",
+      "passed": true,
+      "detail": "re-extraction from train_lines.json"
+    },
+    {
+      "id": "primary.test_words_equal_extract",
+      "passed": true,
+      "detail": "re-extraction from test_lines.json"
+    },
+    {
+      "id": "primary.occurrence_total_1628391",
+      "passed": true,
+      "detail": "1628391"
+    },
+    {
+      "id": "eval_types.n_types_26673",
+      "passed": true,
+      "detail": "26673"
+    },
+    {
+      "id": "eval_types.n_types_E2_15259",
+      "passed": true,
+      "detail": "15259"
+    },
+    {
+      "id": "eval_types.n_types_E3_11111",
+      "passed": true,
+      "detail": "11111"
+    },
+    {
+      "id": "eval_types.words_equal_counter_keys",
+      "passed": true,
+      "detail": "rows=26673 distinct=26673 counter=26673"
+    },
+    {
+      "id": "eval_types.counts_match_recount_from_test_words",
+      "passed": true,
+      "detail": "mismatches=[]"
+    },
+    {
+      "id": "eval_types.total_count_equals_test_words",
+      "passed": true,
+      "detail": "337974"
+    },
+    {
+      "id": "eval_types.order_desc_count_word_asc",
+      "passed": true,
+      "detail": "order check"
+    },
+    {
+      "id": "eval_types.expected_fields",
+      "passed": true,
+      "detail": "9 fields"
+    },
+    {
+      "id": "eval_types.word_min_len2_fullmatch_regex",
+      "passed": true,
+      "detail": "bad=[]"
+    },
+    {
+      "id": "eval_types.field_types_no_null_nan",
+      "passed": true,
+      "detail": "bad=[]"
+    },
+    {
+      "id": "eval_types.length_equals_len_word",
+      "passed": true,
+      "detail": "len check"
+    },
+    {
+      "id": "eval_types.fold_ids_recompute",
+      "passed": true,
+      "detail": "blake2b recompute"
+    },
+    {
+      "id": "eval_types.fold_ids_in_0_4",
+      "passed": true,
+      "detail": "range check"
+    },
+    {
+      "id": "eval_types.flags_match_counts",
+      "passed": true,
+      "detail": "bad=[]"
+    },
+    {
+      "id": "eval_types.log_count_equals_ln_count",
+      "passed": true,
+      "detail": "ln check"
+    },
+    {
+      "id": "eval_types.seen_in_train_recompute",
+      "passed": true,
+      "detail": "bad=[]"
+    },
+    {
+      "id": "eval_types.seen_counts_match_meta",
+      "passed": true,
+      "detail": "E1=18825 E2=12873 E3=9937"
+    },
+    {
+      "id": "eval_types.seen_fraction_E2_exact",
+      "passed": true,
+      "detail": "0.8436332656137362 vs 0.8436332656137362"
+    },
+    {
+      "id": "eval_types.subsets_occurrence_covered",
+      "passed": true,
+      "detail": "occurrence coverage"
+    },
+    {
+      "id": "eval_types.fold_counts_E1_match_meta",
+      "passed": true,
+      "detail": "{'0': 5356, '2': 5361, '1': 5298, '3': 5323, '4': 5335}"
+    },
+    {
+      "id": "eval_types.fold_counts_E2_match_meta",
+      "passed": true,
+      "detail": "{'0': 3016, '2': 3084, '1': 2951, '3': 3093, '4': 3115}"
+    },
+    {
+      "id": "eval_types.fold_counts_E3_match_meta",
+      "passed": true,
+      "detail": "{'0': 2248, '2': 2223, '1': 2120, '3': 2251, '4': 2269}"
+    },
+    {
+      "id": "eval_types.eval_meta_counts",
+      "passed": true,
+      "detail": "primary"
+    },
+    {
+      "id": "mode_b.stripped_words_retained_142956",
+      "passed": true,
+      "detail": "142956"
+    },
+    {
+      "id": "mode_b.stripped_words_equal_filter",
+      "passed": true,
+      "detail": "W_train filter by E2 type set"
+    },
+    {
+      "id": "mode_b.stripped_removed_1147461",
+      "passed": true,
+      "detail": "1147461"
+    },
+    {
+      "id": "mode_b.stripped_lines_count",
+      "passed": true,
+      "detail": "29374"
+    },
+    {
+      "id": "mode_b.stripped_lines_equal_WORD_RE_sub_rebuild",
+      "passed": true,
+      "detail": "WORD_RE.sub rebuild"
+    },
+    {
+      "id": "mode_b.stripped_retokenization_equal",
+      "passed": true,
+      "detail": "re-tokenized stripped lines == stripped words"
+    },
+    {
+      "id": "mode_b.stats_array_lengths",
+      "passed": true,
+      "detail": "arrays"
+    },
+    {
+      "id": "mode_b.orig_lengths_match",
+      "passed": true,
+      "detail": "orig lengths"
+    },
+    {
+      "id": "mode_b.stripped_lengths_match",
+      "passed": true,
+      "detail": "stripped lengths"
+    },
+    {
+      "id": "mode_b.removed_token_counts_match",
+      "passed": true,
+      "detail": "removed counts"
+    },
+    {
+      "id": "mode_b.removed_token_counts_sum",
+      "passed": true,
+      "detail": "1147461"
+    },
+    {
+      "id": "mode_b.stats_totals_match",
+      "passed": true,
+      "detail": "{'orig_chars': 8620277, 'stripped_chars': 3188641, 'removed_chars': 5431636, 'orig_tokens': 1290417, 'retained_tokens': 142956, 'removed_tokens': 1147461, 'retained_token_fraction': 0.1107827934690879, 'removed_token_fraction': 0.8892172065309121}"
+    },
+    {
+      "id": "mode_b.meta_block_matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "mode_b.stripped_anchor_mismatch_recorded",
+      "passed": true,
+      "detail": "plan anchor 142947 is recorded as unverified with diagnosis"
+    },
+    {
+      "id": "secondary.indices_lengths",
+      "passed": true,
+      "detail": "lengths"
+    },
+    {
+      "id": "secondary.indices_match_seed1_permutation",
+      "passed": true,
+      "detail": "np.random.RandomState(1).permutation split"
+    },
+    {
+      "id": "secondary.indices_disjoint",
+      "passed": true,
+      "detail": "disjoint"
+    },
+    {
+      "id": "secondary.indices_cover_all_rows",
+      "passed": true,
+      "detail": "36718==36718"
+    },
+    {
+      "id": "secondary.train_lines_equal",
+      "passed": true,
+      "detail": "train lines vs indices"
+    },
+    {
+      "id": "secondary.test_lines_equal",
+      "passed": true,
+      "detail": "test lines vs indices"
+    },
+    {
+      "id": "secondary.train_lines_count",
+      "passed": true,
+      "detail": "counts"
+    },
+    {
+      "id": "secondary.train_words_count_1299293",
+      "passed": true,
+      "detail": "1299293"
+    },
+    {
+      "id": "secondary.test_words_count_329098",
+      "passed": true,
+      "detail": "329098"
+    },
+    {
+      "id": "secondary.train_words_equal_extract",
+      "passed": true,
+      "detail": "extract train"
+    },
+    {
+      "id": "secondary.test_words_equal_extract",
+      "passed": true,
+      "detail": "extract test"
+    },
+    {
+      "id": "secondary.eval_keys_equal_counter",
+      "passed": true,
+      "detail": "keys"
+    },
+    {
+      "id": "secondary.eval_counts_match",
+      "passed": true,
+      "detail": "counts"
+    },
+    {
+      "id": "secondary.eval_order",
+      "passed": true,
+      "detail": "order"
+    },
+    {
+      "id": "secondary.eval_len_29261_15790_11262",
+      "passed": true,
+      "detail": "subset counts"
+    },
+    {
+      "id": "secondary.eval_fold_recompute",
+      "passed": true,
+      "detail": "folds"
+    },
+    {
+      "id": "secondary.eval_flags",
+      "passed": true,
+      "detail": "flags"
+    },
+    {
+      "id": "secondary.eval_seen_recompute",
+      "passed": true,
+      "detail": "seen"
+    },
+    {
+      "id": "secondary.eval_log_count",
+      "passed": true,
+      "detail": "log_count"
+    },
+    {
+      "id": "secondary.stripped_words_equal_filter",
+      "passed": true,
+      "detail": "filter"
+    },
+    {
+      "id": "secondary.stripped_retokenization_equal",
+      "passed": true,
+      "detail": "retokenize"
+    },
+    {
+      "id": "secondary.stripped_counts",
+      "passed": true,
+      "detail": "100544"
+    },
+    {
+      "id": "secondary.meta_role",
+      "passed": true,
+      "detail": "secondary/robustness split; correlated with primary; NOT independent evidence"
+    },
+    {
+      "id": "secondary.meta_summary_consistent",
+      "passed": true,
+      "detail": "{'E1': 29261, 'E2': 15790, 'E3': 11262}"
+    },
+    {
+      "id": "secondary.role_mentions_non_independent_in_main_meta",
+      "passed": true,
+      "detail": "secondary/robustness split; correlated with primary; NOT independent evidence"
+    },
+    {
+      "id": "secondary.hashes_files_match_disk",
+      "passed": true,
+      "detail": "sec file hashes"
+    },
+    {
+      "id": "external.validation.parquet_sha256",
+      "passed": true,
+      "detail": "../scratch/datasets/wt2_validation.parquet"
+    },
+    {
+      "id": "external.validation.rows_match_expected",
+      "passed": true,
+      "detail": "3760 vs 3760"
+    },
+    {
+      "id": "external.validation.lines_equal_rebuilt",
+      "passed": true,
+      "detail": "normalized lines"
+    },
+    {
+      "id": "external.validation.words_equal_extract",
+      "passed": true,
+      "detail": "words"
+    },
+    {
+      "id": "external.validation.eval_counts_match",
+      "passed": true,
+      "detail": "n_types=16447"
+    },
+    {
+      "id": "external.validation.eval_order",
+      "passed": true,
+      "detail": "order"
+    },
+    {
+      "id": "external.validation.eval_fields_no_seen",
+      "passed": true,
+      "detail": "fields"
+    },
+    {
+      "id": "external.validation.eval_fold_flags",
+      "passed": true,
+      "detail": "folds/flags"
+    },
+    {
+      "id": "external.validation.eval_word_format",
+      "passed": true,
+      "detail": "format"
+    },
+    {
+      "id": "external.validation.meta_counts",
+      "passed": true,
+      "detail": "meta counts"
+    },
+    {
+      "id": "external.validation.meta_subset_counts",
+      "passed": true,
+      "detail": "subset counts"
+    },
+    {
+      "id": "external.validation.files_sha256_match_disk",
+      "passed": true,
+      "detail": "file hashes"
+    },
+    {
+      "id": "external.test.parquet_sha256",
+      "passed": true,
+      "detail": "../scratch/datasets/wt2_test.parquet"
+    },
+    {
+      "id": "external.test.rows_match_expected",
+      "passed": true,
+      "detail": "4358 vs 4358"
+    },
+    {
+      "id": "external.test.lines_equal_rebuilt",
+      "passed": true,
+      "detail": "normalized lines"
+    },
+    {
+      "id": "external.test.words_equal_extract",
+      "passed": true,
+      "detail": "words"
+    },
+    {
+      "id": "external.test.eval_counts_match",
+      "passed": true,
+      "detail": "n_types=17659"
+    },
+    {
+      "id": "external.test.eval_order",
+      "passed": true,
+      "detail": "order"
+    },
+    {
+      "id": "external.test.eval_fields_no_seen",
+      "passed": true,
+      "detail": "fields"
+    },
+    {
+      "id": "external.test.eval_fold_flags",
+      "passed": true,
+      "detail": "folds/flags"
+    },
+    {
+      "id": "external.test.eval_word_format",
+      "passed": true,
+      "detail": "format"
+    },
+    {
+      "id": "external.test.meta_counts",
+      "passed": true,
+      "detail": "meta counts"
+    },
+    {
+      "id": "external.test.meta_subset_counts",
+      "passed": true,
+      "detail": "subset counts"
+    },
+    {
+      "id": "external.test.files_sha256_match_disk",
+      "passed": true,
+      "detail": "file hashes"
+    },
+    {
+      "id": "external.meta_status_ok",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "external.meta_rows_3760_4358",
+      "passed": true,
+      "detail": "rows"
+    },
+    {
+      "id": "full.structure_datasets",
+      "passed": true,
+      "detail": "datasets shape"
+    },
+    {
+      "id": "full.n_examples_26673",
+      "passed": true,
+      "detail": "26673"
+    },
+    {
+      "id": "full.example_keys_exact",
+      "passed": true,
+      "detail": "keys"
+    },
+    {
+      "id": "full.input_nonempty_regex_word",
+      "passed": true,
+      "detail": "inputs"
+    },
+    {
+      "id": "full.output_is_count_string",
+      "passed": true,
+      "detail": "output strings"
+    },
+    {
+      "id": "full.output_int_equals_metadata_count",
+      "passed": true,
+      "detail": "output == metadata_held_out_count"
+    },
+    {
+      "id": "full.words_unique",
+      "passed": true,
+      "detail": "unique words"
+    },
+    {
+      "id": "full.flags_consistent",
+      "passed": true,
+      "detail": "subset flags"
+    },
+    {
+      "id": "full.length_matches_word",
+      "passed": true,
+      "detail": "lengths"
+    },
+    {
+      "id": "full.fold_recompute",
+      "passed": true,
+      "detail": "fold ids"
+    },
+    {
+      "id": "full.seen_recompute",
+      "passed": true,
+      "detail": "seen flags"
+    },
+    {
+      "id": "full.matches_eval_types_rows_projection",
+      "passed": true,
+      "detail": "examples == eval_types rows projected"
+    },
+    {
+      "id": "full.meta_required_keys",
+      "passed": true,
+      "detail": "root metadata keys"
+    },
+    {
+      "id": "full.meta_source_fields",
+      "passed": true,
+      "detail": "source block"
+    },
+    {
+      "id": "full.meta_split_rule",
+      "passed": true,
+      "detail": "{'split_id': 'first80_lines_file_order', 'rule': 'n_lines = len(norm_lines); n_train = int(0.8 * n_lines); train = norm_lines[:n_train]; held_out = norm_lines[n_train:]  # file order kept, no shuffle', 'n_lines_total': 36718, 'n_train': 29374, 'n_held_out': 7344, 'train_line_index_range': [0, 29374], 'held_out_line_index_range': [29374, 36718]}"
+    },
+    {
+      "id": "full.meta_subset_counts",
+      "passed": true,
+      "detail": "subsets"
+    },
+    {
+      "id": "full.meta_label_formula",
+      "passed": true,
+      "detail": "ln(c) natural log"
+    },
+    {
+      "id": "full.meta_secondary_role",
+      "passed": true,
+      "detail": "secondary role"
+    },
+    {
+      "id": "full.meta_hashes_content",
+      "passed": true,
+      "detail": "content hashes match meta"
+    },
+    {
+      "id": "full.meta_hashes_data_files_match_disk",
+      "passed": true,
+      "detail": "data file hashes"
+    },
+    {
+      "id": "mini.structure_first3",
+      "passed": true,
+      "detail": "first 3 examples"
+    },
+    {
+      "id": "mini.metadata",
+      "passed": true,
+      "detail": "{'variant': 'mini', 'n_examples': 3, 'protocol_version': 'wt2-wordfreq-v1.0', 'split_id': 'first80_lines_file_order'}"
+    },
+    {
+      "id": "preview.structure_first10",
+      "passed": true,
+      "detail": "first 10 examples, truncated"
+    },
+    {
+      "id": "preview.metadata",
+      "passed": true,
+      "detail": "{'variant': 'preview', 'n_examples': 10, 'protocol_version': 'wt2-wordfreq-v1.0', 'split_id': 'first80_lines_file_order'}"
+    },
+    {
+      "id": "preview.strings_le_200",
+      "passed": true,
+      "detail": "string length cap"
+    },
+    {
+      "id": "preview.word_strings_not_truncated",
+      "passed": true,
+      "detail": "words intact"
+    },
+    {
+      "id": "hashes.files_nonempty_many",
+      "passed": true,
+      "detail": "30"
+    },
+    {
+      "id": "hashes.files_match_disk",
+      "passed": true,
+      "detail": "mismatches=[]"
+    },
+    {
+      "id": "hashes.meta_and_report_not_in_files",
+      "passed": true,
+      "detail": "exclusions"
+    },
+    {
+      "id": "hashes.files_include_required",
+      "passed": true,
+      "detail": "required files"
+    },
+    {
+      "id": "hashes.content_recomputed_equal",
+      "passed": true,
+      "detail": "content hashes recomputed from disk arrays"
+    },
+    {
+      "id": "hashes.canonical_top_level_equals",
+      "passed": true,
+      "detail": "canonical hash"
+    },
+    {
+      "id": "hashes.content_hash_helper_definition_present",
+      "passed": true,
+      "detail": "definition"
+    },
+    {
+      "id": "anchors.table_ids",
+      "passed": true,
+      "detail": "ids"
+    },
+    {
+      "id": "anchors.table_counts",
+      "passed": true,
+      "detail": "11"
+    },
+    {
+      "id": "anchors.flag_consistent",
+      "passed": true,
+      "detail": "False"
+    },
+    {
+      "id": "anchors.core_table_anchors_all_verified",
+      "passed": true,
+      "detail": "failed_core=[]"
+    },
+    {
+      "id": "anchors.plan_convention_mismatches_recorded",
+      "passed": true,
+      "detail": "unexpectedly_verified=[]"
+    },
+    {
+      "id": "anchors.diagnoses_present",
+      "passed": true,
+      "detail": "diagnosis text on mismatches"
+    },
+    {
+      "id": "anchors.diagnostics_file_consistent",
+      "passed": true,
+      "detail": "anchor_diagnostics.json"
+    }
+  ],
+  "anchors": {
+    "all_verified": false,
+    "status": "partial",
+    "n_verified": 11,
+    "n_total": 15,
+    "checks": [
+      {
+        "id": "n_rows",
+        "expected": 36718,
+        "observed": 36718,
+        "verified": true,
+        "meaning": "rows in wikitext-2-raw-v1/train parquet"
+      },
+      {
+        "id": "n_chars_sum_len_cells",
+        "expected": 10929708,
+        "observed": 10892990,
+        "verified": false,
+        "meaning": "sum(len(cell)) over raw text cells (plan wording: 10,929,708 characters)",
+        "alternate_definition": {
+          "definition": "sum(len(cell) + 1) over cells: one line terminator counted per row",
+          "value": 10929708,
+          "matches_expected": true
+        },
+        "diagnosis": "sum(len(cell))=10892990; sum(len(cell)+1)=10929708 matches the plan anchor. The parquet has 12951 empty-string cells and 23767 non-empty cells ending U+000A (non-empty cells not ending U+000A: 0). Keeping the raw cells byte-for-byte reproduces every word/type anchor; no trailing newline was stripped."
+      },
+      {
+        "id": "n_train_lines",
+        "expected": 29374,
+        "observed": 29374,
+        "verified": true,
+        "meaning": "int(0.8 * 36718)"
+      },
+      {
+        "id": "n_held_out_lines",
+        "expected": 7344,
+        "observed": 7344,
+        "verified": true,
+        "meaning": "36718 - 29374"
+      },
+      {
+        "id": "n_words_train",
+        "expected": 1290417,
+        "observed": 1290417,
+        "verified": true,
+        "meaning": "letter-only words len>=2 in train partition"
+      },
+      {
+        "id": "n_words_test",
+        "expected": 337974,
+        "observed": 337974,
+        "verified": true,
+        "meaning": "letter-only words len>=2 in held-out partition"
+      },
+      {
+        "id": "n_words_total",
+        "expected": 1628391,
+        "observed": 1628391,
+        "verified": true,
+        "meaning": "1290417 + 337974"
+      },
+      {
+        "id": "n_types_E1",
+        "expected": 26673,
+        "observed": 26673,
+        "verified": true,
+        "meaning": "held-out types with count >= 1"
+      },
+      {
+        "id": "n_types_E2",
+        "expected": 15259,
+        "observed": 15259,
+        "verified": true,
+        "meaning": "held-out types with count >= 2 (primary subset)"
+      },
+      {
+        "id": "n_types_E3",
+        "expected": 11111,
+        "observed": 11111,
+        "verified": true,
+        "meaning": "held-out types with count >= 3 (sensitivity subset)"
+      },
+      {
+        "id": "stripped_train_words_retained",
+        "expected": 142947,
+        "observed": 142956,
+        "verified": false,
+        "meaning": "W_train occurrences kept after stripping the E2 type set",
+        "alternate_definition": {
+          "definition": "apostrophe-free regex [a-z]+",
+          "retained": 142947,
+          "removed": 1147470,
+          "matches_expected": true
+        },
+        "diagnosis": "literal WORD_RE [a-z]+(?:'[a-z]+)? gives retained=142956, removed=1147461; apostrophe-free [a-z]+ gives retained=142947, removed=1147470, which matches the plan anchor. The 9-token difference is 9 train occurrences of k'in (1), n'roll (5), u'll (3): not held-out types, kept by the literal regex; [a-z]+ splits them into in/roll/ll (E2 types) and strips those occurrences."
+      },
+      {
+        "id": "stripped_train_words_removed",
+        "expected": 1147470,
+        "observed": 1147461,
+        "verified": false,
+        "meaning": "1290417 - 142947",
+        "alternate_definition": {
+          "definition": "apostrophe-free regex [a-z]+",
+          "retained": 142947,
+          "removed": 1147470,
+          "matches_expected": true
+        },
+        "diagnosis": "literal WORD_RE [a-z]+(?:'[a-z]+)? gives retained=1147461, removed=1147461; apostrophe-free [a-z]+ gives retained=142947, removed=1147470, which matches the plan anchor. The 9-token difference is 9 train occurrences of k'in (1), n'roll (5), u'll (3): not held-out types, kept by the literal regex; [a-z]+ splits them into in/roll/ll (E2 types) and strips those occurrences."
+      },
+      {
+        "id": "seen_fraction_E2_approx",
+        "expected": 0.89,
+        "observed": 0.8436332656137362,
+        "verified": false,
+        "meaning": "plan's approximate '~0.89' seen-type fraction for E2",
+        "tolerance": 0.005,
+        "alternate_definition": {
+          "E3_seen_fraction": 0.8943389433894339,
+          "E2_occurrence_weighted_seen_fraction": 0.9656295933365997,
+          "E2_seen_types": 12873,
+          "E2_n_types": 15259
+        },
+        "diagnosis": "E2 type-level seen fraction is 12873/15259 = 0.843633; the plan's ~0.89 equals the E3 seen fraction 9937/11111 = 0.894339. E2 occurrence-weighted seen fraction is 315336/326560 = 0.965630. Exact E2 type-level value is recorded."
+      },
+      {
+        "id": "external_validation_rows",
+        "expected": 3760,
+        "observed": 3760,
+        "verified": true,
+        "meaning": "rows in wikitext-2-raw-v1/validation parquet"
+      },
+      {
+        "id": "external_test_rows",
+        "expected": 4358,
+        "observed": 4358,
+        "verified": true,
+        "meaning": "rows in wikitext-2-raw-v1/test parquet"
+      }
+    ],
+    "note": "Anchors are plan-stated expectations. All table anchors that depend only on word extraction (rows, split line counts, word occurrences, E1/E2/E3 type counts) verify. The mismatching entries are plan-expectation conventions, not data defects; the literal protocol tables are delivered unchanged and the exact diffs are recorded here."
+  },
+  "anchors_verified": false,
+  "determinism": {
+    "checked": true,
+    "equal": true,
+    "method": "in-process rebuild of all deterministic payloads from the same normalized lines, compared byte-wise (sha256) with the payload written by this run",
+    "compared_files": 31,
+    "mismatches": [],
+    "disk_matches_written": true,
+    "disk_mismatches": [],
+    "note": "an external rerun of `uv run data.py --determinism-check` compares whole-file sha256; see reproducibility.md"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "python_full": "3.12.14",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.36",
+    "packages": {
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0",
+      "pandas": "3.1.2",
+      "requests": "2.34.2",
+      "loguru": "0.8.0"
+    },
+    "run_via": "uv run data.py (uv venv .venv --python=3.12; uv sync)"
+  },
+  "timings_s": {
+    "download_check_and_load_train_s": 0.303,
+    "normalize_lines_s": 0.109,
+    "build_primary_s": 9.49,
+    "build_secondary_s": 3.433,
+    "build_external_s": 0.632,
+    "assemble_total_s": 14.099,
+    "assemble_including_hash_s": 14.106,
+    "write_outputs_s": 0.235,
+    "determinism_rebuild_s": 13.428,
+    "validation_s": 5.189
+  },
+  "file_sha256": {
+    "data/train_words.json": "1a0c6a480b3f6151dff17cb3e223247415e60ef322d5ea26179b6a4904ca6334",
+    "data/test_words.json": "0e0b74e77be1728b554cd2248292f18e45c326dfe5be7a1f132153156c1ab2a4",
+    "data/train_lines.json": "36285c61d6b82d1d1ecee4f6d922bb38a6a636b6b2b84009f266abae5cf08e8b",
+    "data/test_lines.json": "e77e2abd5728f6a0b9e132597074af241d9f08a276797a0d997e2d088e4e2fba",
+    "data/stripped_train_words.json": "8c11a7bc3183ad9f6248e74d2d1468a7cec898d7eebef56d04080e63cec3b218",
+    "data/stripped_train_lines.json": "f7bf274647dbda0b96f1e0a49be4bb4ec49697902f1fb42362713af460c29125",
+    "data/stripped_train_line_stats.json": "e3a50a955cf85d179f9475b9355cb0eb15517bcf336205cd126d4ee789d78a21",
+    "data/eval_types.json": "911ed7cd16dd6aa56f3c2a9c6c2a598111eb5c0f64437ee300dde0f79a09eedd",
+    "data/secondary_split/train_words.json": "93417234ee633e9628d07f0563f879a908fae3869d0305cc99ee259f39a53b93",
+    "data/secondary_split/test_words.json": "8ed2df6aa4cefab49a9b6a2e5d7f004d4409fab88266b1fcf5d8461a41d1ea72",
+    "data/secondary_split/train_lines.json": "9cb554a89f84bb421d77229c5b414d0297c1a66b2a520b103af70cef1de11398",
+    "data/secondary_split/test_lines.json": "66b9d401a44b3cd869d890fdf9974a029ac4d1b8d14cad557d03a86d4636541e",
+    "data/secondary_split/stripped_train_words.json": "441b1c56c2bc1e033bcd8b1321faf4c42b259f4037fb41f5ece29fcad0c0a6e0",
+    "data/secondary_split/stripped_train_lines.json": "d2e9b1392567e796e249f979ce1ed5548c8bccea8c96fad9fb824bdf61db98dd",
+    "data/secondary_split/stripped_train_line_stats.json": "f265140492165bb60f466d1e2658b51f5d86a8775e7086c0a58a6f032106c4a6",
+    "data/secondary_split/eval_types.json": "7b1059fffb49c5241c9b44aa653afeab5b4bbe8c5aa8e175484ef4cb9e7a003f",
+    "data/secondary_split/train_line_indices.json": "01d583e8f39233561a5ca198a31976e6e9e086dee3671bb32efdb8100ca75efb",
+    "data/secondary_split/test_line_indices.json": "7b13bdbb2647576bae4aa7ea6a23280334ae4c10a1facc71306dc2d8e4991f34",
+    "data/secondary_split/meta.json": "d3d24daa3447aaaef0734f08499b2fa5029f2d08d676c6aaff923988ea8c6784",
+    "data/external/validation_lines.json": "9518b7cea574356357cd29fafce97519f42cbadd503dad715473eaf9c2cd2b89",
+    "data/external/validation_words.json": "dc1e6834d6a8e2fe62b6b4b55dc928d4eade5143f8dbf2a757b6b3549fbcabd4",
+    "data/external/validation_eval_types.json": "6a0cb0ca8e7692427e6e5109cd056a8ec7b8ead8662f1ffffe3a3f0c28585853",
+    "data/external/test_lines.json": "c5e69395867fb1914661acc5d59d5d65cc089afdac15ebd21f637fce0e9ce217",
+    "data/external/test_words.json": "ad56275e2997f6366bdec32ce2405fd5399238d8ac8600440b3be25c63776dff",
+    "data/external/test_eval_types.json": "ef1a325d457fe66aaf73e803ffcd25a1fdb8f22f47606c836065eb60708bd66b",
+    "data/external/meta.json": "ad3ec094255a71b8a2590f6a089c1312baa4f29fb45c951f33c60dc8564265cb",
+    "data/anchor_diagnostics.json": "3b1cadfa165ef572d6f3ba15365b79cc6fc98b1cdfbfdec8f88eb63880e77b0a",
+    "full_data_out.json": "1881fd9c72e7783243ab734d50699eaca122ee1b59576f4f9c27a078fe12c0c6",
+    "mini_data_out.json": "34e87b0282bc665fa55c441f6955cd38c0581ef0967dd28031cc151551dbc292",
+    "preview_data_out.json": "1c32adf284a76f659ed1ab84a7c1883e6b814c6351e4a116be31a6da3cfb18c9",
+    "data/meta.json": "cbe4e0f118399e534d03a9d8ed8aeb720ed053e43d6eea32b9b699f7adaa235b"
+  },
+  "note": "deterministic validation of the fixed WikiText-2 raw v1 word-frequency testbed; no model metrics; anchor mismatches are plan-expectation conventions recorded with diagnoses"
+}

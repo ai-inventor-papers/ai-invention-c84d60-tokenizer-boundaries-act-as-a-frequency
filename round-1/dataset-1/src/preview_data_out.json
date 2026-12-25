@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "variant": "preview",
+    "n_examples": 10,
+    "protocol_version": "wt2-wordfreq-v1.0",
+    "split_id": "first80_lines_file_order"
+  },
+  "datasets": [
+    {
+      "dataset": "wikitext-2-raw-v1-train-80-20-heldout-types",
+      "examples": [
+        {
+          "input": "the",
+          "output": "27502",
+          "metadata_fold": 0,
+          "metadata_held_out_count": 27502,
+          "metadata_length": 3,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "of",
+          "output": "12457",
+          "metadata_fold": 2,
+          "metadata_held_out_count": 12457,
+          "metadata_length": 2,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "and",
+          "output": "10701",
+          "metadata_fold": 1,
+          "metadata_held_out_count": 10701,
+          "metadata_length": 3,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "in",
+          "output": "9023",
+          "metadata_fold": 3,
+          "metadata_held_out_count": 9023,
+          "metadata_length": 2,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "to",
+          "output": "8184",
+          "metadata_fold": 3,
+          "metadata_held_out_count": 8184,
+          "metadata_length": 2,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "was",
+          "output": "3826",
+          "metadata_fold": 4,
+          "metadata_held_out_count": 3826,
+          "metadata_length": 3,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "as",
+          "output": "3085",
+          "metadata_fold": 0,
+          "metadata_held_out_count": 3085,
+          "metadata_length": 2,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "is",
+          "output": "3026",
+          "metadata_fold": 4,
+          "metadata_held_out_count": 3026,
+          "metadata_length": 2,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "that",
+          "output": "2970",
+          "metadata_fold": 3,
+          "metadata_held_out_count": 2970,
+          "metadata_length": 4,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        },
+        {
+          "input": "for",
+          "output": "2747",
+          "metadata_fold": 0,
+          "metadata_held_out_count": 2747,
+          "metadata_length": 3,
+          "metadata_seen_in_train": true,
+          "metadata_in_E2": true,
+          "metadata_in_E3": true,
+          "metadata_in_E1": true
+        }
+      ]
+    }
+  ]
+}

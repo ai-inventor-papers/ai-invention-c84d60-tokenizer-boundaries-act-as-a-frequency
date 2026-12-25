@@ -1,0 +1,810 @@
+{
+  "protocol_version": "wt2-wordfreq-v1.0",
+  "dataset_name": "wikitext-2-raw-v1-train-80-20-heldout-types",
+  "source": {
+    "dataset": "Salesforce/wikitext",
+    "config": "wikitext-2-raw-v1",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/train-00000-of-00001.parquet",
+    "bytes": 6357543,
+    "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "parquet_magic": "PAR1",
+    "hf_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "hf_revision_note": "repo commit observed via the HTTPS x-repo-commit header at download time (2026-12-24); reproducibility is pinned by the parquet sha256, not by serving main",
+    "n_rows": 36718,
+    "n_chars": 10929708,
+    "n_chars_definition": "sum(len(cell) + 1) over raw text cells: one line terminator counted per row; equals the plan anchor 10,929,708",
+    "n_chars_cells_sum": 10892990,
+    "n_chars_note": "parquet cells sum to n_chars_cells_sum; adding one per row gives the plan anchor n_chars; the literal protocol uses the cells as stored (no trailing newline stripped)",
+    "license": "cc-by-sa-3.0, gfdl (WikiText dataset card tags; Wikipedia-derived text)",
+    "license_note": "HF dataset card lists license: cc-by-sa-3.0 and gfdl; card summary says the data is available under the Creative Commons Attribution-ShareAlike License",
+    "citation": "Merity, Stephen; Xiong, Caiming; Bradbury, James; Socher, Richard (2016), Pointer Sentinel Mixture Models, arXiv:1609.07843",
+    "paper_url": "https://arxiv.org/abs/1609.07843",
+    "hf_downloads_at_screening": 4474734,
+    "hf_likes_at_screening": 918
+  },
+  "normalization": {
+    "rule": "unicodedata.normalize('NFKC', line).lower()",
+    "word_regex": "[a-z]+(?:'[a-z]+)?",
+    "word_regex_note": "ASCII apostrophe U+0027 only; regex has no backslash; NFKC leaves U+2019 intact so curly-apostrophe contractions split (t is length 1 and dropped)",
+    "min_length": 2,
+    "length_definition": "len(word) in Python characters; apostrophe counts",
+    "per_line_extraction": true,
+    "per_line_extraction_note": "[a-z] cannot cross U+000A; per-line and newline-joined extraction give the same token order",
+    "trailing_newlines_stripped": false,
+    "trailing_newlines_note": "cells kept byte-for-byte except NFKC/lower; non-empty cells end with U+000A which is preserved; empty cells stay ''",
+    "nfkc_lower_char_delta": 105,
+    "nfkc_lower_lines_changed": 49
+  },
+  "word_regex": "[a-z]+(?:'[a-z]+)?",
+  "min_word_length": 2,
+  "length_definition": "len(word) in Python characters; apostrophe counts",
+  "primary_split": {
+    "split_id": "first80_lines_file_order",
+    "role": "primary",
+    "rule": "n_lines = len(norm_lines); n_train = int(0.8 * n_lines); train = norm_lines[:n_train]; held_out = norm_lines[n_train:]  # file order kept, no shuffle",
+    "n_lines_total": 36718,
+    "n_train_lines": 29374,
+    "n_held_out_lines": 7344,
+    "train_line_index_range": [
+      0,
+      29374
+    ],
+    "held_out_line_index_range": [
+      29374,
+      36718
+    ],
+    "line_partition_disjoint_and_covering": true,
+    "word_occurrences_train": 1290417,
+    "word_occurrences_held_out": 337974,
+    "word_occurrences_total": 1628391
+  },
+  "split_rule": "n_lines = len(norm_lines); n_train = int(0.8 * n_lines); train = norm_lines[:n_train]; held_out = norm_lines[n_train:]  # file order kept, no shuffle",
+  "fold_rule": "int.from_bytes(hashlib.blake2b(w.encode('utf-8'), digest_size=8).digest(), 'little') % 5",
+  "n_folds": 5,
+  "label_formula": "ln(c) natural log",
+  "eval_types": {
+    "label_formula": "y = ln c; log_count = math.log(count) (natural log)",
+    "row_order": "descending count, then word ascending (Python str order)",
+    "fold_rule": "int.from_bytes(hashlib.blake2b(w.encode('utf-8'), digest_size=8).digest(), 'little') % 5",
+    "n_folds": 5,
+    "seen_definition": "seen_in_train = word occurs at least once in W_train (type-level, before stripping)",
+    "fields_eval_types": [
+      "word",
+      "count",
+      "length",
+      "fold_id",
+      "seen_in_train",
+      "in_E2",
+      "in_E3",
+      "in_E1",
+      "log_count"
+    ],
+    "row_count": 26673,
+    "subsets": {
+      "E1": {
+        "n_types": 26673,
+        "n_occurrences_covered": 337974,
+        "fold_counts": {
+          "0": 5356,
+          "1": 5298,
+          "2": 5361,
+          "3": 5323,
+          "4": 5335
+        },
+        "seen_types": 18825,
+        "seen_fraction": 0.7057698796535823,
+        "definition": "count >= 1 (all held-out types)"
+      },
+      "E2": {
+        "n_types": 15259,
+        "n_occurrences_covered": 326560,
+        "fold_counts": {
+          "0": 3016,
+          "1": 2951,
+          "2": 3084,
+          "3": 3093,
+          "4": 3115
+        },
+        "seen_types": 12873,
+        "seen_fraction": 0.8436332656137362,
+        "definition": "count >= 2 (primary subset)"
+      },
+      "E3": {
+        "n_types": 11111,
+        "n_occurrences_covered": 318264,
+        "fold_counts": {
+          "0": 2248,
+          "1": 2120,
+          "2": 2223,
+          "3": 2251,
+          "4": 2269
+        },
+        "seen_types": 9937,
+        "seen_fraction": 0.8943389433894339,
+        "definition": "count >= 3 (sensitivity subset)"
+      }
+    },
+    "seen": {
+      "definition": "seen_in_train = word occurs at least once in W_train (type-level, before stripping)",
+      "E1": {
+        "n_types": 26673,
+        "seen_types": 18825,
+        "fraction": 0.7057698796535823
+      },
+      "E2": {
+        "n_types": 15259,
+        "seen_types": 12873,
+        "fraction": 0.8436332656137362
+      },
+      "E3": {
+        "n_types": 11111,
+        "seen_types": 9937,
+        "fraction": 0.8943389433894339
+      },
+      "E2_occurrence_weighted": {
+        "n_occurrences": 326560,
+        "seen_occurrences": 315336,
+        "fraction": 0.9656295933365997
+      },
+      "note": "plan's approximate ~0.89 expectation matches E3 (0.894339), not E2 (E2 type-level seen fraction is exact 12873/15259 = 0.843633); E1 is 18825/26673 = 0.705770"
+    },
+    "fold_counts_E1": {
+      "0": 5356,
+      "1": 5298,
+      "2": 5361,
+      "3": 5323,
+      "4": 5335
+    },
+    "fold_counts_E2": {
+      "0": 3016,
+      "1": 2951,
+      "2": 3084,
+      "3": 3093,
+      "4": 3115
+    },
+    "fold_counts_E3": {
+      "0": 2248,
+      "1": 2120,
+      "2": 2223,
+      "3": 2251,
+      "4": 2269
+    }
+  },
+  "mode_b": {
+    "S_definition": "held-out types with count >= 2 (the E2 type set)",
+    "S_n_types": 15259,
+    "stripped_train_words_retained": 142956,
+    "stripped_train_words_removed": 1147461,
+    "retained_fraction": 0.1107827934690879,
+    "removed_fraction": 0.8892172065309121,
+    "distinct_types_train": 54013,
+    "distinct_types_retained": 41140,
+    "distinct_types_removed": 12873,
+    "line_totals": {
+      "orig_chars": 8620277,
+      "stripped_chars": 3188641,
+      "removed_chars": 5431636,
+      "orig_tokens": 1290417,
+      "retained_tokens": 142956,
+      "removed_tokens": 1147461,
+      "retained_token_fraction": 0.1107827934690879,
+      "removed_token_fraction": 0.8892172065309121
+    },
+    "retokenization_equal": true,
+    "applies_to": "both tokenizer fitting and char-LM training in the experiment",
+    "note": "S = E2 type set only; count-1 held-out types (E1 sensitivity) are not stripped if they occur in train. stripped_train_lines preserves line structure for checks."
+  },
+  "secondary_split": {
+    "role": "secondary/robustness split; correlated with primary; NOT independent evidence",
+    "independent_evidence": false,
+    "path": "data/secondary_split/",
+    "split_id": "secondary_shuffle_seed1_80_20",
+    "rule": "rng = np.random.RandomState(1); perm = rng.permutation(len(norm_lines)); sec_train_idx = perm[:29374]; sec_test_idx = perm[29374:]  # permuted order kept",
+    "n_lines_total": 36718,
+    "n_train_lines": 29374,
+    "n_held_out_lines": 7344,
+    "word_occurrences_train": 1299293,
+    "word_occurrences_held_out": 329098,
+    "n_types": {
+      "E1": 29261,
+      "E2": 15790,
+      "E3": 11262
+    },
+    "seen_fraction_E2": 0.9512349588347055,
+    "stripped_retained": 100544,
+    "stripped_removed": 1198749,
+    "note": "correlated with primary; NOT independent evidence; iteration-2 robustness only"
+  },
+  "external": {
+    "role": "external check only; not primary",
+    "meta_file": "data/external/meta.json",
+    "status": "ok",
+    "splits": {
+      "validation": {
+        "status": "ok",
+        "split": "validation",
+        "n_rows": 3760,
+        "n_words": 170177,
+        "n_types": 16447,
+        "subsets": {
+          "E1": {
+            "n_types": 16447,
+            "n_occurrences_covered": 170177
+          },
+          "E2": {
+            "n_types": 9246,
+            "n_occurrences_covered": 162976
+          },
+          "E3": {
+            "n_types": 6566,
+            "n_occurrences_covered": 157616
+          }
+        },
+        "fold_counts_E1": {
+          "0": 3277,
+          "1": 3210,
+          "2": 3322,
+          "3": 3270,
+          "4": 3368
+        },
+        "fold_counts_E2": {
+          "0": 1880,
+          "1": 1804,
+          "2": 1864,
+          "3": 1817,
+          "4": 1881
+        },
+        "files_sha256": {
+          "validation_lines.json": "9518b7cea574356357cd29fafce97519f42cbadd503dad715473eaf9c2cd2b89",
+          "validation_words.json": "dc1e6834d6a8e2fe62b6b4b55dc928d4eade5143f8dbf2a757b6b3549fbcabd4",
+          "validation_eval_types.json": "6a0cb0ca8e7692427e6e5109cd056a8ec7b8ead8662f1ffffe3a3f0c28585853"
+        }
+      },
+      "test": {
+        "status": "ok",
+        "split": "test",
+        "n_rows": 4358,
+        "n_words": 191847,
+        "n_types": 17659,
+        "subsets": {
+          "E1": {
+            "n_types": 17659,
+            "n_occurrences_covered": 191847
+          },
+          "E2": {
+            "n_types": 9971,
+            "n_occurrences_covered": 184159
+          },
+          "E3": {
+            "n_types": 7226,
+            "n_occurrences_covered": 178669
+          }
+        },
+        "fold_counts_E1": {
+          "0": 3552,
+          "1": 3471,
+          "2": 3523,
+          "3": 3476,
+          "4": 3637
+        },
+        "fold_counts_E2": {
+          "0": 1959,
+          "1": 1974,
+          "2": 1979,
+          "3": 1996,
+          "4": 2063
+        },
+        "files_sha256": {
+          "test_lines.json": "c5e69395867fb1914661acc5d59d5d65cc089afdac15ebd21f637fce0e9ce217",
+          "test_words.json": "ad56275e2997f6366bdec32ce2405fd5399238d8ac8600440b3be25c63776dff",
+          "test_eval_types.json": "ef1a325d457fe66aaf73e803ffcd25a1fdb8f22f47606c836065eb60708bd66b"
+        }
+      }
+    },
+    "note": "official WikiText-2 raw v1 validation/test splits; whole split per partition; no 80/20; not used for primary claims; status is ok only when both splits verified"
+  },
+  "diagnostics": {
+    "n_lines_total": 36718,
+    "n_empty_lines": 12951,
+    "n_whitespace_only_lines": 12951,
+    "n_lines_with_u2019": 225,
+    "n_u2019_chars": 363,
+    "n_lines_with_ascii_apostrophe": 8246,
+    "n_header_lines": 6211,
+    "header_line_definition": "normalized lines matching ^\\s*=+.*=+\\s*$ after removing trailing U+000A",
+    "n_apostrophe_types_E1": 0,
+    "n_apostrophe_occurrences_train": 9,
+    "n_apostrophe_occurrences_test": 0,
+    "n_apostrophe_types_train": 3,
+    "apostrophe_train_token_counts": {
+      "k'in": 1,
+      "n'roll": 5,
+      "u'll": 3
+    },
+    "nfkc_lower_char_delta": 105,
+    "nfkc_lower_lines_changed": 49,
+    "n_all_regex_matches": 1694388,
+    "n_single_letter_tokens_dropped": 65997,
+    "n_kept_word_occurrences_total": 1628391,
+    "regex_matches_minus_single_equals_kept": true,
+    "n_total_whitespace_tokens": 2051910,
+    "n_digit_tokens_dropped": 65853,
+    "n_hyphen_tokens": 17325,
+    "n_nonascii_alpha_tokens": 5213,
+    "normalized_total_chars": 10893095,
+    "normalized_alpha_chars": 8252437,
+    "kept_word_chars_total": 8179134,
+    "char_coverage_fraction": 0.7508549223154668,
+    "alpha_coverage_fraction": 0.9911174117415256,
+    "n_distinct_train_types": 54013,
+    "n_distinct_stripped_types": 41140,
+    "n_distinct_heldout_types": 26673,
+    "word_length_histograms": {
+      "W_train_occurrences": {
+        "2": 208287,
+        "3": 264553,
+        "4": 185146,
+        "5": 156176,
+        "6": 127182,
+        "7": 119146,
+        "8": 87773,
+        "9": 62847,
+        "10": 38130,
+        "11": 20469,
+        "12": 11671,
+        "13": 5409,
+        "14": 2360,
+        "15": 817,
+        "16": 212,
+        "17": 128,
+        "18": 62,
+        "19": 26,
+        "20": 12,
+        "21": 4,
+        "22": 4,
+        "23": 2,
+        "25": 1
+      },
+      "W_test_occurrences": {
+        "2": 54963,
+        "3": 68231,
+        "4": 47866,
+        "5": 40541,
+        "6": 30655,
+        "7": 31752,
+        "8": 23849,
+        "9": 16890,
+        "10": 11306,
+        "11": 5764,
+        "12": 3382,
+        "13": 1625,
+        "14": 707,
+        "15": 304,
+        "16": 88,
+        "17": 33,
+        "18": 6,
+        "19": 3,
+        "20": 7,
+        "21": 1,
+        "22": 1
+      },
+      "E1_types": {
+        "2": 275,
+        "3": 898,
+        "4": 1970,
+        "5": 2959,
+        "6": 3744,
+        "7": 4028,
+        "8": 3794,
+        "9": 3179,
+        "10": 2388,
+        "11": 1484,
+        "12": 955,
+        "13": 511,
+        "14": 261,
+        "15": 129,
+        "16": 55,
+        "17": 27,
+        "18": 6,
+        "19": 3,
+        "20": 5,
+        "21": 1,
+        "22": 1
+      },
+      "E2_types": {
+        "2": 207,
+        "3": 577,
+        "4": 1292,
+        "5": 1864,
+        "6": 2249,
+        "7": 2370,
+        "8": 2134,
+        "9": 1749,
+        "10": 1241,
+        "11": 735,
+        "12": 444,
+        "13": 229,
+        "14": 100,
+        "15": 48,
+        "16": 14,
+        "17": 5,
+        "20": 1
+      },
+      "E3_types": {
+        "2": 152,
+        "3": 438,
+        "4": 1037,
+        "5": 1423,
+        "6": 1693,
+        "7": 1720,
+        "8": 1561,
+        "9": 1230,
+        "10": 841,
+        "11": 495,
+        "12": 286,
+        "13": 134,
+        "14": 59,
+        "15": 33,
+        "16": 7,
+        "17": 1,
+        "20": 1
+      },
+      "stripped_train_occurrences": {
+        "2": 1950,
+        "3": 5998,
+        "4": 10680,
+        "5": 17418,
+        "6": 23386,
+        "7": 22618,
+        "8": 19613,
+        "9": 15726,
+        "10": 10714,
+        "11": 7125,
+        "12": 3645,
+        "13": 2176,
+        "14": 1009,
+        "15": 500,
+        "16": 159,
+        "17": 128,
+        "18": 62,
+        "19": 26,
+        "20": 12,
+        "21": 4,
+        "22": 4,
+        "23": 2,
+        "25": 1
+      },
+      "E1_occurrences": {
+        "2": 54963,
+        "3": 68231,
+        "4": 47866,
+        "5": 40541,
+        "6": 30655,
+        "7": 31752,
+        "8": 23849,
+        "9": 16890,
+        "10": 11306,
+        "11": 5764,
+        "12": 3382,
+        "13": 1625,
+        "14": 707,
+        "15": 304,
+        "16": 88,
+        "17": 33,
+        "18": 6,
+        "19": 3,
+        "20": 7,
+        "21": 1,
+        "22": 1
+      },
+      "E2_occurrences": {
+        "2": 54895,
+        "3": 67910,
+        "4": 47188,
+        "5": 39446,
+        "6": 29160,
+        "7": 30094,
+        "8": 22189,
+        "9": 15460,
+        "10": 10159,
+        "11": 5015,
+        "12": 2871,
+        "13": 1343,
+        "14": 546,
+        "15": 223,
+        "16": 47,
+        "17": 11,
+        "20": 3
+      },
+      "E3_occurrences": {
+        "2": 54785,
+        "3": 67632,
+        "4": 46678,
+        "5": 38564,
+        "6": 28048,
+        "7": 28794,
+        "8": 21043,
+        "9": 14422,
+        "10": 9359,
+        "11": 4535,
+        "12": 2555,
+        "13": 1153,
+        "14": 464,
+        "15": 193,
+        "16": 33,
+        "17": 3,
+        "20": 3
+      }
+    },
+    "trailing_newlines_stripped": false,
+    "trailing_newline_structure": {
+      "n_nonempty_cells_ending_U000A": 23767,
+      "n_nonempty_cells_not_ending_U000A": 0,
+      "n_empty_cells": 12951,
+      "n_cells_ending_CRLF": 0,
+      "cells_total_chars": 10892990,
+      "cells_total_plus_one_per_row": 10929708
+    },
+    "simple_regex_diagnosis": {
+      "literal_word_regex": "[a-z]+(?:'[a-z]+)?",
+      "literal_retained": 142956,
+      "literal_removed": 1147461,
+      "simple_letter_regex": "[a-z]+",
+      "simple_letter_regex_n_words_train": 1290417,
+      "simple_letter_regex_n_words_test": 337974,
+      "simple_letter_regex_n_types": 26673,
+      "simple_letter_regex_n_types_ge2": 15259,
+      "simple_letter_regex_n_types_ge3": 11111,
+      "simple_letter_regex_retained": 142947,
+      "simple_letter_regex_removed": 1147470,
+      "apostrophe_train_tokens_not_heldout": {
+        "k'in": {
+          "train_occurrences": 1,
+          "letter_parts_kept_by_simple_regex": [
+            {
+              "part": "in",
+              "train_count": 36004,
+              "test_count": 9023,
+              "in_S_ge2": true
+            }
+          ],
+          "token_in_literal_S": false
+        },
+        "n'roll": {
+          "train_occurrences": 5,
+          "letter_parts_kept_by_simple_regex": [
+            {
+              "part": "roll",
+              "train_count": 62,
+              "test_count": 7,
+              "in_S_ge2": true
+            }
+          ],
+          "token_in_literal_S": false
+        },
+        "u'll": {
+          "train_occurrences": 3,
+          "letter_parts_kept_by_simple_regex": [
+            {
+              "part": "ll",
+              "train_count": 68,
+              "test_count": 14,
+              "in_S_ge2": true
+            }
+          ],
+          "token_in_literal_S": false
+        }
+      },
+      "explanation": "The plan anchor '142947 retained / 1147470 removed' is exactly reproduced by the apostrophe-free regex [a-z]+ (9 fewer retained occurrences). The literal WORD_RE [a-z]+(?:'[a-z]+)? keeps 9 apostrophe-containing train occurrences (k'in, n'roll, u'll = 1, 5, 3 occurrences) that are not held-out types, so they are not stripped; under [a-z]+ the letter parts in, roll, ll are E2 types (test counts 9023, 7, 14) and those 9 occurrences are stripped. Literal protocol retained = 142956, removed = 1147461."
+    }
+  },
+  "anchors_verified": false,
+  "anchors": {
+    "all_verified": false,
+    "status": "partial",
+    "n_verified": 11,
+    "n_total": 15,
+    "checks": [
+      {
+        "id": "n_rows",
+        "expected": 36718,
+        "observed": 36718,
+        "verified": true,
+        "meaning": "rows in wikitext-2-raw-v1/train parquet"
+      },
+      {
+        "id": "n_chars_sum_len_cells",
+        "expected": 10929708,
+        "observed": 10892990,
+        "verified": false,
+        "meaning": "sum(len(cell)) over raw text cells (plan wording: 10,929,708 characters)",
+        "alternate_definition": {
+          "definition": "sum(len(cell) + 1) over cells: one line terminator counted per row",
+          "value": 10929708,
+          "matches_expected": true
+        },
+        "diagnosis": "sum(len(cell))=10892990; sum(len(cell)+1)=10929708 matches the plan anchor. The parquet has 12951 empty-string cells and 23767 non-empty cells ending U+000A (non-empty cells not ending U+000A: 0). Keeping the raw cells byte-for-byte reproduces every word/type anchor; no trailing newline was stripped."
+      },
+      {
+        "id": "n_train_lines",
+        "expected": 29374,
+        "observed": 29374,
+        "verified": true,
+        "meaning": "int(0.8 * 36718)"
+      },
+      {
+        "id": "n_held_out_lines",
+        "expected": 7344,
+        "observed": 7344,
+        "verified": true,
+        "meaning": "36718 - 29374"
+      },
+      {
+        "id": "n_words_train",
+        "expected": 1290417,
+        "observed": 1290417,
+        "verified": true,
+        "meaning": "letter-only words len>=2 in train partition"
+      },
+      {
+        "id": "n_words_test",
+        "expected": 337974,
+        "observed": 337974,
+        "verified": true,
+        "meaning": "letter-only words len>=2 in held-out partition"
+      },
+      {
+        "id": "n_words_total",
+        "expected": 1628391,
+        "observed": 1628391,
+        "verified": true,
+        "meaning": "1290417 + 337974"
+      },
+      {
+        "id": "n_types_E1",
+        "expected": 26673,
+        "observed": 26673,
+        "verified": true,
+        "meaning": "held-out types with count >= 1"
+      },
+      {
+        "id": "n_types_E2",
+        "expected": 15259,
+        "observed": 15259,
+        "verified": true,
+        "meaning": "held-out types with count >= 2 (primary subset)"
+      },
+      {
+        "id": "n_types_E3",
+        "expected": 11111,
+        "observed": 11111,
+        "verified": true,
+        "meaning": "held-out types with count >= 3 (sensitivity subset)"
+      },
+      {
+        "id": "stripped_train_words_retained",
+        "expected": 142947,
+        "observed": 142956,
+        "verified": false,
+        "meaning": "W_train occurrences kept after stripping the E2 type set",
+        "alternate_definition": {
+          "definition": "apostrophe-free regex [a-z]+",
+          "retained": 142947,
+          "removed": 1147470,
+          "matches_expected": true
+        },
+        "diagnosis": "literal WORD_RE [a-z]+(?:'[a-z]+)? gives retained=142956, removed=1147461; apostrophe-free [a-z]+ gives retained=142947, removed=1147470, which matches the plan anchor. The 9-token difference is 9 train occurrences of k'in (1), n'roll (5), u'll (3): not held-out types, kept by the literal regex; [a-z]+ splits them into in/roll/ll (E2 types) and strips those occurrences."
+      },
+      {
+        "id": "stripped_train_words_removed",
+        "expected": 1147470,
+        "observed": 1147461,
+        "verified": false,
+        "meaning": "1290417 - 142947",
+        "alternate_definition": {
+          "definition": "apostrophe-free regex [a-z]+",
+          "retained": 142947,
+          "removed": 1147470,
+          "matches_expected": true
+        },
+        "diagnosis": "literal WORD_RE [a-z]+(?:'[a-z]+)? gives retained=1147461, removed=1147461; apostrophe-free [a-z]+ gives retained=142947, removed=1147470, which matches the plan anchor. The 9-token difference is 9 train occurrences of k'in (1), n'roll (5), u'll (3): not held-out types, kept by the literal regex; [a-z]+ splits them into in/roll/ll (E2 types) and strips those occurrences."
+      },
+      {
+        "id": "seen_fraction_E2_approx",
+        "expected": 0.89,
+        "observed": 0.8436332656137362,
+        "verified": false,
+        "meaning": "plan's approximate '~0.89' seen-type fraction for E2",
+        "tolerance": 0.005,
+        "alternate_definition": {
+          "E3_seen_fraction": 0.8943389433894339,
+          "E2_occurrence_weighted_seen_fraction": 0.9656295933365997,
+          "E2_seen_types": 12873,
+          "E2_n_types": 15259
+        },
+        "diagnosis": "E2 type-level seen fraction is 12873/15259 = 0.843633; the plan's ~0.89 equals the E3 seen fraction 9937/11111 = 0.894339. E2 occurrence-weighted seen fraction is 315336/326560 = 0.965630. Exact E2 type-level value is recorded."
+      },
+      {
+        "id": "external_validation_rows",
+        "expected": 3760,
+        "observed": 3760,
+        "verified": true,
+        "meaning": "rows in wikitext-2-raw-v1/validation parquet"
+      },
+      {
+        "id": "external_test_rows",
+        "expected": 4358,
+        "observed": 4358,
+        "verified": true,
+        "meaning": "rows in wikitext-2-raw-v1/test parquet"
+      }
+    ],
+    "note": "Anchors are plan-stated expectations. All table anchors that depend only on word extraction (rows, split line counts, word occurrences, E1/E2/E3 type counts) verify. The mismatching entries are plan-expectation conventions, not data defects; the literal protocol tables are delivered unchanged and the exact diffs are recorded here."
+  },
+  "row_order": "descending count, then word ascending (Python str order)",
+  "output_convention": "output is the decimal count as a string (harness schema requires string); typed int lives in metadata_held_out_count and data/eval_types.json",
+  "hashes": {
+    "files": {
+      "data/train_words.json": "1a0c6a480b3f6151dff17cb3e223247415e60ef322d5ea26179b6a4904ca6334",
+      "data/test_words.json": "0e0b74e77be1728b554cd2248292f18e45c326dfe5be7a1f132153156c1ab2a4",
+      "data/train_lines.json": "36285c61d6b82d1d1ecee4f6d922bb38a6a636b6b2b84009f266abae5cf08e8b",
+      "data/test_lines.json": "e77e2abd5728f6a0b9e132597074af241d9f08a276797a0d997e2d088e4e2fba",
+      "data/stripped_train_words.json": "8c11a7bc3183ad9f6248e74d2d1468a7cec898d7eebef56d04080e63cec3b218",
+      "data/stripped_train_lines.json": "f7bf274647dbda0b96f1e0a49be4bb4ec49697902f1fb42362713af460c29125",
+      "data/stripped_train_line_stats.json": "e3a50a955cf85d179f9475b9355cb0eb15517bcf336205cd126d4ee789d78a21",
+      "data/eval_types.json": "911ed7cd16dd6aa56f3c2a9c6c2a598111eb5c0f64437ee300dde0f79a09eedd",
+      "data/secondary_split/train_words.json": "93417234ee633e9628d07f0563f879a908fae3869d0305cc99ee259f39a53b93",
+      "data/secondary_split/test_words.json": "8ed2df6aa4cefab49a9b6a2e5d7f004d4409fab88266b1fcf5d8461a41d1ea72",
+      "data/secondary_split/train_lines.json": "9cb554a89f84bb421d77229c5b414d0297c1a66b2a520b103af70cef1de11398",
+      "data/secondary_split/test_lines.json": "66b9d401a44b3cd869d890fdf9974a029ac4d1b8d14cad557d03a86d4636541e",
+      "data/secondary_split/stripped_train_words.json": "441b1c56c2bc1e033bcd8b1321faf4c42b259f4037fb41f5ece29fcad0c0a6e0",
+      "data/secondary_split/stripped_train_lines.json": "d2e9b1392567e796e249f979ce1ed5548c8bccea8c96fad9fb824bdf61db98dd",
+      "data/secondary_split/stripped_train_line_stats.json": "f265140492165bb60f466d1e2658b51f5d86a8775e7086c0a58a6f032106c4a6",
+      "data/secondary_split/eval_types.json": "7b1059fffb49c5241c9b44aa653afeab5b4bbe8c5aa8e175484ef4cb9e7a003f",
+      "data/secondary_split/train_line_indices.json": "01d583e8f39233561a5ca198a31976e6e9e086dee3671bb32efdb8100ca75efb",
+      "data/secondary_split/test_line_indices.json": "7b13bdbb2647576bae4aa7ea6a23280334ae4c10a1facc71306dc2d8e4991f34",
+      "data/secondary_split/meta.json": "d3d24daa3447aaaef0734f08499b2fa5029f2d08d676c6aaff923988ea8c6784",
+      "data/external/validation_lines.json": "9518b7cea574356357cd29fafce97519f42cbadd503dad715473eaf9c2cd2b89",
+      "data/external/validation_words.json": "dc1e6834d6a8e2fe62b6b4b55dc928d4eade5143f8dbf2a757b6b3549fbcabd4",
+      "data/external/validation_eval_types.json": "6a0cb0ca8e7692427e6e5109cd056a8ec7b8ead8662f1ffffe3a3f0c28585853",
+      "data/external/test_lines.json": "c5e69395867fb1914661acc5d59d5d65cc089afdac15ebd21f637fce0e9ce217",
+      "data/external/test_words.json": "ad56275e2997f6366bdec32ce2405fd5399238d8ac8600440b3be25c63776dff",
+      "data/external/test_eval_types.json": "ef1a325d457fe66aaf73e803ffcd25a1fdb8f22f47606c836065eb60708bd66b",
+      "data/external/meta.json": "ad3ec094255a71b8a2590f6a089c1312baa4f29fb45c951f33c60dc8564265cb",
+      "data/anchor_diagnostics.json": "3b1cadfa165ef572d6f3ba15365b79cc6fc98b1cdfbfdec8f88eb63880e77b0a",
+      "full_data_out.json": "1881fd9c72e7783243ab734d50699eaca122ee1b59576f4f9c27a078fe12c0c6",
+      "mini_data_out.json": "34e87b0282bc665fa55c441f6955cd38c0581ef0967dd28031cc151551dbc292",
+      "preview_data_out.json": "1c32adf284a76f659ed1ab84a7c1883e6b814c6351e4a116be31a6da3cfb18c9"
+    },
+    "content": {
+      "train_words": "3ce91ce523c072355dcf3cd85593d77f8c759f613787b0d2ba2224c965289d38",
+      "test_words": "3742219abb78c679858cb3f9b3fb911f2e66aa3c0af45c7cf69bc2d658285592",
+      "train_lines": "50e3d09d256f980f318db739a3ebd6dbc9083972983c40d204ff588a5cd9ace7",
+      "test_lines": "bb7e893216b5680b6bd7c4b9e2855da5abe78b6bdfee06da914e8b3956ad6734",
+      "stripped_train_words": "d03fbe507cee38e6b79030225693c2e42da8f2ea49e4165e67de4b74b49511b6",
+      "stripped_train_lines": "0442d471317714a567a110c6fa59e4b50027f96d1851ed8eb566619c089b99a1",
+      "eval_types_canonical_rows": "9656c509de956ec311e0b8c458b64f1f747e152038913ee42b7751aba4eead50"
+    },
+    "eval_types_canonical_rows": "9656c509de956ec311e0b8c458b64f1f747e152038913ee42b7751aba4eead50",
+    "hash_definition": {
+      "file_sha256": "sha256 of exact written bytes: UTF-8 JSON text plus one trailing newline",
+      "content_hash": "length-prefixed sha256 over an ordered string stream: for each item, h.update(len(utf8).to_bytes(8,'little')); h.update(utf8)",
+      "canonical_rows_hash": "content_hash over canonical per-row JSON strings (sort_keys=True, compact separators ',', ':'), rows sorted by word ascending",
+      "excluded_files": [
+        "data/meta.json (self-referential)",
+        "data/validation_report.json (carries timings/environment, not hashed)"
+      ]
+    }
+  },
+  "determinism": {
+    "recorded_in": "data/validation_report.json",
+    "flag": "--determinism-check",
+    "note": "in-process rebuild from the parquet compared byte-wise to the written files; an external rerun of data.py compares whole-file sha256"
+  },
+  "reproducibility": {
+    "script": "data.py",
+    "how_to_run": "uv run data.py",
+    "docs": "reproducibility.md"
+  }
+}
