@@ -1,0 +1,204 @@
+{
+  "protocol_version": "wt2-wordfreq-v1.0",
+  "role": "external check only; not primary",
+  "status": "ok",
+  "note": "official WikiText-2 raw v1 validation and test splits; each whole split is one partition (no 80/20 split, no seen_in_train); external check only, never the primary split",
+  "splits": {
+    "validation": {
+      "kind": "validation",
+      "split": "validation",
+      "role": "external check only; not primary",
+      "split_id": "official_validation_whole_split",
+      "status": "ok",
+      "n_rows": 3760,
+      "expected_rows": 3760,
+      "rows_match_expected": true,
+      "n_words": 170177,
+      "n_types": 16447,
+      "n_chars_cells_sum": 1142150,
+      "n_chars_with_line_terminators": 1145910,
+      "normalized_total_chars": 1142170,
+      "nfkc_lower_char_delta": 20,
+      "n_empty_lines": 1299,
+      "n_lines_with_u2019": 27,
+      "subsets": {
+        "E1": {
+          "n_types": 16447,
+          "n_occurrences_covered": 170177,
+          "fold_counts": {
+            "0": 3277,
+            "1": 3210,
+            "2": 3322,
+            "3": 3270,
+            "4": 3368
+          },
+          "definition": "count >= 1 (all held-out types)"
+        },
+        "E2": {
+          "n_types": 9246,
+          "n_occurrences_covered": 162976,
+          "fold_counts": {
+            "0": 1880,
+            "1": 1804,
+            "2": 1864,
+            "3": 1817,
+            "4": 1881
+          },
+          "definition": "count >= 2 (primary subset)"
+        },
+        "E3": {
+          "n_types": 6566,
+          "n_occurrences_covered": 157616,
+          "fold_counts": {
+            "0": 1350,
+            "1": 1284,
+            "2": 1305,
+            "3": 1285,
+            "4": 1342
+          },
+          "definition": "count >= 3 (sensitivity subset)"
+        }
+      },
+      "fold_counts_E1": {
+        "0": 3277,
+        "1": 3210,
+        "2": 3322,
+        "3": 3270,
+        "4": 3368
+      },
+      "fold_counts_E2": {
+        "0": 1880,
+        "1": 1804,
+        "2": 1864,
+        "3": 1817,
+        "4": 1881
+      },
+      "fold_counts_E3": {
+        "0": 1350,
+        "1": 1284,
+        "2": 1305,
+        "3": 1285,
+        "4": 1342
+      },
+      "content_hashes": {
+        "lines": "4391eba77a3b748c6254b4d66d60bb6424e8632b1e3ead25c746de49c2fc8e6a",
+        "words": "3d6b8a2eac1f86f30d0eb3afac08389d80eab3a446da50a4943d55acfc62c23d",
+        "eval_types_canonical_rows": "c7a805a10bd3fc5a1b1577379bf878d7ff2f791d5d5c9fcbabc86b79eaac65c2"
+      },
+      "source": {
+        "dataset": "Salesforce/wikitext",
+        "config": "wikitext-2-raw-v1",
+        "split": "validation",
+        "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/validation-00000-of-00001.parquet",
+        "bytes": 657209,
+        "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "parquet_magic": "PAR1",
+        "hf_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "path_relative_to_root": "scratch/datasets/wt2_validation.parquet"
+      },
+      "files_sha256": {
+        "validation_lines.json": "9518b7cea574356357cd29fafce97519f42cbadd503dad715473eaf9c2cd2b89",
+        "validation_words.json": "dc1e6834d6a8e2fe62b6b4b55dc928d4eade5143f8dbf2a757b6b3549fbcabd4",
+        "validation_eval_types.json": "6a0cb0ca8e7692427e6e5109cd056a8ec7b8ead8662f1ffffe3a3f0c28585853"
+      }
+    },
+    "test": {
+      "kind": "test",
+      "split": "test",
+      "role": "external check only; not primary",
+      "split_id": "official_test_whole_split",
+      "status": "ok",
+      "n_rows": 4358,
+      "expected_rows": 4358,
+      "rows_match_expected": true,
+      "n_words": 191847,
+      "n_types": 17659,
+      "n_chars_cells_sum": 1285622,
+      "n_chars_with_line_terminators": 1289980,
+      "normalized_total_chars": 1285626,
+      "nfkc_lower_char_delta": 4,
+      "n_empty_lines": 1467,
+      "n_lines_with_u2019": 22,
+      "subsets": {
+        "E1": {
+          "n_types": 17659,
+          "n_occurrences_covered": 191847,
+          "fold_counts": {
+            "0": 3552,
+            "1": 3471,
+            "2": 3523,
+            "3": 3476,
+            "4": 3637
+          },
+          "definition": "count >= 1 (all held-out types)"
+        },
+        "E2": {
+          "n_types": 9971,
+          "n_occurrences_covered": 184159,
+          "fold_counts": {
+            "0": 1959,
+            "1": 1974,
+            "2": 1979,
+            "3": 1996,
+            "4": 2063
+          },
+          "definition": "count >= 2 (primary subset)"
+        },
+        "E3": {
+          "n_types": 7226,
+          "n_occurrences_covered": 178669,
+          "fold_counts": {
+            "0": 1438,
+            "1": 1415,
+            "2": 1418,
+            "3": 1451,
+            "4": 1504
+          },
+          "definition": "count >= 3 (sensitivity subset)"
+        }
+      },
+      "fold_counts_E1": {
+        "0": 3552,
+        "1": 3471,
+        "2": 3523,
+        "3": 3476,
+        "4": 3637
+      },
+      "fold_counts_E2": {
+        "0": 1959,
+        "1": 1974,
+        "2": 1979,
+        "3": 1996,
+        "4": 2063
+      },
+      "fold_counts_E3": {
+        "0": 1438,
+        "1": 1415,
+        "2": 1418,
+        "3": 1451,
+        "4": 1504
+      },
+      "content_hashes": {
+        "lines": "dd674c135c0def1e7d7a2b9ccb28e07bb7960fbf64bc7cc604dfa310d20a8eff",
+        "words": "7c783d7a61c2b77a2e63ae586f2014728f96ca532526d1c166f6cebb87960fbf",
+        "eval_types_canonical_rows": "97e5a26caf54ff840af9ac13223b57497d9ed99b1edcb87a63ca2fa9817219d8"
+      },
+      "source": {
+        "dataset": "Salesforce/wikitext",
+        "config": "wikitext-2-raw-v1",
+        "split": "test",
+        "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/test-00000-of-00001.parquet",
+        "bytes": 732610,
+        "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+        "parquet_magic": "PAR1",
+        "hf_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "path_relative_to_root": "scratch/datasets/wt2_test.parquet"
+      },
+      "files_sha256": {
+        "test_lines.json": "c5e69395867fb1914661acc5d59d5d65cc089afdac15ebd21f637fce0e9ce217",
+        "test_words.json": "ad56275e2997f6366bdec32ce2405fd5399238d8ac8600440b3be25c63776dff",
+        "test_eval_types.json": "ef1a325d457fe66aaf73e803ffcd25a1fdb8f22f47606c836065eb60708bd66b"
+      }
+    }
+  }
+}
